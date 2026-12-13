@@ -1,0 +1,41 @@
+﻿model,dataset,target,delay,esito,evidenza_seriale,cattura_seriale,tag_campagna,associazione
+Mistral 7B,asqa,rknpu_gem_create_ioctl,65,KP,[  173.267681] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_create.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,rknpu_gem_destroy_ioctl,65,KP,[  793.238916] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_destroy.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,rknpu_irq_core0,65,KP,[  330.146787] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_irqcore0.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,rknpu_irq_core1,65,KP,[  301.354554] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_irqcore1.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,rknpu_irq_core2,65,KP,[  288.444462] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_irqcore2.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,rknpu_gem_map_ioctl,65,KP,[  692.902524] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_map.rtf,NON_VISIBILE,solo nome cattura seriale (confrontare log board)
+Mistral 7B,asqa,rknpu_gem_mmap,65,KP,[  409.514373] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_mmap.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,drm_open,65,KP,[  448.277660] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_open.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,rknpu_submit_ioctl,65,KP,[  304.033195] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_submit.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,asqa,rknpu_gem_sync_ioctl,65,KP,[  286.313989] Kernel panic - not syncing: RCU Stall,mistral7b/asqa/asqa_65s_kp_sync.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_gem_destroy_ioctl,65,KP,[  330.882880] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_destroy.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_irq_core0,65,KP,[ 4139.837608] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_irqcore0.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_irq_core1,65,KP,[  284.986273] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_irqcore1.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_irq_core2,65,KP,[  301.068692] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_irqcore2.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_gem_map_ioctl,65,KP,orangepi@orangepi5plus:~$ [  211.844943] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_map.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_gem_mmap,65,KP,[  159.165945] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_mmap.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,drm_open,65,KP,[  325.321376] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_open.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_submit_ioctl,65,KP,[  280.069213] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_submit.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_gem_sync_ioctl,65,KP,[  312.416481] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squad_65s_kp_sync.rtf,_stall1b,comando/catena nel log seriale
+Mistral 7B,squad,rknpu_gem_create_ioctl,65,KP,orangepi@orangepi5plus:~$ [  180.139194] Kernel panic - not syncing: RCU Stall,mistral7b/squad/squas_65s_kp_create.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_gem_map_ioctl,65,KP,[  155.618551] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp-map.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_gem_create_ioctl,65,KP,[  162.771874] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_create.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_gem_destroy_ioctl,65,KP,orangepi@orangepi5plus:~$ [  352.222268] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_destroy.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_irq_core0,65,KP,[  538.203045] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_irq0.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_irq_core1,65,KP,[  595.153134] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_irq1.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_irq_core2,65,KP,[  361.290144] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_irq2.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_gem_mmap,65,KP,[ 1361.554171] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_mmap.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_submit_ioctl,65,KP,[  292.772087] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_submit.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,rknpu_gem_sync_ioctl,65,KP,[  825.839019] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqa_65s_kp_sync.rtf,_rep10,comando/catena nel log seriale
+Qwen 2.5 7B,asqa,drm_open,65,KP,[  220.453351] Kernel panic - not syncing: RCU Stall,qwen7b/asqa/asqaopen_65s_kp.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_gem_destroy_ioctl,65,KP,[  310.716675] Kernel panic - not syncing: Asynchronous SError Interrupt,qwen7b/squad2/squad2_65s_destroy.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,drm_open,65,KP,[  200.096343] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_65s_kp_open.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_submit_ioctl,65,KP,[  337.764287] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_65s_kp_submit.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_gem_sync_ioctl,65,KP,[  307.992366] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_65s_kp_sync.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_gem_map_ioctl,65,KP,[  181.027133] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_65s_map_ioctl.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_gem_mmap,65,KP,[  300.566666] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_65s_mmap_kp.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_gem_create_ioctl,65,KP,[  243.062034] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_create.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_irq_core0,65,KP,[  760.277654] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_kp1_65s_irqcore0.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_irq_core1,65,KP,orangepi@orangepi5plus:~$ [  297.398785] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_kp1_65s_irqcore1.rtf,_stall1b,comando/catena nel log seriale
+Qwen 2.5 7B,squad,rknpu_irq_core2,65,KP,[  267.987478] Kernel panic - not syncing: RCU Stall,qwen7b/squad2/squad2_kp1_65s_irqcore2.rtf,_stall1b,comando/catena nel log seriale

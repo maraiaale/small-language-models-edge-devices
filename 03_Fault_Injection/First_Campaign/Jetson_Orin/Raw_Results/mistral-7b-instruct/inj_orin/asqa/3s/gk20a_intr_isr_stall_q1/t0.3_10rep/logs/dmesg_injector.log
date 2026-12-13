@@ -1,0 +1,83 @@
+2026-11-14T09:48:42,134234+01:00 orin_fault_injector: disabled
+2026-11-14T09:48:49,166540+01:00 orin_fault_injector: disabled
+2026-11-14T09:48:49,194461+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:48:49,229582+01:00 orin_fault_injector: max_corruptions = 31
+2026-11-14T09:48:49,244147+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:48:49,719287+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:48:53,184606+01:00 orin_fault_injector: disabled
+2026-11-14T09:48:53,266570+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:08,736032+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:15,808832+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:15,834165+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:49:15,876040+01:00 orin_fault_injector: max_corruptions = 32
+2026-11-14T09:49:15,891014+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:49:16,247791+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:49:19,760984+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:19,842782+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:35,300782+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:41,957542+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:41,985111+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:49:42,017244+01:00 orin_fault_injector: max_corruptions = 33
+2026-11-14T09:49:42,031039+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:49:42,758812+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:49:45,890922+01:00 orin_fault_injector: disabled
+2026-11-14T09:49:45,969156+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:01,440103+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:08,108586+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:08,136575+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:50:08,173117+01:00 orin_fault_injector: max_corruptions = 34
+2026-11-14T09:50:08,187152+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:50:08,259894+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:50:12,436709+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:12,521654+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:27,975791+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:35,539493+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:35,566512+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:50:35,604631+01:00 orin_fault_injector: max_corruptions = 35
+2026-11-14T09:50:35,622225+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:50:35,816564+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:50:38,831595+01:00 nvgpu: 17000000.gpu     nvgpu_timeout_expired_msg_cpu:94   [ERR]  Timeout detected @ nvgpu_pmu_wait_fw_ack_status+0xc0/0x150 [nvgpu] 
+2026-11-14T09:50:38,831607+01:00 nvgpu: 17000000.gpu             pmu_wait_message_cond:664  [ERR]  PMU wait timeout expired.
+2026-11-14T09:50:39,471172+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:39,547675+01:00 orin_fault_injector: disabled
+2026-11-14T09:50:55,011679+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:02,253313+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:02,281916+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:51:02,321667+01:00 orin_fault_injector: max_corruptions = 36
+2026-11-14T09:51:02,334252+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:51:03,347313+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:51:06,377745+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:06,452736+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:21,899249+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:29,035907+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:29,065287+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:51:29,102031+01:00 orin_fault_injector: max_corruptions = 37
+2026-11-14T09:51:29,119624+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:51:29,869509+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:51:33,344260+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:33,424102+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:48,897003+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:56,781241+01:00 orin_fault_injector: disabled
+2026-11-14T09:51:56,810324+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:51:56,844693+01:00 orin_fault_injector: max_corruptions = 38
+2026-11-14T09:51:56,862935+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:51:57,425825+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:52:00,793533+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:00,873182+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:16,364675+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:23,970788+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:23,998810+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:52:24,036983+01:00 orin_fault_injector: max_corruptions = 39
+2026-11-14T09:52:24,054558+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:52:24,966822+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:52:27,998198+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:28,070454+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:43,521170+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:50,696035+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:50,726085+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T09:52:50,763078+01:00 orin_fault_injector: max_corruptions = 40
+2026-11-14T09:52:50,781721+01:00 orin_fault_injector: ENABLED
+2026-11-14T09:52:51,500838+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in gk20a_intr_isr_stall
+2026-11-14T09:52:57,146738+01:00 orin_fault_injector: disabled
+2026-11-14T09:52:57,227147+01:00 orin_fault_injector: disabled
+2026-11-14T09:53:12,620523+01:00 orin_fault_injector: disabled

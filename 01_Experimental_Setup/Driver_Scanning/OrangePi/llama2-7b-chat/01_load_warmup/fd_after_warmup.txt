@@ -1,0 +1,13 @@
+total 0
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:22 0 -> /dev/pts/1
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:22 1 -> /dev/pts/1
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:22 12 -> pipe:[20334]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:22 14 -> socket:[41365]
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:22 15 -> pipe:[20335]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:22 2 -> /dev/pts/1
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:22 3 -> /home/orangepi/rkllama/src/rkllama/config/logs/rkllama_server.log
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:21 4 -> socket:[38321]
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:22 6 -> pipe:[41352]
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:22 7 -> pipe:[41352]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:22 8 -> /dev/shm/pym-2798-aftfuxne (deleted)
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:22 9 -> /dev/shm/pym-2798-aftfuxne (deleted)

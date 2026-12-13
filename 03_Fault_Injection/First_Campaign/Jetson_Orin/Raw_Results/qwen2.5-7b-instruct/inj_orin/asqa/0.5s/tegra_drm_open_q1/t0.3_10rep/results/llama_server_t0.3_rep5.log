@@ -1,0 +1,16 @@
+0.00.516.960 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.565.472 W srv  llama_server: -----------------
+0.00.565.481 W srv  llama_server: CORS is set to allow all origins ('*') and no API key is set
+0.00.565.482 W srv  llama_server: this can be a security risk (cross-origin attacks)
+0.00.565.482 W srv  llama_server: more info: https://github.com/ggml-org/llama.cpp/pull/25655
+0.00.565.482 W srv  llama_server: -----------------
+0.00.566.932 I srv    load_model: loading model '/home/orinagx/maraia/baseline_gpu/models/Qwen2.5-7B-Instruct-Q8_0/qwen2.5-7b-instruct-q8_0-00001-of-00003.gguf'
+0.01.392.771 W load: control-looking token: 128247 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.03.793.208 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.03.807.128 I srv  llama_server: model loaded
+0.03.807.142 I srv  llama_server: listening on http://127.0.0.1:8080
+0.04.130.290 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.04.130.429 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.04.348.790 W srv          stop: cancel task, id_task = 0
+0.04.410.346 I slot      release: id  0 | task 0 | stop processing: n_tokens = 112, truncated = 0
+0.07.327.027 I srv    operator(): operator(): cleaning up before exit...

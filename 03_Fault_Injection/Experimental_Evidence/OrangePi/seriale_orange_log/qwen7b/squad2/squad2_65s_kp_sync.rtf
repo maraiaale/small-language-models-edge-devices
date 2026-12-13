@@ -1,0 +1,309 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1040{\fonttbl{\f0\fmodern Consolas;}{\f1\fnil\fcharset129 Courier New;}}
+{\colortbl ;\red20\green20\blue20;\red142\green142\blue142;\red134\green216\blue181;}
+\viewkind4\uc1\pard\f0\fs20 orangepi@orangepi5plus:~$ tmux new -s y1\cf1\highlight2 
+\par \cf0\highlight0 orangepi@orangepi5plus:~$ sudo -v && cd ~/baseline_npu/fault_injection/qwen2.5-7b-instruct/scripts && DATASETS=squad2 TARGETS="sync" DELAYS=65 REPS=1 TAG=_stall1b bash catena_q1.sh\cf1\highlight2 
+\par \cf0\highlight0 [sudo] password for orangepi:\cf1\highlight2 
+\par 
+\par \cf0\highlight0 2026-11-13 23:18:07 CATENA Q1 INIZIO: dataset=[squad2] target=[sync] ritardi=[65] rip=1 iniezioni/domanda=1 tag=_stall1b\cf1\highlight2 
+\par \cf0\highlight0 2026-11-13 23:18:07 AVVIO squad2 sync ritardo=65s\cf1\highlight2 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par \highlight3 [y1] 0:bash*                                     "orangepi5plus" 23:18 13-Nov-26\highlight2 
+\par \cf0\highlight0 [detached (from session y1)]\cf1\highlight2 
+\par \cf0\highlight0 orangepi@orangepi5plus:~$ [  307.992257] Kernel Offset: disabled\cf1\highlight2 
+\par \cf0\highlight0 [  307.992287] CPU features: 0x000,48040026,6a00aa18\cf1\highlight2 
+\par \cf0\highlight0 [  307.992299] Memory Limit: none\cf1\highlight2 
+\par \cf0\highlight0 [  307.992366] Kernel panic - not syncing: RCU Stall\cf1\highlight2 
+\par \cf0\highlight0 [  307.993743] CPU: 7 PID: 0 Comm: swapper/7 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  307.994477] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  307.994903] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  307.995132]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  307.995473]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  307.995784]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  307.996116]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  307.996424]  panic+0x16c/0x350\cf1\highlight2 
+\par \cf0\highlight0 [  307.996710]  panic_on_rcu_stall+0x2c/0x30\cf1\highlight2 
+\par \cf0\highlight0 [  307.997074]  rcu_sched_clock_irq+0x4cc/0x630\cf1\highlight2 
+\par \cf0\highlight0 [  307.997464]  update_process_times+0x6c/0x98\cf1\highlight2 
+\par \cf0\highlight0 [  307.997842]  tick_sched_handle+0x48/0x5c\cf1\highlight2 
+\par \cf0\highlight0 [  307.998197]  tick_sched_timer+0x54/0x98\cf1\highlight2 
+\par \cf0\highlight0 [  307.998551]  __hrtimer_run_queues+0x164/0x234\cf1\highlight2 
+\par \cf0\highlight0 [  307.998952]  hrtimer_interrupt+0xb8/0x1c0\cf1\highlight2 
+\par \cf0\highlight0 [  307.999317]  tick_receive_broadcast+0x38/0x5c\cf1\highlight2 
+\par \cf0\highlight0 [  307.999713]  ipi_handler+0x1a4/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  308.000047]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  308.000516]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  308.000917]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  308.001290]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  308.001641]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  308.001932]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  308.002319]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  308.002651]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  308.002946]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  308.003298]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  308.003713] SMP: stopping secondary CPUs\cf1\highlight2 
+\par \cf0\highlight0 [  308.004076] CPU1: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  308.004119] CPU0: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  308.004121] CPU3: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  308.004124] CPU2: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  308.004128] CPU: 3 PID: 0 Comm: swapper/3 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  308.004130] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  308.004133] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  308.004139]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  308.004143]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  308.004148]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  308.004151]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  308.004155]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  308.004159]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  308.004163]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  308.004168]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  308.004171]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  308.004175]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  308.004183] CPU6: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  308.004187]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  308.004192]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  308.004196]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  308.004200]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  308.004203]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  308.004206]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  308.004212] CPU: 2 PID: 0 Comm: swapper/2 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  308.004214] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  308.004217] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  308.004221]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  308.004224]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  308.004228]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  308.004232]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  308.004237]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  308.004240]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  308.004244]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  308.004247]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  308.004250]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  308.004253]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  308.004256]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  308.004261]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  308.004264]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  308.004268]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  308.004271]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  308.004274]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  308.004286] CPU: 6 PID: 0 Comm: swapper/6 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  308.004291] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  308.004294] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  308.004307]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  308.004316]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  308.004326]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  308.004337]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  308.021540]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  308.021870]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  308.022202]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  308.022668]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  308.023068]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  308.023440]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  308.023792]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  308.024088]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  308.024464]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  308.024792]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  308.025087]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  308.025439]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  308.025846] CPU: 0 PID: 0 Comm: swapper/0 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  308.026569] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  308.026985] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  308.027209]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  308.027540]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  308.027840]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  308.028171]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  308.028469]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  308.028800]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  308.029121]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  308.029571]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  308.029967]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  308.030331]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  308.030673]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  308.030961]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  308.031335]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  308.031657]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  308.031944]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  308.032300]  rest_init+0xd0/0xe4\cf1\highlight2 
+\par \cf0\highlight0 [  308.032593]  arch_call_rest_init+0x18/0x24\cf1\highlight2 
+\par \cf0\highlight0 [  308.032957]  start_kernel+0x584/0x5bc\cf1\highlight2 
+\par \cf0\highlight0 [  308.033290] CPU: 1 PID: 0 Comm: swapper/1 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  308.034013] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  308.034430] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  308.034655]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  308.034988]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  308.035288]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  308.035620]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  308.035919]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  308.036250]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  308.036571]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  308.037032]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  308.037429]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  308.037792]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  308.038133]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  308.038421]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  308.038795]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  308.039115]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  308.039402]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  308.039755]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  309.300058] SMP: failed to stop secondary CPUs 4-5,7\cf1\highlight2 
+\par \cf0\highlight0 [  309.300510] CRU REGS:\cf1\highlight2 
+\par \cf0\highlight0 [  309.300724] LPLL         0x58040: 00000110 00002082 00000000 00000000 00000002 000007e0 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.301583] B0PLL        0x50000: 00000110 00002082 00000000 00000000 00000002 000007e0 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.302444] B1PLL        0x52020: 00000110 00002082 00000000 00000000 00000002 000007e0 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.303303] GPLL         0x001c0: 000000c6 00000042 00000000 00000000 00000000 00000000 00009400 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.304160] CPLL         0x001a0: 000000fa 00000042 00000000 00000000 00000000 00000000 00009c00 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.305018] V0PLL        0x00160: 000000c6 00002042 00000000 00000000 00000000 00000000 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.305877] AUPLL        0x00180: 00000106 00000082 ffff24dd 00000000 00000000 00000000 0000a400 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.306735] PPLL         0x08200: 00000226 00000083 00000000 00000000 00000000 00000000 0000bc00 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.307600] DSUCRU_SEL   0x58300: 0000b0c0 00001083 00000843 00000063 00000665 0000403f 000020c1 0000e0c1\cf1\highlight2 
+\par \cf0\highlight0 [  309.308457] DSUCRU_GATE  0x58800: 00000000 00000000 00000063 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.309314] BIG0CRU_SEL  0x50300: 00004140 00005fc1 00000005 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.310174] BIG0CRU_GATE 0x50800: 00003400 00000001 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.311033] BIG1CRU_SEL  0x52300: 00000240 00005f82 00000005 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.311893] BIG1CRU_GATE 0x52800: 00003400 00000001 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.312753] CRU_SEL      0x00300: 00000bbd 00000169 00000925 000000a1 00000881 00000881 00000820 00000020\cf1\highlight2 
+\par \cf0\highlight0 [  309.313611] CRU_SEL      0x00320: 00000881 00000881 00000820 00000020 00000421 00000000 000030ff 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.314469] CRU_SEL      0x00340: 00000421 00000000 000030ff 00000000 00000000 00000000 00000000 0000bb9d\cf1\highlight2 
+\par \cf0\highlight0 [  309.315327] CRU_SEL      0x00360: 00000000 00000000 00000000 0000bb9d 000000bb 00000200 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.316185] CRU_SEL      0x00380: 000000bb 00000200 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.317043] CRU_SEL      0x003a0: 00000000 00000000 00000000 00000000 00000210 01003057 00000085 03355460\cf1\highlight2 
+\par \cf0\highlight0 [  309.317900] CRU_SEL      0x003c0: 00000210 01003057 00000085 03355460 00000013 03355460 0000000f 03355460\cf1\highlight2 
+\par \cf0\highlight0 [  309.318758] CRU_SEL      0x003e0: 00000013 03355460 0000000f 03355460 0000000f 03355460 00000006 03355460\cf1\highlight2 
+\par \cf0\highlight0 [  309.319617] CRU_SEL      0x00400: 0000000f 03355460 00000006 03355460 00000092 00000000 00000023 000002cb\cf1\highlight2 
+\par \cf0\highlight0 [  309.320475] CRU_SEL      0x00420: 00000092 00000000 00000023 000002cb 000045cb 0000030b 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  309.321334] CRU_SEL      0x00440: 000045cb 0000030b 001403de 00000006 001403de 00000006 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  309.322184] CRU_SEL      0x00460: 001403de 00000006 001403de 00000006 001403de 00000006 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  309.323033] CRU_SEL      0x00480: 001403de 00000006 001403de 00000006 001403de 00000006 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  309.323891] CRU_SEL      0x004a0: 001403de 00000006 001403de 00000006 001403de 00000006 001403de 0000a002\cf1\highlight2 
+\par \cf0\highlight0 [  309.324749] CRU_SEL      0x004c0: 001403de 00000006 001403de 0000a002 0000020a 00000041 000003ff 0000003f\cf1\highlight2 
+\par \cf0\highlight0 [  309.325609] CRU_SEL      0x004e0: 0000020a 00000041 000003ff 0000003f 00000000 0000003f 00000000 0000c021\cf1\highlight2 
+\par \cf0\highlight0 [  309.326467] CRU_SEL      0x00500: 00000000 0000003f 00000000 0000c021 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.327326] CRU_SEL      0x00520: 00000000 00000000 00000000 00000000 00000000 00007c14 00001011 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.328185] CRU_SEL      0x00540: 00000000 00007c14 00001011 00000000 00000000 0000bf90 00001385 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.329042] CRU_SEL      0x00560: 00000000 0000bf90 00001385 00000000 00000288 0000070e 00009d9d 00008b9d\cf1\highlight2 
+\par \cf0\highlight0 [  309.329901] CRU_SEL      0x00580: 00000288 0000070e 00009d9d 00008b9d 0000049d 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.330761] CRU_SEL      0x005a0: 0000049d 00000000 00000000 00000000 00000000 00000300 00001801 00000001\cf1\highlight2 
+\par \cf0\highlight0 [  309.331610] CRU_SEL      0x005c0: 00000000 00000300 00001801 00000001 00000000 00000300 000000e0 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.332469] CRU_GATE     0x00800: 00000900 00000140 00000050 00004000 00000008 00003e78 00000000 0000ff02\cf1\highlight2 
+\par \cf0\highlight0 [  309.333327] CRU_GATE     0x00820: 00000008 00003e78 00000000 0000ff02 0000c01f 000000ff 0000ffe0 00003fff\cf1\highlight2 
+\par \cf0\highlight0 [  309.334185] CRU_GATE     0x00840: 0000c01f 000000ff 0000ffe0 00003fff 0000fff4 0000fffe 0000ffff 000029f8\cf1\highlight2 
+\par \cf0\highlight0 [  309.335043] CRU_GATE     0x00860: 0000fff4 0000fffe 0000ffff 000029f8 00003fff 000001c0 00003e00 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.335901] CRU_GATE     0x00880: 00003fff 000001c0 00003e00 00000000 0000aa05 000000a0 00000263 0000aa05\cf1\highlight2 
+\par \cf0\highlight0 [  309.336750] CRU_GATE     0x008a0: 0000aa05 000000a0 00000263 0000aa05 000000a0 00000263 000001ff 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.337609] CRU_GATE     0x008c0: 000000a0 00000263 000001ff 00000000 00000000 0000ffc4 0000002a 00000e00\cf1\highlight2 
+\par \cf0\highlight0 [  309.338467] CRU_GATE     0x008e0: 00000000 0000ffc4 0000002a 00000e00 0000ec18 0000739c 00000d0e 000007e0\cf1\highlight2 
+\par \cf0\highlight0 [  309.339326] CRU_GATE     0x00900: 0000ec18 0000739c 00000d0e 000007e0 00000000 00001ff7 000043d0 00000003\cf1\highlight2 
+\par \cf0\highlight0 [  309.340186] CRU_GATE     0x00920: 00000000 00001ff7 000043d0 00000003 000003ff 000001ff 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.341046] PMUCRU_SEL   0x30300: 000000b7 00000400 00000420 00000080 001403de 00000006 03355460 00000007\cf1\highlight2 
+\par \cf0\highlight0 [  309.341908] PMUCRU_SEL   0x30320: 001403de 00000006 03355460 00000007 03355460 0000000b 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.342767] PMUCRU_SEL   0x30340: 03355460 0000000b 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.343625] PMUCRU_GATE  0x30800: 00000009 00007fc0 0000fffe 00000001 00000800 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  309.344484] CPU0 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  309.344727]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  309.345428]\cf1\highlight2 
+\par \cf0\highlight0 [  309.345573] CPU1 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  309.345816]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  309.346527]\cf1\highlight2 
+\par \cf0\highlight0 [  309.346672] CPU2 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  309.346915]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  309.347615]\cf1\highlight2 
+\par \cf0\highlight0 [  309.347761] CPU3 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  309.348002]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  309.348714]\cf1\highlight2 
+\par \cf0\highlight0 [  309.348858] CPU4 online:1\cf1\highlight2 
+\par \cf0\highlight0 [  309.349113]  EL2(NS) PC: <0xffffffc00867bb40> __delay+0x98/0xa8\cf1\highlight2 
+\par \cf0\highlight0 [  309.349768]\cf1\highlight2 
+\par \cf0\highlight0 [  309.349912] CPU5 online:1\cf1\highlight2 
+\par \cf0\highlight0 [  309.350166]  EL2(NS) PC: <0xffffffc00867bb40> __delay+0x98/0xa8\cf1\highlight2 
+\par \cf0\highlight0 [  309.350795]  EL2(NS) PC: <0xffffffc008cb434c> arch_counter_get_cntpct+0x0/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  309.351445]  EL2(NS) PC: <0xffffffc00867bb40> __delay+0x98/0xa8\cf1\highlight2 
+\par \cf0\highlight0 [  309.352006]\cf1\highlight2 
+\par \cf0\highlight0 [  309.352150] CPU6 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  309.352403]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  309.353114]\cf1\highlight2 
+\par \cf0\highlight0 [  309.353258] CPU7 online:1\cf1\highlight2 
+\par \cf0\highlight0 [  309.353502]  EL2(NS) PC: <0xffffffc008775c40> rockchip_panic_notify+0x294/0x378\cf1\highlight2 
+\par \cf0\highlight0 [  309.354283]\cf1\highlight2 
+\par \cf0\highlight0 [  309.354438]            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7\cf1\highlight2 
+\par \cf0\highlight0 [  309.355343]   9:          0          0          0          0          0          0          0          0     GICv3  25 Level     vgic\cf1\highlight2 
+\par \cf0\highlight0 [  309.356404]  11:          0          0          0          0          0          0          0          0     GICv3  30 Level     kvm guest ptimer\cf1\highlight2 
+\par \cf0\highlight0 [  309.357555]  12:          0          0          0          0          0          0          0          0     GICv3  27 Level     kvm guest vtimer\cf1\highlight2 
+\par \cf0\highlight0 [  309.358707]  13:      26820      35022      29683      19637      17836       6363       5884      11238     GICv3  26 Level     arch_timer\cf1\highlight2 
+\par \cf0\highlight0 [  309.359813]  14:      15945      12896       8697       4596        504       1285       1790       3164     GICv3 321 Level     rk_timer\cf1\highlight2 
+\par \cf0\highlight0 [  309.360907]  15:          0          0          0          0          0          0          0          0     GICv3  23 Level     arm-pmu\cf1\highlight2 
+\par \cf0\highlight0 [  309.361989]  16:         19          0          0          0          0          0          0          0     GICv3 105 Level     dmc\cf1\highlight2 
+\par \cf0\highlight0 [  309.363048]  17:          3          0          0          0          0          0          0          0     GICv3 126 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  309.364165]  18:          1          0          0          0          0          0          0          0     G\cf1\highlight2 
+\par \cf0\highlight0                                                                                                                  [  310.575735]            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7\cf1\highlight2 
+\par \cf0\highlight0 [  310.576636]   9:          0          0          0          0          0          0          0          0     GICv3  25 Level     vgic\cf1\highlight2 
+\par \cf0\highlight0 [  310.577695]  11:          0          0          0          0          0          0          0          0     GICv3  30 Level     kvm guest ptimer\cf1\highlight2 
+\par \cf0\highlight0 [  310.578843]  12:          0          0          0          0          0          0          0          0     GICv3  27 Level     kvm guest vtimer\cf1\highlight2 
+\par \cf0\highlight0 [  310.579994]  13:      26820      35022      29683      19637      17836       6363       5884      11238     GICv3  26 Level     arch_timer\cf1\highlight2 
+\par \cf0\highlight0 [  310.581099]  14:      15945      12896       8697       4596        504       1285       1790       3164     GICv3 321 Level     rk_timer\cf1\highlight2 
+\par \cf0\highlight0 [  310.582192]  15:          0          0          0          0          0          0          0          0     GICv3  23 Level     arm-pmu\cf1\highlight2 
+\par \cf0\highlight0 [  310.583274]  16:         19          0          0          0          0          0          0          0     GICv3 105 Level     dmc\cf1\highlight2 
+\par \cf0\highlight0 [  310.584321]  17:          3          0          0          0          0          0          0          0     GICv3 126 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  310.585446]  18:          1          0          0          0          0          0          0          0     GICv3 125 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  310.586563]  19:          1          0          0          0          0          0          0          0     GICv3 124 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  310.587689]  20:          0          0          0          0          0          0          0          0     GICv3 247 Level     ehci_hcd:usb1\cf1\highlight2 
+\par \cf0\highlight0 [  310.588816]  21:          0          0          0          0          0          0          0          0     GICv3 248 Level     ohci_hcd:usb3\cf1\highlight2 
+\par \cf0\highlight0 [  310.589942]  22:          0          0          0          0          0          0          0          0     GICv3 250 Level     ehci_hcd:usb2\cf1\highlight2 
+\par \cf0\highlight0 [  310.591068]  23:          0          0          0          0          0          0          0          0     GICv3 251 Level     ohci_hcd:usb4\cf1\highlight2 
+\par \cf0\highlight0 [  310.592194]  24:          0          0          0          0          0          0          0          0     GICv3 425 Level     rockchip_usb2phy\cf1\highlight2 
+\par \cf0\highlight0 [  310.593343]  25:          2          0          0          0          0          0          0          0     GICv3 423 Level     rockchip_usb2phy\cf1\highlight2 
+\par \cf0\highlight0 [  310.594493]  26:          2          0          0          0          0          0          0          0     GICv3 424 Level     rockchip_usb2phy\cf1\highlight2 
+\par \cf0\highlight0 [  310.595642]  27:      12254          0          0          0          0          0          0          0     GICv3 349 Level     fd880000.i2c\cf1\highlight2 
+\par \cf0\highlight0 [  310.596769]  30:       3874          0          0          0          0          0          0          0     GICv3 142 Level     fdab9000.iommu, fdab0000.npu\cf1\highlight2 
+\par \cf0\highlight0 [  310.598010]  31:       3706          0          0          0          0          0          0          0     GICv3 143 Level     fdab9000.iommu, fdab0000.npu\cf1\highlight2 
+\par \cf0\highlight0 [  310.599252]  32:       3707          0          0          0          0          0          0          0     GICv3 144 Level     fdab9000.iommu, fdab0000.npu\cf1\highlight2 
+\par \cf0\highlight0 [  310.600493]  33:          0          0          0          0          0          0          0          0     GICv3 152 Level     fdb50000.vepu\cf1\highlight2 
+\par \cf0\highlight0 [  310.601620]  34:          0          0          0          0          0          0          0          0     GICv3 151 Level     fdb50400.vdpu\cf1\highlight2 
+\par \cf0\highlight0 [  310.602745]  35:          0          0          0          0          0          0          0          0     GICv3 150 Level     fdb50800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.603884]  36:          0          0          0          0          0          0          0          0     GICv3 146 Level     fdb60f00.iommu, rga3_core0\cf1\highlight2 
+\par \cf0\highlight0 [  310.605112]  37:          0          0          0          0          0          0          0          0     GICv3 147 Level     fdb70f00.iommu, rga3_core1\cf1\highlight2 
+\par \cf0\highlight0 [  310.606340]  38:          0          0          0          0          0          0          0          0     GICv3 148 Level     rga2\cf1\highlight2 
+\par \cf0\highlight0 [  310.607398]  39:          0          0          0          0          0          0          0       GICv3 162 Level     fdb90480.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.609674]  41:          0          0          0          0          0          0          0          0     GICv3 154 Level     fdba0000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.610847]  42:          0          0          0          0          0          0          0          0     GICv3 153 Level     fdba0800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.611986]  43:          0          0          0          0          0          0          0          0     GICv3 156 Level     fdba4000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.613156]  44:          0          0          0          0          0          0          0          0     GICv3 155 Level     fdba4800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.614294]  45:          0          0          0          0          0          0          0          0     GICv3 158 Level     fdba8000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.615466]  46:          0          0          0          0          0          0          0          0     GICv3 157 Level     fdba8800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.616604]  47:          0          0          0          0          0          0          0          0     GICv3 160 Level     fdbac000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.617777]  48:          0          0          0          0          0          0          0          0     GICv3 159 Level     fdbac800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.618916]  49:          0          0          0          0          0          0          0          0     GICv3 149 Level     fdbb0800.iommu, fdbb0000.iep\cf1\highlight2 
+\par \cf0\highlight0 [  310.620157]  50:          0          0          0          0          0          0          0          0     GICv3 133 Level     fdbd0000.rkvenc-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.621341]  51:          0          0          0          0          0          0          0          0     GICv3 131 Level     fdbdf000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.622478]  52:          0          0          0          0          0          0          0          0     GICv3 132 Level     fdbdf000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.623619]  53:          0          0          0          0          0          0          0          0     GICv3 136 Level     fdbe0000.rkvenc-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.624801]  54:          0          0          0          0          0          0          0          0     GICv3 134 Level     fdbef000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.625940]  55:          0          0          0          0          0          0          0          0     GICv3 135 Level     fdbef000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.627075]  56:          0          0          0          0          0          0          0          0     GICv3 127 Level     fdc38100.rkvdec-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.628258]  57:          0          0          0          0          0          0          0          0     GICv3 128 Level     fdc38700.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.629395]  58:          0          0          0          0          0          0          0          0     GICv3 129 Level     fdc48100.rkvdec-core\cf1\highlight2 
+\par \cf0\highlight0 [  310.630578]  59:          0          0          0          0          0          0          0          0     GICv3 130 Level     fdc48700.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.631716]  60:          0          0          0          0          0          0          0          0     GICv3 140 Level     av1d-master\cf1\highlight2 
+\par \cf0\highlight0 [  310.632832]  63:          0          0          0          0          0          0          0          0     GICv3 141 Level     fdca0000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.633970]  64:          0          0          0          0          0          0          0          0     GICv3 163 Level     rkisp_hw\cf1\highlight2 
+\par \cf0\highlight0 [  310.635061]  65:          0          0          0          0          0          0          0          0     GICv3 165 Level     rkisp_hw\cf1\highlight2 
+\par \cf0\highlight0 [  310.636152]  66:          0          0          0          0          0          0          0          0     GICv3 166 Level     rkisp_hw\cf1\highlight2 
+\par \cf0\highlight0 [  310.637245]  67:          0          0          0          0          0          0          0          0     GICv3 164 Level     fdcb7f00.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  310.638384]  68:          0          0          0          0          0          0          0          0     GICv3 187 Level     rkcifhw\cf1\highlight2 
+\par \cf0\highlight0 [  310.639463]  69:          0          0\cf1\highlight2 
+\par \pard\cf0\highlight0\f1\fs16 
+\par }
+ 

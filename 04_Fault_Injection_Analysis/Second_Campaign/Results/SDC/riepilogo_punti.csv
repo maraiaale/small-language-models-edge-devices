@@ -1,0 +1,34 @@
+dataset,punto,modello,iniettate,sdc,fase,senza_qualita,crash,pct_sdc
+asqa,0.0,mistral,30,4,prefill,0,0,13.333333333333334
+asqa,0.0,qwen,30,3,prefill,0,0,10.0
+asqa,3.6,mistral,30,2,prefill,0,0,6.666666666666667
+asqa,3.6,qwen,30,2,prefill,0,0,6.666666666666667
+asqa,7.0,mistral,30,0,decode,0,0,0.0
+asqa,7.0,qwen,30,2,decode,0,0,6.666666666666667
+asqa,9.0,mistral,30,1,decode,0,0,3.3333333333333335
+asqa,9.0,qwen,30,1,decode,0,0,3.3333333333333335
+asqa,14.0,mistral,30,0,decode,0,0,0.0
+asqa,14.0,qwen,30,3,decode,0,0,10.0
+asqa,20.0,mistral,21,0,decode,0,0,0.0
+asqa,20.0,qwen,30,0,decode,0,0,0.0
+squad2,0.0,mistral,30,9,prefill,0,0,30.0
+squad2,0.0,qwen,30,18,prefill,0,0,60.0
+squad2,0.5,mistral,30,2,prefill,0,0,6.666666666666667
+squad2,0.5,qwen,30,17,prefill,0,0,56.666666666666664
+squad2,1.0,mistral,30,0,prefill,0,0,0.0
+squad2,1.0,qwen,30,3,prefill,0,0,10.0
+squad2,1.5,mistral,30,0,prefill,0,0,0.0
+squad2,1.5,qwen,30,0,prefill,0,0,0.0
+squad2,2.2,mistral,30,0,prefill,0,0,0.0
+squad2,2.2,qwen,30,0,prefill,0,0,0.0
+squad2,4.0,mistral,30,0,decode,0,0,0.0
+squad2,4.0,qwen,30,0,decode,0,0,0.0
+squad2,5.5,mistral,30,0,decode,0,0,0.0
+squad2,5.5,qwen,30,2,decode,0,0,6.666666666666667
+squad2,6.0,qwen,30,2,decode,0,0,6.666666666666667
+squad2,8.0,mistral,30,0,decode,0,0,0.0
+squad2,8.0,qwen,19,1,decode,0,0,5.2631578947368425
+squad2,9.0,mistral,30,0,decode,0,0,0.0
+squad2,9.0,qwen,0,0,non iniettata,0,0,
+squad2,11.0,mistral,18,0,decode,0,0,0.0
+squad2,11.0,qwen,0,0,non iniettata,0,0,

@@ -1,0 +1,25 @@
+0.00.123.477 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.03.357.059 W srv  llama_server: -----------------
+0.03.357.073 W srv  llama_server: CORS is set to allow all origins ('*') and no API key is set
+0.03.357.074 W srv  llama_server: this can be a security risk (cross-origin attacks)
+0.03.357.074 W srv  llama_server: more info: https://github.com/ggml-org/llama.cpp/pull/25655
+0.03.357.075 W srv  llama_server: -----------------
+0.03.358.769 I srv    load_model: loading model '/home/orinagx/maraia/baseline_gpu/models/Mistral-7B-Instruct-v0.3-Q8_0/Mistral-7B-Instruct-v0.3-Q8_0.gguf'
+0.06.501.150 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.06.507.938 I srv  llama_server: model loaded
+0.06.507.955 I srv  llama_server: listening on http://127.0.0.1:8080
+0.07.167.320 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.07.167.433 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.09.148.664 I slot print_timing: id  0 | task 0 | prompt eval time =     194.89 ms /   117 tokens (    1.67 ms per token,   600.33 tokens per second)
+0.09.148.679 I slot print_timing: id  0 | task 0 |        eval time =    1786.25 ms /    38 tokens (   47.01 ms per token,    21.27 tokens per second)
+0.09.148.683 I slot print_timing: id  0 | task 0 |       total time =    1981.14 ms /   155 tokens
+0.09.148.692 I slot print_timing: id  0 | task 0 |    graphs reused =         37
+0.09.148.792 I slot      release: id  0 | task 0 | stop processing: n_tokens = 154, truncated = 0
+0.09.159.082 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 0.319 (> 0.100 thold), f_keep = 0.682
+0.09.159.148 I slot launch_slot_: id  0 | task 39 | processing task, is_child = 0
+0.10.327.670 I slot print_timing: id  0 | task 39 | prompt eval time =     212.03 ms /   224 tokens (    0.95 ms per token,  1056.45 tokens per second)
+0.10.327.684 I slot print_timing: id  0 | task 39 |        eval time =     956.43 ms /    21 tokens (   45.54 ms per token,    21.96 tokens per second)
+0.10.327.688 I slot print_timing: id  0 | task 39 |       total time =    1168.46 ms /   245 tokens
+0.10.327.691 I slot print_timing: id  0 | task 39 |    graphs reused =         56
+0.10.327.786 I slot      release: id  0 | task 39 | stop processing: n_tokens = 349, truncated = 0
+0.10.415.086 I srv    operator(): operator(): cleaning up before exit...

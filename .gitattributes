@@ -1,0 +1,26 @@
+* text=auto
+
+# Source code and documentation
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.conf text eol=lf
+
+# Preserve experimental data
+*.csv -text
+*.json -text
+*.jsonl -text
+*.log -text
+*.txt -text
+*.rtf -text
+*.done -text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.zip binary
+
+# Preserve kernel panic evidence
+03_Fault_Injection/Experimental_Evidence/** -text

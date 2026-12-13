@@ -1,0 +1,11 @@
+SECONDA CAMPAGNA IRQ Orange Pi: metriche NLP calcolate dalla stessa pipeline baseline.
+ASQA/SQuAD: gold originali verificati; un quesito per dataset.
+Configurazioni f/g/p/q1 mantenute con il nome originale; non interpretate come durata.
+Per Qwen percorso 25s; per Mistral la durata non si deduce dal percorso e va verificata nei log.
+t0.3_10rep indica temperatura 0.3 e dieci ripetizioni, non un ritardo di 0.3 s.
+Qualunque risposta valida nel CSV NON prova l avvenuta fault injection.
+Gli esiti KP NON vengono dedotti dalle assenze nel CSV.
+Righe valutate: 990
+Riepilogo: 1224 righe
+BERTScore saltato: False
+Disambig saltato: False

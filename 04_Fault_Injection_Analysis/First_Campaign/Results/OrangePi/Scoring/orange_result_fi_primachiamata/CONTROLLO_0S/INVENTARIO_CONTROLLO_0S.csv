@@ -1,0 +1,5 @@
+﻿board,dataset,model,controllo,path,n_file,n_risposte,rep,numero_esclusioni,motivi,status
+Orange Pi 5 Plus,asqa,Qwen 2.5 7B,0s/none_q1/t0.3_10rep,C:\Users\researcher\Desktop\TESI_ASQA\datitesifiorange\baseline_npu\fault_injection\qwen2.5-7b-instruct\inj_orange\asqa\0s\none_q1\t0.3_10rep,1,10,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10",0,,COMPLETO
+Orange Pi 5 Plus,squad,Qwen 2.5 7B,0s/none_q1/t0.3_10rep,C:\Users\researcher\Desktop\TESI_ASQA\datitesifiorange\baseline_npu\fault_injection\qwen2.5-7b-instruct\inj_orange\squad2\0s\none_q1\t0.3_10rep,1,10,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10",0,,COMPLETO
+Orange Pi 5 Plus,asqa,Mistral 7B,0s/none_q1/t0.3_10rep,C:\Users\researcher\Desktop\TESI_ASQA\datitesifiorange\baseline_npu\fault_injection\mistral-7b-instruct-v0.3\dati_mistral_2026-11-18\inj_orange\asqa\0s\none_q1\t0.3_10rep,1,10,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10",0,,COMPLETO
+Orange Pi 5 Plus,squad,Mistral 7B,0s/none_q1/t0.3_10rep,C:\Users\researcher\Desktop\TESI_ASQA\datitesifiorange\baseline_npu\fault_injection\mistral-7b-instruct-v0.3\dati_mistral_2026-11-18\inj_orange\squad2\0s\none_q1\t0.3_10rep,1,10,"1, 2, 3, 4, 5, 6, 7, 8, 9, 10",0,,COMPLETO

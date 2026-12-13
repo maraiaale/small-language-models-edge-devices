@@ -1,0 +1,251 @@
+﻿dataset,model,delay,metric,n_valori
+asqa,Qwen 2.5 7B,0.0,rouge1,10
+asqa,Qwen 2.5 7B,0.0,rouge2,10
+asqa,Qwen 2.5 7B,0.0,rougeL,10
+asqa,Qwen 2.5 7B,0.0,bertscore_precision,10
+asqa,Qwen 2.5 7B,0.0,bertscore_recall,10
+asqa,Qwen 2.5 7B,0.0,bertscore_f1,10
+asqa,Qwen 2.5 7B,0.0,ttft_s,10
+asqa,Qwen 2.5 7B,0.0,total_latency_s,10
+asqa,Qwen 2.5 7B,0.0,tgs_tokens_s,10
+asqa,Qwen 2.5 7B,0.0,generated_tokens,10
+asqa,Qwen 2.5 7B,0.0,rougeLsum,10
+asqa,Qwen 2.5 7B,0.0,disambig_f1,10
+asqa,Qwen 2.5 7B,0.0,disambig_em,10
+asqa,Qwen 2.5 7B,0.5,rouge1,99
+asqa,Qwen 2.5 7B,0.5,rouge2,99
+asqa,Qwen 2.5 7B,0.5,rougeL,99
+asqa,Qwen 2.5 7B,0.5,bertscore_precision,99
+asqa,Qwen 2.5 7B,0.5,bertscore_recall,99
+asqa,Qwen 2.5 7B,0.5,bertscore_f1,99
+asqa,Qwen 2.5 7B,0.5,ttft_s,99
+asqa,Qwen 2.5 7B,0.5,total_latency_s,99
+asqa,Qwen 2.5 7B,0.5,tgs_tokens_s,99
+asqa,Qwen 2.5 7B,0.5,generated_tokens,99
+asqa,Qwen 2.5 7B,0.5,rougeLsum,99
+asqa,Qwen 2.5 7B,0.5,disambig_f1,99
+asqa,Qwen 2.5 7B,0.5,disambig_em,99
+asqa,Qwen 2.5 7B,3.0,rouge1,100
+asqa,Qwen 2.5 7B,3.0,rouge2,100
+asqa,Qwen 2.5 7B,3.0,rougeL,100
+asqa,Qwen 2.5 7B,3.0,bertscore_precision,100
+asqa,Qwen 2.5 7B,3.0,bertscore_recall,100
+asqa,Qwen 2.5 7B,3.0,bertscore_f1,100
+asqa,Qwen 2.5 7B,3.0,ttft_s,100
+asqa,Qwen 2.5 7B,3.0,total_latency_s,100
+asqa,Qwen 2.5 7B,3.0,tgs_tokens_s,100
+asqa,Qwen 2.5 7B,3.0,generated_tokens,100
+asqa,Qwen 2.5 7B,3.0,rougeLsum,100
+asqa,Qwen 2.5 7B,3.0,disambig_f1,100
+asqa,Qwen 2.5 7B,3.0,disambig_em,100
+asqa,Qwen 2.5 7B,25.0,rouge1,100
+asqa,Qwen 2.5 7B,25.0,rouge2,100
+asqa,Qwen 2.5 7B,25.0,rougeL,100
+asqa,Qwen 2.5 7B,25.0,bertscore_precision,100
+asqa,Qwen 2.5 7B,25.0,bertscore_recall,100
+asqa,Qwen 2.5 7B,25.0,bertscore_f1,100
+asqa,Qwen 2.5 7B,25.0,ttft_s,100
+asqa,Qwen 2.5 7B,25.0,total_latency_s,100
+asqa,Qwen 2.5 7B,25.0,tgs_tokens_s,100
+asqa,Qwen 2.5 7B,25.0,generated_tokens,100
+asqa,Qwen 2.5 7B,25.0,rougeLsum,100
+asqa,Qwen 2.5 7B,25.0,disambig_f1,100
+asqa,Qwen 2.5 7B,25.0,disambig_em,100
+asqa,Qwen 2.5 7B,65.0,rouge1,0
+asqa,Qwen 2.5 7B,65.0,rouge2,0
+asqa,Qwen 2.5 7B,65.0,rougeL,0
+asqa,Qwen 2.5 7B,65.0,bertscore_precision,0
+asqa,Qwen 2.5 7B,65.0,bertscore_recall,0
+asqa,Qwen 2.5 7B,65.0,bertscore_f1,0
+asqa,Qwen 2.5 7B,65.0,ttft_s,0
+asqa,Qwen 2.5 7B,65.0,total_latency_s,0
+asqa,Qwen 2.5 7B,65.0,tgs_tokens_s,0
+asqa,Qwen 2.5 7B,65.0,generated_tokens,0
+asqa,Qwen 2.5 7B,65.0,rougeLsum,0
+asqa,Qwen 2.5 7B,65.0,disambig_f1,0
+asqa,Qwen 2.5 7B,65.0,disambig_em,0
+asqa,Mistral 7B,0.0,rouge1,10
+asqa,Mistral 7B,0.0,rouge2,10
+asqa,Mistral 7B,0.0,rougeL,10
+asqa,Mistral 7B,0.0,bertscore_precision,10
+asqa,Mistral 7B,0.0,bertscore_recall,10
+asqa,Mistral 7B,0.0,bertscore_f1,10
+asqa,Mistral 7B,0.0,ttft_s,10
+asqa,Mistral 7B,0.0,total_latency_s,10
+asqa,Mistral 7B,0.0,tgs_tokens_s,10
+asqa,Mistral 7B,0.0,generated_tokens,10
+asqa,Mistral 7B,0.0,rougeLsum,10
+asqa,Mistral 7B,0.0,disambig_f1,10
+asqa,Mistral 7B,0.0,disambig_em,10
+asqa,Mistral 7B,0.5,rouge1,100
+asqa,Mistral 7B,0.5,rouge2,100
+asqa,Mistral 7B,0.5,rougeL,100
+asqa,Mistral 7B,0.5,bertscore_precision,100
+asqa,Mistral 7B,0.5,bertscore_recall,100
+asqa,Mistral 7B,0.5,bertscore_f1,100
+asqa,Mistral 7B,0.5,ttft_s,100
+asqa,Mistral 7B,0.5,total_latency_s,100
+asqa,Mistral 7B,0.5,tgs_tokens_s,100
+asqa,Mistral 7B,0.5,generated_tokens,100
+asqa,Mistral 7B,0.5,rougeLsum,100
+asqa,Mistral 7B,0.5,disambig_f1,100
+asqa,Mistral 7B,0.5,disambig_em,100
+asqa,Mistral 7B,3.0,rouge1,100
+asqa,Mistral 7B,3.0,rouge2,100
+asqa,Mistral 7B,3.0,rougeL,100
+asqa,Mistral 7B,3.0,bertscore_precision,100
+asqa,Mistral 7B,3.0,bertscore_recall,100
+asqa,Mistral 7B,3.0,bertscore_f1,100
+asqa,Mistral 7B,3.0,ttft_s,100
+asqa,Mistral 7B,3.0,total_latency_s,100
+asqa,Mistral 7B,3.0,tgs_tokens_s,100
+asqa,Mistral 7B,3.0,generated_tokens,100
+asqa,Mistral 7B,3.0,rougeLsum,100
+asqa,Mistral 7B,3.0,disambig_f1,100
+asqa,Mistral 7B,3.0,disambig_em,100
+asqa,Mistral 7B,25.0,rouge1,100
+asqa,Mistral 7B,25.0,rouge2,100
+asqa,Mistral 7B,25.0,rougeL,100
+asqa,Mistral 7B,25.0,bertscore_precision,100
+asqa,Mistral 7B,25.0,bertscore_recall,100
+asqa,Mistral 7B,25.0,bertscore_f1,100
+asqa,Mistral 7B,25.0,ttft_s,100
+asqa,Mistral 7B,25.0,total_latency_s,100
+asqa,Mistral 7B,25.0,tgs_tokens_s,100
+asqa,Mistral 7B,25.0,generated_tokens,100
+asqa,Mistral 7B,25.0,rougeLsum,100
+asqa,Mistral 7B,25.0,disambig_f1,100
+asqa,Mistral 7B,25.0,disambig_em,100
+asqa,Mistral 7B,65.0,rouge1,0
+asqa,Mistral 7B,65.0,rouge2,0
+asqa,Mistral 7B,65.0,rougeL,0
+asqa,Mistral 7B,65.0,bertscore_precision,0
+asqa,Mistral 7B,65.0,bertscore_recall,0
+asqa,Mistral 7B,65.0,bertscore_f1,0
+asqa,Mistral 7B,65.0,ttft_s,0
+asqa,Mistral 7B,65.0,total_latency_s,0
+asqa,Mistral 7B,65.0,tgs_tokens_s,0
+asqa,Mistral 7B,65.0,generated_tokens,0
+asqa,Mistral 7B,65.0,rougeLsum,0
+asqa,Mistral 7B,65.0,disambig_f1,0
+asqa,Mistral 7B,65.0,disambig_em,0
+squad,Qwen 2.5 7B,0.0,rouge1,10
+squad,Qwen 2.5 7B,0.0,rouge2,10
+squad,Qwen 2.5 7B,0.0,rougeL,10
+squad,Qwen 2.5 7B,0.0,bertscore_precision,10
+squad,Qwen 2.5 7B,0.0,bertscore_recall,10
+squad,Qwen 2.5 7B,0.0,bertscore_f1,10
+squad,Qwen 2.5 7B,0.0,ttft_s,10
+squad,Qwen 2.5 7B,0.0,total_latency_s,10
+squad,Qwen 2.5 7B,0.0,tgs_tokens_s,10
+squad,Qwen 2.5 7B,0.0,generated_tokens,10
+squad,Qwen 2.5 7B,0.0,exact_match,10
+squad,Qwen 2.5 7B,0.0,token_f1,10
+squad,Qwen 2.5 7B,0.5,rouge1,99
+squad,Qwen 2.5 7B,0.5,rouge2,99
+squad,Qwen 2.5 7B,0.5,rougeL,99
+squad,Qwen 2.5 7B,0.5,bertscore_precision,99
+squad,Qwen 2.5 7B,0.5,bertscore_recall,99
+squad,Qwen 2.5 7B,0.5,bertscore_f1,99
+squad,Qwen 2.5 7B,0.5,ttft_s,99
+squad,Qwen 2.5 7B,0.5,total_latency_s,99
+squad,Qwen 2.5 7B,0.5,tgs_tokens_s,99
+squad,Qwen 2.5 7B,0.5,generated_tokens,99
+squad,Qwen 2.5 7B,0.5,exact_match,99
+squad,Qwen 2.5 7B,0.5,token_f1,99
+squad,Qwen 2.5 7B,3.0,rouge1,100
+squad,Qwen 2.5 7B,3.0,rouge2,100
+squad,Qwen 2.5 7B,3.0,rougeL,100
+squad,Qwen 2.5 7B,3.0,bertscore_precision,100
+squad,Qwen 2.5 7B,3.0,bertscore_recall,100
+squad,Qwen 2.5 7B,3.0,bertscore_f1,100
+squad,Qwen 2.5 7B,3.0,ttft_s,100
+squad,Qwen 2.5 7B,3.0,total_latency_s,100
+squad,Qwen 2.5 7B,3.0,tgs_tokens_s,100
+squad,Qwen 2.5 7B,3.0,generated_tokens,100
+squad,Qwen 2.5 7B,3.0,exact_match,100
+squad,Qwen 2.5 7B,3.0,token_f1,100
+squad,Qwen 2.5 7B,25.0,rouge1,99
+squad,Qwen 2.5 7B,25.0,rouge2,99
+squad,Qwen 2.5 7B,25.0,rougeL,99
+squad,Qwen 2.5 7B,25.0,bertscore_precision,99
+squad,Qwen 2.5 7B,25.0,bertscore_recall,99
+squad,Qwen 2.5 7B,25.0,bertscore_f1,99
+squad,Qwen 2.5 7B,25.0,ttft_s,99
+squad,Qwen 2.5 7B,25.0,total_latency_s,99
+squad,Qwen 2.5 7B,25.0,tgs_tokens_s,99
+squad,Qwen 2.5 7B,25.0,generated_tokens,99
+squad,Qwen 2.5 7B,25.0,exact_match,99
+squad,Qwen 2.5 7B,25.0,token_f1,99
+squad,Qwen 2.5 7B,65.0,rouge1,0
+squad,Qwen 2.5 7B,65.0,rouge2,0
+squad,Qwen 2.5 7B,65.0,rougeL,0
+squad,Qwen 2.5 7B,65.0,bertscore_precision,0
+squad,Qwen 2.5 7B,65.0,bertscore_recall,0
+squad,Qwen 2.5 7B,65.0,bertscore_f1,0
+squad,Qwen 2.5 7B,65.0,ttft_s,0
+squad,Qwen 2.5 7B,65.0,total_latency_s,0
+squad,Qwen 2.5 7B,65.0,tgs_tokens_s,0
+squad,Qwen 2.5 7B,65.0,generated_tokens,0
+squad,Qwen 2.5 7B,65.0,exact_match,0
+squad,Qwen 2.5 7B,65.0,token_f1,0
+squad,Mistral 7B,0.0,rouge1,10
+squad,Mistral 7B,0.0,rouge2,10
+squad,Mistral 7B,0.0,rougeL,10
+squad,Mistral 7B,0.0,bertscore_precision,10
+squad,Mistral 7B,0.0,bertscore_recall,10
+squad,Mistral 7B,0.0,bertscore_f1,10
+squad,Mistral 7B,0.0,ttft_s,10
+squad,Mistral 7B,0.0,total_latency_s,10
+squad,Mistral 7B,0.0,tgs_tokens_s,10
+squad,Mistral 7B,0.0,generated_tokens,10
+squad,Mistral 7B,0.0,exact_match,10
+squad,Mistral 7B,0.0,token_f1,10
+squad,Mistral 7B,0.5,rouge1,100
+squad,Mistral 7B,0.5,rouge2,100
+squad,Mistral 7B,0.5,rougeL,100
+squad,Mistral 7B,0.5,bertscore_precision,100
+squad,Mistral 7B,0.5,bertscore_recall,100
+squad,Mistral 7B,0.5,bertscore_f1,100
+squad,Mistral 7B,0.5,ttft_s,100
+squad,Mistral 7B,0.5,total_latency_s,100
+squad,Mistral 7B,0.5,tgs_tokens_s,100
+squad,Mistral 7B,0.5,generated_tokens,100
+squad,Mistral 7B,0.5,exact_match,100
+squad,Mistral 7B,0.5,token_f1,100
+squad,Mistral 7B,3.0,rouge1,100
+squad,Mistral 7B,3.0,rouge2,100
+squad,Mistral 7B,3.0,rougeL,100
+squad,Mistral 7B,3.0,bertscore_precision,100
+squad,Mistral 7B,3.0,bertscore_recall,100
+squad,Mistral 7B,3.0,bertscore_f1,100
+squad,Mistral 7B,3.0,ttft_s,100
+squad,Mistral 7B,3.0,total_latency_s,100
+squad,Mistral 7B,3.0,tgs_tokens_s,100
+squad,Mistral 7B,3.0,generated_tokens,100
+squad,Mistral 7B,3.0,exact_match,100
+squad,Mistral 7B,3.0,token_f1,100
+squad,Mistral 7B,25.0,rouge1,100
+squad,Mistral 7B,25.0,rouge2,100
+squad,Mistral 7B,25.0,rougeL,100
+squad,Mistral 7B,25.0,bertscore_precision,100
+squad,Mistral 7B,25.0,bertscore_recall,100
+squad,Mistral 7B,25.0,bertscore_f1,100
+squad,Mistral 7B,25.0,ttft_s,100
+squad,Mistral 7B,25.0,total_latency_s,100
+squad,Mistral 7B,25.0,tgs_tokens_s,100
+squad,Mistral 7B,25.0,generated_tokens,100
+squad,Mistral 7B,25.0,exact_match,100
+squad,Mistral 7B,25.0,token_f1,100
+squad,Mistral 7B,65.0,rouge1,0
+squad,Mistral 7B,65.0,rouge2,0
+squad,Mistral 7B,65.0,rougeL,0
+squad,Mistral 7B,65.0,bertscore_precision,0
+squad,Mistral 7B,65.0,bertscore_recall,0
+squad,Mistral 7B,65.0,bertscore_f1,0
+squad,Mistral 7B,65.0,ttft_s,0
+squad,Mistral 7B,65.0,total_latency_s,0
+squad,Mistral 7B,65.0,tgs_tokens_s,0
+squad,Mistral 7B,65.0,generated_tokens,0
+squad,Mistral 7B,65.0,exact_match,0
+squad,Mistral 7B,65.0,token_f1,0

@@ -1,0 +1,19 @@
+0.00.121.369 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.212.396 W srv  llama_server: -----------------
+0.00.212.404 W srv  llama_server: CORS is set to allow all origins ('*') and no API key is set
+0.00.212.404 W srv  llama_server: this can be a security risk (cross-origin attacks)
+0.00.212.404 W srv  llama_server: more info: https://github.com/ggml-org/llama.cpp/pull/25655
+0.00.212.405 W srv  llama_server: -----------------
+0.00.214.111 I srv    load_model: loading model '/home/orinagx/maraia/baseline_gpu/models/Mistral-7B-Instruct-v0.3-Q8_0/Mistral-7B-Instruct-v0.3-Q8_0.gguf'
+0.04.247.212 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.04.255.442 I srv  llama_server: model loaded
+0.04.255.454 I srv  llama_server: listening on http://127.0.0.1:8080
+0.05.091.846 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.05.091.929 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.07.661.302 I slot print_timing: id  0 | task 0 | prompt eval time =     198.01 ms /   117 tokens (    1.69 ms per token,   590.89 tokens per second)
+0.07.661.317 I slot print_timing: id  0 | task 0 |        eval time =    2371.26 ms /    50 tokens (   47.43 ms per token,    21.09 tokens per second)
+0.07.661.320 I slot print_timing: id  0 | task 0 |       total time =    2569.27 ms /   167 tokens
+0.07.661.332 I slot print_timing: id  0 | task 0 |    graphs reused =         49
+0.07.661.428 I slot      release: id  0 | task 0 | stop processing: n_tokens = 166, truncated = 0
+0.07.671.361 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 0.319 (> 0.100 thold), f_keep = 0.633
+0.07.671.445 I slot launch_slot_: id  0 | task 51 | processing task, is_child = 0

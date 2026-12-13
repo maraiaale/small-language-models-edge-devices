@@ -1,0 +1,44 @@
+SECONDA CAMPAGNA IRQ ORANGE PI - BOXPLOT STILE PRIMA CAMPAGNA
+============================================================
+
+Il pacchetto include:
+- AVVIA_PLOT_SECONDA_IRQ.ps1: un solo avvio per scoring (se mancante) e plot.
+- genera_grafici_seconda_irq.py: crea figure dal CSV calcolato.
+- calcola_metriche_seconda_irq.py e i suoi file ausiliari: scoring originale della seconda campagna.
+
+PROCEDURA WINDOWS POWERSHELL 5.1
+--------------------------------
+$root = 'C:\Users\researcher\Desktop\TESI_ASQA\seconda_fi_irq_orange'
+Expand-Archive "$env:USERPROFILE\Downloads\GRAFICI_IRQ_SECONDA_CAMPAGNA.zip" -DestinationPath "$root\SCORING_IRQ2" -Force
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$root\SCORING_IRQ2\AVVIA_PLOT_SECONDA_IRQ.ps1"
+
+Se sono gia' state calcolate le metriche e vuoi SOLO rigenerare i grafici:
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$root\SCORING_IRQ2\AVVIA_PLOT_SECONDA_IRQ.ps1" -SoloGrafici
+
+Se vuoi ricalcolare le metriche da originali (con cache):
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$root\SCORING_IRQ2\AVVIA_PLOT_SECONDA_IRQ.ps1" -RicalcolaMetriche
+
+OUTPUT NUOVO: $root\GRAFICI_SECONDA_CAMPAGNA_IRQ\
+  completo\asqa e completo\squad
+  per_irq\rknpu_irq_core0, rknpu_irq_core1, rknpu_irq_core2\asqa|squad
+  per_modello\qwen, mistral\asqa|squad
+  per_famiglia\f,g,p_q1\asqa|squad
+  INVENTARIO_GRAFICI.csv
+  COPERTURA_METRICHE_E_RIPETIZIONI.csv
+  METRICHE_NON_DISPONIBILI.csv (solo se necessario)
+
+GRAFICA:
+  colore target: IRQ core0 rosso, core1 azzurro petrolio, core2 marrone
+  Qwen senza tratteggio, Mistral con trama diagonale
+  asse x: configurazioni ORIGINALI f14, g0p5, q1, ...
+  outlier nascosti SOLO nel grafico; dati e calcoli non cambiano
+  nessun KP automaticamente dedotto da risposte mancanti
+  asse Y stringe il campo intorno ai baffi dei boxplot, dove possibile
+
+NOTA METODOLOGICA:
+  Le lettere f/g/p/q1 non vengono interpretate come tempi o intensita' senza log.
+  Qwen proviene da cartelle sotto 25s. Mistral non contiene il livello 25s
+  esplicito: verificare nei log prima di attribuirgli tale durata.
+  Il numero di osservazioni e' dato dalle metriche REALMENTE presenti, non
+  viene imposta la dimensione 10 se la campagna e' incompleta.
+  Il salvataggio non tocca i grafici e i dati della prima campagna.

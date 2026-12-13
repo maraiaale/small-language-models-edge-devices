@@ -1,0 +1,61 @@
+2026-11-14T10:37:32,072839+01:00 orin_fault_injector: disabled
+2026-11-14T10:37:32,095983+01:00 orin_fault_injector: disabled
+2026-11-14T10:37:32,128084+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:37:32,162686+01:00 orin_fault_injector: max_corruptions = 61
+2026-11-14T10:37:32,176516+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:37:34,360228+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:37:47,283493+01:00 orin_fault_injector: disabled
+2026-11-14T10:37:47,300670+01:00 orin_fault_injector: disabled
+2026-11-14T10:37:47,329507+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:37:47,363181+01:00 orin_fault_injector: max_corruptions = 62
+2026-11-14T10:37:47,378040+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:37:49,564449+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:38:00,332514+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:00,351044+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:00,381725+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:38:00,416287+01:00 orin_fault_injector: max_corruptions = 63
+2026-11-14T10:38:00,430622+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:38:02,616616+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:38:13,576949+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:13,595049+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:13,622244+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:38:13,653817+01:00 orin_fault_injector: max_corruptions = 64
+2026-11-14T10:38:13,668809+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:38:15,860722+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:38:26,635189+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:26,653074+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:26,682174+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:38:26,716346+01:00 orin_fault_injector: max_corruptions = 65
+2026-11-14T10:38:26,731238+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:38:28,916996+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:38:39,519702+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:39,537587+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:39,566077+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:38:39,599430+01:00 orin_fault_injector: max_corruptions = 66
+2026-11-14T10:38:39,612204+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:38:41,805043+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:38:53,079382+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:53,097347+01:00 orin_fault_injector: disabled
+2026-11-14T10:38:53,125575+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:38:53,162271+01:00 orin_fault_injector: max_corruptions = 67
+2026-11-14T10:38:53,176065+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:38:55,361203+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:39:08,512350+01:00 orin_fault_injector: disabled
+2026-11-14T10:39:08,530354+01:00 orin_fault_injector: disabled
+2026-11-14T10:39:08,560935+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:39:08,593931+01:00 orin_fault_injector: max_corruptions = 68
+2026-11-14T10:39:08,608017+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:39:10,797369+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:39:25,239811+01:00 orin_fault_injector: disabled
+2026-11-14T10:39:25,257634+01:00 orin_fault_injector: disabled
+2026-11-14T10:39:25,287218+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:39:25,323999+01:00 orin_fault_injector: max_corruptions = 69
+2026-11-14T10:39:25,338127+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:39:27,521579+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:39:38,286965+01:00 orin_fault_injector: disabled
+2026-11-14T10:39:38,305355+01:00 orin_fault_injector: disabled
+2026-11-14T10:39:38,336638+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:39:38,373987+01:00 orin_fault_injector: max_corruptions = 70
+2026-11-14T10:39:38,388530+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:39:40,577760+01:00 orin_fault_injector: OPEN_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_open
+2026-11-14T10:39:53,744751+01:00 orin_fault_injector: disabled

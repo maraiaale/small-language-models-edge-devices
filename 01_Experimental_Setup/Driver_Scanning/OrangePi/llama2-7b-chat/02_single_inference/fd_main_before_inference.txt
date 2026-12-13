@@ -1,0 +1,13 @@
+total 0
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 0 -> /dev/pts/1
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 1 -> /dev/pts/1
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:47 12 -> pipe:[39144]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 14 -> socket:[43027]
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:47 15 -> pipe:[39145]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 2 -> /dev/pts/1
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:47 3 -> /home/orangepi/rkllama/src/rkllama/config/logs/rkllama_server.log
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 4 -> socket:[38417]
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:47 6 -> pipe:[39142]
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:47 7 -> pipe:[39142]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 8 -> /dev/shm/pym-3086-re9ilom0 (deleted)
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 9 -> /dev/shm/pym-3086-re9ilom0 (deleted)

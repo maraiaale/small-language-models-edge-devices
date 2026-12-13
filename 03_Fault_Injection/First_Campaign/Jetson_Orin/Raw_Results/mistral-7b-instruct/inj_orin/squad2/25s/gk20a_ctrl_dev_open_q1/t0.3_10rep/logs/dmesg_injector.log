@@ -1,0 +1,5 @@
+2026-11-17T06:10:32,188353+01:00 orin_fault_injector: disabled
+2026-11-17T06:10:32,208691+01:00 orin_fault_injector: disabled
+2026-11-17T06:10:32,237588+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-17T06:10:32,267337+01:00 orin_fault_injector: max_corruptions = 1
+2026-11-17T06:10:32,282473+01:00 orin_fault_injector: ENABLED

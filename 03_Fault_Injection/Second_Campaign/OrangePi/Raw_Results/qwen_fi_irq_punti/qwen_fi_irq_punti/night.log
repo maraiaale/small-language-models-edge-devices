@@ -1,0 +1,260 @@
+2026-11-26 17:47:58 TUTTE LE CELLE FATTE
+2026-11-26 17:49:09 === avvio #1 up 13 hours, 27 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 17:49:09 AVVIO irq0 squad2 pq=11 tag=_f11 reps=10 (tentativo 1)
+2026-11-26 17:59:45 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 18:00:05 FINE irq0squad2_f11 rc=0 rep_ok=10
+2026-11-26 18:00:06 AVVIO irq1 squad2 pq=11 tag=_f11 reps=10 (tentativo 1)
+2026-11-26 18:10:41 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 18:11:01 FINE irq1squad2_f11 rc=0 rep_ok=10
+2026-11-26 18:11:01 AVVIO irq2 squad2 pq=11 tag=_f11 reps=10 (tentativo 1)
+2026-11-26 18:21:37 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 18:21:57 FINE irq2squad2_f11 rc=0 rep_ok=10
+2026-11-26 18:21:57 AVVIO irq0 squad2 pq=9 tag=_p9 reps=10 (tentativo 1)
+2026-11-26 18:32:33 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 18:32:53 FINE irq0squad2_p9 rc=0 rep_ok=10
+2026-11-26 18:32:53 AVVIO irq1 squad2 pq=9 tag=_p9 reps=10 (tentativo 1)
+2026-11-26 18:43:29 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 18:43:49 FINE irq1squad2_p9 rc=0 rep_ok=10
+2026-11-26 18:43:50 AVVIO irq2 squad2 pq=9 tag=_p9 reps=10 (tentativo 1)
+2026-11-26 18:54:26 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 18:54:46 FINE irq2squad2_p9 rc=0 rep_ok=10
+2026-11-26 18:54:46 AVVIO irq0 squad2 pq=8 tag=_f8 reps=10 (tentativo 1)
+2026-11-26 18:17:37 === avvio #2 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 18:17:38 AVVIO irq1 squad2 pq=8 tag=_f8 reps=10 (tentativo 1)
+2026-11-26 19:31:26 === avvio #3 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 19:31:26 rinominata cella parziale irq1squad2_f8 (ok=0)
+2026-11-26 19:31:26 AVVIO irq1 squad2 pq=8 tag=_f8 reps=10 (tentativo 2)
+2026-11-26 19:48:19 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 19:48:39 FINE irq1squad2_f8 rc=0 rep_ok=10
+2026-11-26 19:48:39 AVVIO irq2 squad2 pq=8 tag=_f8 reps=10 (tentativo 1)
+2026-11-26 19:52:31 === avvio #4 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 19:52:31 rinominata cella parziale irq2squad2_f8 (ok=1)
+2026-11-26 19:52:31 AVVIO irq2 squad2 pq=8 tag=_f8 reps=10 (tentativo 2)
+2026-11-26 20:08:35 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 20:08:55 FINE irq2squad2_f8 rc=0 rep_ok=10
+2026-11-26 20:08:55 AVVIO irq0 squad2 pq=5.5 tag=_f5p5 reps=10 (tentativo 1)
+2026-11-26 20:23:53 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 20:24:13 FINE irq0squad2_f5p5 rc=0 rep_ok=10
+2026-11-26 20:24:13 AVVIO irq1 squad2 pq=5.5 tag=_f5p5 reps=10 (tentativo 1)
+2026-11-26 20:26:27 === avvio #5 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 20:26:28 rinominata cella parziale irq1squad2_f5p5 (ok=0)
+2026-11-26 20:26:28 AVVIO irq1 squad2 pq=5.5 tag=_f5p5 reps=10 (tentativo 2)
+2026-11-26 20:31:14 NPU bloccata durante irq1squad2_f5p5: riavvio
+2026-11-26 20:33:39 === avvio #6 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 20:33:40 rinominata cella parziale irq1squad2_f5p5 (ok=1)
+2026-11-26 20:33:40 AVVIO irq1 squad2 pq=5.5 tag=_f5p5 reps=10 (tentativo 3)
+2026-11-26 20:50:43 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 20:51:03 FINE irq1squad2_f5p5 rc=0 rep_ok=10
+2026-11-26 20:51:03 AVVIO irq2 squad2 pq=5.5 tag=_f5p5 reps=10 (tentativo 1)
+2026-11-26 21:06:13 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 21:06:33 FINE irq2squad2_f5p5 rc=0 rep_ok=10
+2026-11-26 21:06:34 AVVIO irq0 squad2 pq=4 tag=_f4 reps=10 (tentativo 1)
+2026-11-26 21:21:42 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 21:22:02 FINE irq0squad2_f4 rc=0 rep_ok=10
+2026-11-26 21:22:02 AVVIO irq1 squad2 pq=4 tag=_f4 reps=10 (tentativo 1)
+2026-11-26 21:37:10 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 21:37:30 FINE irq1squad2_f4 rc=0 rep_ok=10
+2026-11-26 21:37:31 AVVIO irq2 squad2 pq=4 tag=_f4 reps=10 (tentativo 1)
+2026-11-26 21:39:59 === avvio #7 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 21:40:00 rinominata cella parziale irq2squad2_f4 (ok=0)
+2026-11-26 21:40:00 AVVIO irq2 squad2 pq=4 tag=_f4 reps=10 (tentativo 2)
+2026-11-26 21:57:18 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 21:57:38 FINE irq2squad2_f4 rc=0 rep_ok=10
+2026-11-26 21:57:38 AVVIO irq0 asqa pq=20 tag=_f20 reps=10 (tentativo 1)
+2026-11-26 22:15:50 === avvio #8 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 22:15:51 rinominata cella parziale irq0asqa_f20 (ok=8)
+2026-11-26 22:15:51 AVVIO irq0 asqa pq=20 tag=_f20 reps=10 (tentativo 2)
+2026-11-26 22:37:39 FINE irq0asqa_f20 rc=0 rep_ok=10
+2026-11-26 22:37:39 AVVIO irq1 asqa pq=20 tag=_f20 reps=10 (tentativo 1)
+2026-11-26 22:46:38 === avvio #9 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 22:46:38 rinominata cella parziale irq1asqa_f20 (ok=3)
+2026-11-26 22:46:38 AVVIO irq1 asqa pq=20 tag=_f20 reps=10 (tentativo 2)
+2026-11-26 23:03:15 === avvio #10 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 23:03:16 rinominata cella parziale irq1asqa_f20 (ok=6)
+2026-11-26 23:03:16 AVVIO irq1 asqa pq=20 tag=_f20 reps=10 (tentativo 3)
+2026-11-26 23:22:05 === avvio #11 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 23:22:05 rinominata cella parziale irq1asqa_f20 (ok=7)
+2026-11-26 23:22:05 AVVIO irq1 asqa pq=20 tag=_f20 reps=10 (tentativo 4)
+2026-11-26 23:44:04 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-26 23:44:25 FINE irq1asqa_f20 rc=0 rep_ok=10
+2026-11-26 23:44:25 AVVIO irq2 asqa pq=20 tag=_f20 reps=10 (tentativo 1)
+2026-11-26 23:47:09 === avvio #12 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-26 23:47:09 rinominata cella parziale irq2asqa_f20 (ok=0)
+2026-11-26 23:47:10 AVVIO irq2 asqa pq=20 tag=_f20 reps=10 (tentativo 2)
+2026-11-27 00:04:07 === avvio #13 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 00:04:08 rinominata cella parziale irq2asqa_f20 (ok=6)
+2026-11-27 00:04:08 AVVIO irq2 asqa pq=20 tag=_f20 reps=10 (tentativo 3)
+2026-11-27 00:18:55 === avvio #14 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 00:18:56 rinominata cella parziale irq2asqa_f20 (ok=5)
+2026-11-27 00:18:56 AVVIO irq2 asqa pq=20 tag=_f20 reps=10 (tentativo 4)
+2026-11-27 00:40:43 FINE irq2asqa_f20 rc=0 rep_ok=10
+2026-11-27 00:40:44 AVVIO irq0 asqa pq=14 tag=_f14 reps=10 (tentativo 1)
+2026-11-27 00:45:26 === avvio #15 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 00:45:26 rinominata cella parziale irq0asqa_f14 (ok=1)
+2026-11-27 00:45:26 AVVIO irq0 asqa pq=14 tag=_f14 reps=10 (tentativo 2)
+2026-11-27 01:08:57 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 01:09:17 FINE irq0asqa_f14 rc=0 rep_ok=10
+2026-11-27 01:09:17 AVVIO irq1 asqa pq=14 tag=_f14 reps=10 (tentativo 1)
+2026-11-27 01:27:40 === avvio #16 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 01:27:41 rinominata cella parziale irq1asqa_f14 (ok=8)
+2026-11-27 01:27:41 AVVIO irq1 asqa pq=14 tag=_f14 reps=10 (tentativo 2)
+2026-11-27 01:38:24 === avvio #17 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 01:38:25 rinominata cella parziale irq1asqa_f14 (ok=3)
+2026-11-27 01:38:25 AVVIO irq1 asqa pq=14 tag=_f14 reps=10 (tentativo 3)
+2026-11-27 01:45:08 === avvio #18 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 01:45:09 rinominata cella parziale irq1asqa_f14 (ok=1)
+2026-11-27 01:45:09 AVVIO irq1 asqa pq=14 tag=_f14 reps=10 (tentativo 4)
+2026-11-27 02:07:38 === avvio #19 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 02:07:39 rinominata cella parziale irq1asqa_f14 (ok=9)
+2026-11-27 02:07:39 AVVIO irq1 asqa pq=14 tag=_f14 reps=10 (tentativo 5)
+2026-11-27 02:34:39 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 02:34:59 FINE irq1asqa_f14 rc=0 rep_ok=10
+2026-11-27 02:34:59 AVVIO irq2 asqa pq=14 tag=_f14 reps=10 (tentativo 1)
+2026-11-27 02:43:27 === avvio #20 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 02:43:28 rinominata cella parziale irq2asqa_f14 (ok=3)
+2026-11-27 02:43:28 AVVIO irq2 asqa pq=14 tag=_f14 reps=10 (tentativo 2)
+2026-11-27 03:06:22 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 03:06:42 FINE irq2asqa_f14 rc=0 rep_ok=10
+2026-11-27 03:06:42 AVVIO irq0 asqa pq=9 tag=_f9 reps=10 (tentativo 1)
+2026-11-27 03:27:21 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 03:27:41 FINE irq0asqa_f9 rc=0 rep_ok=10
+2026-11-27 03:27:41 AVVIO irq1 asqa pq=9 tag=_f9 reps=10 (tentativo 1)
+2026-11-27 03:48:28 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 03:48:48 FINE irq1asqa_f9 rc=0 rep_ok=10
+2026-11-27 03:48:48 AVVIO irq2 asqa pq=9 tag=_f9 reps=10 (tentativo 1)
+2026-11-27 03:52:53 === avvio #21 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 03:52:53 rinominata cella parziale irq2asqa_f9 (ok=1)
+2026-11-27 03:52:53 AVVIO irq2 asqa pq=9 tag=_f9 reps=10 (tentativo 2)
+2026-11-27 04:16:08 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 04:16:28 FINE irq2asqa_f9 rc=0 rep_ok=10
+2026-11-27 04:16:28 AVVIO irq0 asqa pq=7 tag=_f7 reps=10 (tentativo 1)
+2026-11-27 04:19:15 === avvio #22 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 04:19:16 rinominata cella parziale irq0asqa_f7 (ok=0)
+2026-11-27 04:19:16 AVVIO irq0 asqa pq=7 tag=_f7 reps=10 (tentativo 2)
+2026-11-27 04:42:16 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 04:42:36 FINE irq0asqa_f7 rc=0 rep_ok=10
+2026-11-27 04:42:36 AVVIO irq1 asqa pq=7 tag=_f7 reps=10 (tentativo 1)
+2026-11-27 04:47:14 === avvio #23 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 04:47:14 rinominata cella parziale irq1asqa_f7 (ok=1)
+2026-11-27 04:47:14 AVVIO irq1 asqa pq=7 tag=_f7 reps=10 (tentativo 2)
+2026-11-27 05:10:13 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 05:10:33 FINE irq1asqa_f7 rc=0 rep_ok=10
+2026-11-27 05:10:33 AVVIO irq2 asqa pq=7 tag=_f7 reps=10 (tentativo 1)
+2026-11-27 05:31:00 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 05:31:20 FINE irq2asqa_f7 rc=0 rep_ok=10
+2026-11-27 05:31:21 AVVIO irq0 asqa pq=3.6 tag=_f3p6 reps=10 (tentativo 1)
+2026-11-27 05:52:17 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 05:52:37 FINE irq0asqa_f3p6 rc=0 rep_ok=10
+2026-11-27 05:52:37 AVVIO irq1 asqa pq=3.6 tag=_f3p6 reps=10 (tentativo 1)
+2026-11-27 06:13:09 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 06:13:29 FINE irq1asqa_f3p6 rc=0 rep_ok=10
+2026-11-27 06:13:29 AVVIO irq2 asqa pq=3.6 tag=_f3p6 reps=10 (tentativo 1)
+2026-11-27 06:34:13 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 06:34:33 FINE irq2asqa_f3p6 rc=0 rep_ok=10
+2026-11-27 06:34:33 AVVIO irq0 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 1)
+2026-11-27 06:38:34 NPU bloccata durante irq0squad2_f2p2: riavvio
+2026-11-27 06:41:00 === avvio #24 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 06:41:01 rinominata cella parziale irq0squad2_f2p2 (ok=2)
+2026-11-27 06:41:01 AVVIO irq0 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 2)
+2026-11-27 06:45:32 === avvio #25 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 06:45:32 rinominata cella parziale irq0squad2_f2p2 (ok=0)
+2026-11-27 06:45:32 AVVIO irq0 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 3)
+2026-11-27 06:51:31 === avvio #26 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 06:51:32 rinominata cella parziale irq0squad2_f2p2 (ok=1)
+2026-11-27 06:51:32 AVVIO irq0 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 4)
+2026-11-27 07:08:30 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 07:08:50 FINE irq0squad2_f2p2 rc=0 rep_ok=10
+2026-11-27 07:08:50 AVVIO irq1 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 1)
+2026-11-27 07:23:40 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 07:24:00 FINE irq1squad2_f2p2 rc=0 rep_ok=10
+2026-11-27 07:24:00 AVVIO irq2 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 1)
+2026-11-27 07:42:46 NPU bloccata durante irq2squad2_f2p2: riavvio
+2026-11-27 07:44:43 === avvio #27 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 07:44:44 rinominata cella parziale irq2squad2_f2p2 (ok=2)
+2026-11-27 07:44:44 AVVIO irq2 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 2)
+2026-11-27 07:58:46 === avvio #28 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 07:58:47 rinominata cella parziale irq2squad2_f2p2 (ok=7)
+2026-11-27 07:58:47 AVVIO irq2 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 3)
+2026-11-27 08:29:19 === avvio #29 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 08:29:20 rinominata cella parziale irq2squad2_f2p2 (ok=0)
+2026-11-27 08:29:20 AVVIO irq2 squad2 pq=2.2 tag=_f2p2 reps=10 (tentativo 4)
+2026-11-27 08:46:24 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 08:46:44 FINE irq2squad2_f2p2 rc=0 rep_ok=10
+2026-11-27 08:46:45 AVVIO irq0 squad2 pq=1.5 tag=_g1p5 reps=10 (tentativo 1)
+2026-11-27 08:57:25 NPU bloccata durante irq0squad2_g1p5: riavvio
+2026-11-27 08:59:59 === avvio #30 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 09:00:00 rinominata cella parziale irq0squad2_g1p5 (ok=7)
+2026-11-27 09:00:00 AVVIO irq0 squad2 pq=1.5 tag=_g1p5 reps=10 (tentativo 2)
+2026-11-27 09:14:01 NPU bloccata durante irq0squad2_g1p5: riavvio
+2026-11-27 09:16:21 === avvio #31 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 09:16:22 rinominata cella parziale irq0squad2_g1p5 (ok=8)
+2026-11-27 09:16:22 AVVIO irq0 squad2 pq=1.5 tag=_g1p5 reps=10 (tentativo 3)
+2026-11-27 09:23:50 NPU bloccata durante irq0squad2_g1p5: riavvio
+2026-11-27 09:26:25 === avvio #32 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 09:26:26 rinominata cella parziale irq0squad2_g1p5 (ok=3)
+2026-11-27 09:26:26 AVVIO irq0 squad2 pq=1.5 tag=_g1p5 reps=10 (tentativo 4)
+2026-11-27 09:36:36 NPU bloccata durante irq0squad2_g1p5: riavvio
+2026-11-27 09:39:05 === avvio #33 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 09:39:06 rinominata cella parziale irq0squad2_g1p5 (ok=5)
+2026-11-27 09:39:06 AVVIO irq0 squad2 pq=1.5 tag=_g1p5 reps=10 (tentativo 5)
+2026-11-27 09:56:24 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 09:56:44 FINE irq0squad2_g1p5 rc=0 rep_ok=10
+2026-11-27 09:56:44 AVVIO irq1 squad2 pq=1.5 tag=_g1p5 reps=10 (tentativo 1)
+2026-11-27 10:11:41 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 10:12:01 FINE irq1squad2_g1p5 rc=0 rep_ok=10
+2026-11-27 10:12:02 AVVIO irq2 squad2 pq=1.5 tag=_g1p5 reps=10 (tentativo 1)
+2026-11-27 10:26:53 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 10:27:13 FINE irq2squad2_g1p5 rc=0 rep_ok=10
+2026-11-27 10:27:13 AVVIO irq0 squad2 pq=1 tag=_g1 reps=10 (tentativo 1)
+2026-11-27 10:42:14 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 10:42:34 FINE irq0squad2_g1 rc=0 rep_ok=10
+2026-11-27 10:42:35 AVVIO irq1 squad2 pq=1 tag=_g1 reps=10 (tentativo 1)
+2026-11-27 10:56:20 FINE irq1squad2_g1 rc=0 rep_ok=10
+2026-11-27 10:56:20 AVVIO irq2 squad2 pq=1 tag=_g1 reps=10 (tentativo 1)
+2026-11-27 11:11:24 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 11:11:44 FINE irq2squad2_g1 rc=0 rep_ok=10
+2026-11-27 11:11:45 AVVIO irq0 squad2 pq=0.5 tag=_g0p5 reps=10 (tentativo 1)
+2026-11-27 11:28:01 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 11:28:21 FINE irq0squad2_g0p5 rc=0 rep_ok=10
+2026-11-27 11:28:21 AVVIO irq1 squad2 pq=0.5 tag=_g0p5 reps=10 (tentativo 1)
+2026-11-27 11:29:37 NPU bloccata durante irq1squad2_g0p5: riavvio
+2026-11-27 11:31:56 === avvio #34 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 11:31:57 rinominata cella parziale irq1squad2_g0p5 (ok=0)
+2026-11-27 11:31:57 AVVIO irq1 squad2 pq=0.5 tag=_g0p5 reps=10 (tentativo 2)
+2026-11-27 11:48:03 NPU bloccata durante irq1squad2_g0p5: riavvio
+2026-11-27 11:50:15 === avvio #35 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 11:50:16 rinominata cella parziale irq1squad2_g0p5 (ok=9)
+2026-11-27 11:50:16 AVVIO irq1 squad2 pq=0.5 tag=_g0p5 reps=10 (tentativo 3)
+2026-11-27 12:18:55 === avvio #36 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 12:18:56 rinominata cella parziale irq1squad2_g0p5 (ok=6)
+2026-11-27 12:18:56 AVVIO irq1 squad2 pq=0.5 tag=_g0p5 reps=10 (tentativo 4)
+2026-11-27 12:37:47 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 12:38:07 FINE irq1squad2_g0p5 rc=0 rep_ok=10
+2026-11-27 12:38:07 AVVIO irq2 squad2 pq=0.5 tag=_g0p5 reps=10 (tentativo 1)
+2026-11-27 12:54:26 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 12:54:46 FINE irq2squad2_g0p5 rc=0 rep_ok=10
+2026-11-27 12:54:46 TUTTE LE CELLE FATTE
+2026-11-27 16:23:33 TUTTE LE CELLE FATTE
+2026-11-27 16:25:11 === avvio #37 up 4 hours, 6 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 16:25:11 AVVIO irq0 squad2 pq=6 tag=_f6 reps=10 (tentativo 1)
+2026-11-27 16:31:55 NPU bloccata durante irq0squad2_f6: riavvio
+2026-11-27 16:34:15 === avvio #38 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 16:34:16 rinominata cella parziale irq0squad2_f6 (ok=4)
+2026-11-27 16:34:16 AVVIO irq0 squad2 pq=6 tag=_f6 reps=10 (tentativo 2)
+2026-11-27 16:37:32 NPU bloccata durante irq0squad2_f6: riavvio
+2026-11-27 16:39:52 === avvio #39 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 16:39:53 rinominata cella parziale irq0squad2_f6 (ok=0)
+2026-11-27 16:39:53 AVVIO irq0 squad2 pq=6 tag=_f6 reps=10 (tentativo 3)
+2026-11-27 16:57:03 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 16:57:23 FINE irq0squad2_f6 rc=0 rep_ok=10
+2026-11-27 16:57:23 AVVIO irq1 squad2 pq=6 tag=_f6 reps=10 (tentativo 1)
+2026-11-27 17:08:05 NPU bloccata durante irq1squad2_f6: riavvio
+2026-11-27 17:10:24 === avvio #40 up 0 minutes celle=/home/orangepi/night_qwen/cells_qwen.txt
+2026-11-27 17:10:25 rinominata cella parziale irq1squad2_f6 (ok=7)
+2026-11-27 17:10:25 AVVIO irq1 squad2 pq=6 tag=_f6 reps=10 (tentativo 2)
+2026-11-27 17:27:43 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 17:28:03 FINE irq1squad2_f6 rc=0 rep_ok=10
+2026-11-27 17:28:03 AVVIO irq2 squad2 pq=6 tag=_f6 reps=10 (tentativo 1)
+2026-11-27 17:43:11 fine cella ma catena appesa: chiudo il collector dmesg
+2026-11-27 17:43:31 FINE irq2squad2_f6 rc=0 rep_ok=10
+2026-11-27 17:43:31 TUTTE LE CELLE FATTE

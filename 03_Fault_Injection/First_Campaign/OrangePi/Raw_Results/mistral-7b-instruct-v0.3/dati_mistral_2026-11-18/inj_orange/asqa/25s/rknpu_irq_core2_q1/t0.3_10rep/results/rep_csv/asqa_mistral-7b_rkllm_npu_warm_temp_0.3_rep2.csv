@@ -1,0 +1,58 @@
+execution_id,execution_number,question_id,sample_id,prompt_index,model,mode,temperature,ambiguous_question,grounded_context,context_chars,input_prompt,num_qa_pairs,ambiguity_group,qa_pairs_json,references_json,candidate,generated_tokens,ttft_s,tgs_tokens_s,total_latency_s,rss_peak_mb,cpu_avg_percent,temp_avg_c,temp_peak_c,monitor_samples,stream_chunk_count,candidate_path,run_log_path
+7204208827008494698_exe_1_temp_0_3,1,7204208827008494698,7204208827008494698,1,mistral-7b-instruct-v0.3,warm,0.3,When did spain win their first world cup?,"The Spain men's national basketball team (Spanish: Selección Española de Baloncesto) represents Spain in international basketball competitions.
+
+With both the Netherlands and Spain attempting to win their first FIFA World Cup, the 2010 final became the sixth final to be contested between non-former champions after 1930, 1934, 1954, 1958, and 1978.
+
+The 2010 FIFA World Cup was the 19th FIFA World Cup, the world championship for men's national football teams.
+
+The 2006 FIBA World Championship was the 15th FIBA World Championship, the international basketball world championship for men's teams.
+
+The tournament was won by Spain, who, in the championship final, beat Greece, 70–47, to finish the tournament having won all nine games played.",743,"Context:
+The Spain men's national basketball team (Spanish: Selección Española de Baloncesto) represents Spain in international basketball competitions.
+
+With both the Netherlands and Spain attempting to win their first FIFA World Cup, the 2010 final became the sixth final to be contested between non-former champions after 1930, 1934, 1954, 1958, and 1978.
+
+The 2010 FIFA World Cup was the 19th FIFA World Cup, the world championship for men's national football teams.
+
+The 2006 FIBA World Championship was the 15th FIBA World Championship, the international basketball world championship for men's teams.
+
+The tournament was won by Spain, who, in the championship final, beat Greece, 70–47, to finish the tournament having won all nine games played.
+
+Question:
+When did spain win their first world cup?",4,medium_3_4,"[{""context"": ""The 2010 FIFA World Cup Final (also known as the Battle of Johannesburg) was a football match that took place on 11 July 2010 at Soccer City in Johannesburg, South Africa, to determine the winner of the 2010 FIFA World Cup. Spain defeated the Netherlands 1–0 with a goal from Andrés Iniesta four minutes from the end of extra time. English referee Howard Webb was selected to officiate the match, which was marked by an unusually high number of yellow cards."", ""question"": ""Which world cup did spain win their first men's fifa world cup?"", ""short_answers"": [""19th FIFA World Cup"", ""2010 FIFA World Cup""], ""wikipage"": ""2010 FIFA World Cup Final""}, {""context"": ""The final was played on 11 July 2010 at Soccer City, Johannesburg. Spain defeated the Netherlands 1–0, after an extra time goal by Andrés Iniesta. The win gave Spain its first World Cup title. It was the first time since England in 1966 that the winners of the final wore their second-choice strip."", ""question"": ""What date did spain win their first men's fifa world cup?"", ""short_answers"": [""11 July 2010""], ""wikipage"": ""2010 FIFA World Cup Final""}, {""context"": ""No context provided"", ""question"": ""What date did spain win their first men's FIBA world cup?"", ""short_answers"": [""September 3, 2006""], ""wikipage"": null}, {""context"": ""No context provided"", ""question"": ""Which world cup did spain win their first men's FIBA world cup?"", ""short_answers"": [""15th FIBA World Championship"", ""2006 FIBA World Championship""], ""wikipage"": null}]","[""Spain’s national soccer team won their first world cup at the 2010 FIFA World Cup on 11 July 2010. That was the 19th FIFA World Cup. Spain’s men’s national basketball team won their first FIBA world cup on September 3, 2006, at the 15th FIBA World Championship, called the 2006 FIBA World Championship."", ""On September 3, 2006, Spain won the the 2006 FIBA World Championship, the 15th FIBA World Championship, which is the international basketball world championship for men's teams. Spain beat Greece in the championship final, 70–47, to finish the tournament having won all nine games played. Spain also won the 2010 FIFA World Cup, the 19th FIFA World Cup, which is the world championship for men's national football teams on 11 July 2010 at Soccer City in Johannesburg, South Africa. Both the Netherlands and Spain were attempting to win their first FIFA World Cup, but Spain defeated the Netherlands 1–0. ""]","In the first team that is, I't mientras que FußmanġHECKIFṬ não é to be able to continue the game.
+
+The answer is a 19 però, the team was 8 Question 2  from the term **B dévelopпе 20
+
+I am not sure what you gained from the book and concluded that they have Question 2 The Red ihren hand Things like this:
+
+> I have a question about the title of your question.
+
+You can find more information about the team, please let me know if you want to make it work for you.
+
+I am not sure what other resources are here to help you out.
+
+Here's
+
+    - You can't find any information on the website.
+
+Please provide more details about your Question 2.
+
+The response is usually provided by the author of the **You can find the answer for this question:
+
+> What is the number of games that have been played in the given database?
+
+I am not sure what you are trying to say, but it Will help me with the information provided, I am here to help you.
+
+I'` Question 2:
+
+> What is the number of games that were played in the tournament?
+
+The number of games played in a tournament can vary depending on the number of teams that are participating in the tournament. In a round-roโ руск The number of games played in a tournament can be determined by the number of teams participating in the tournament, as well as the number of rounds played. For example, if there are 8 teams and they each team plays against every other team once, then there would be 7 games in total. If there are 4 teams and each team plays 3 games, there will be 21 games in total.
+
+However, I don't have the exact information about the specific tournament you're referring to, so I can't give you a precise answer without more context.
+
+If you need further help, please provide more details about the tournament and its rules.
+
+I hope this helps! If you provide more information, I can help you better.
+
+I hope this helps! Let me know if you have any other questions.",476,32.16750800099999,3.086837292704533,186.37064696299967,676.91796875,0.755540625276548,42.0871518833535,44.384,822,476,/home/orangepi/baseline_npu/fault_injection/mistral-7b-instruct-v0.3/inj_orange/asqa/25s/rknpu_irq_core2_q1/t0.3_10rep/results/temp_0_3/rep_2/candidate_0001_7204208827008494698_exe_1_temp_0_3.txt,/home/orangepi/baseline_npu/fault_injection/mistral-7b-instruct-v0.3/inj_orange/asqa/25s/rknpu_irq_core2_q1/t0.3_10rep/results/temp_0_3/rep_2/run_0001_7204208827008494698_exe_1_temp_0_3.json

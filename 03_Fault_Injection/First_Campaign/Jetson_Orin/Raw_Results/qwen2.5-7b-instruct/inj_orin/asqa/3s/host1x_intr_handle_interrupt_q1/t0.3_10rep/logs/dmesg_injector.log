@@ -1,0 +1,82 @@
+2026-11-10T12:34:37,505731+01:00 orin_fault_injector: disabled
+2026-11-10T12:34:44,654560+01:00 orin_fault_injector: disabled
+2026-11-10T12:34:44,681721+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:34:44,724044+01:00 orin_fault_injector: max_corruptions = 45
+2026-11-10T12:34:44,738163+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:34:44,836600+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:34:46,325114+01:00 tegra-hda 3510000.hda: azx_get_response timeout, switching to polling mode: last cmd=0x004f0900
+2026-11-10T12:34:51,368790+01:00 orin_fault_injector: disabled
+2026-11-10T12:34:51,450251+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:06,972555+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:14,113335+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:14,147042+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:35:14,184003+01:00 orin_fault_injector: max_corruptions = 46
+2026-11-10T12:35:14,198079+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:35:14,300651+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:35:20,876502+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:20,957311+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:36,487482+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:44,313353+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:44,340400+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:35:44,377769+01:00 orin_fault_injector: max_corruptions = 47
+2026-11-10T12:35:44,393288+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:35:44,497702+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:35:51,404305+01:00 orin_fault_injector: disabled
+2026-11-10T12:35:51,485032+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:07,014999+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:14,910898+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:14,939838+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:36:14,976545+01:00 orin_fault_injector: max_corruptions = 48
+2026-11-10T12:36:14,997056+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:36:15,095249+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:36:22,048378+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:22,131125+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:37,658013+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:44,791864+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:44,818457+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:36:44,857964+01:00 orin_fault_injector: max_corruptions = 49
+2026-11-10T12:36:44,871931+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:36:44,971774+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:36:51,045883+01:00 orin_fault_injector: disabled
+2026-11-10T12:36:51,131395+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:06,685959+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:14,588561+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:14,613500+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:37:14,649728+01:00 orin_fault_injector: max_corruptions = 50
+2026-11-10T12:37:14,664119+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:37:14,776487+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:37:21,698754+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:21,780548+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:37,327784+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:45,223066+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:45,250980+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:37:45,288221+01:00 orin_fault_injector: max_corruptions = 51
+2026-11-10T12:37:45,301450+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:37:45,410665+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:37:51,927225+01:00 orin_fault_injector: disabled
+2026-11-10T12:37:52,005890+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:07,549896+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:15,395870+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:15,431791+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:38:15,470494+01:00 orin_fault_injector: max_corruptions = 52
+2026-11-10T12:38:15,484775+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:38:15,579137+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:38:22,503689+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:22,581113+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:38,137249+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:45,965314+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:45,994493+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:38:46,034839+01:00 orin_fault_injector: max_corruptions = 53
+2026-11-10T12:38:46,049293+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:38:46,148319+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:38:52,510414+01:00 orin_fault_injector: disabled
+2026-11-10T12:38:52,592285+01:00 orin_fault_injector: disabled
+2026-11-10T12:39:08,130552+01:00 orin_fault_injector: disabled
+2026-11-10T12:39:15,282433+01:00 orin_fault_injector: disabled
+2026-11-10T12:39:15,309598+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:39:15,343600+01:00 orin_fault_injector: max_corruptions = 54
+2026-11-10T12:39:15,359283+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:39:15,457001+01:00 orin_fault_injector: IRQ_DELAY: Injecting 3000 ms delay in host1x_intr_handle_interrupt
+2026-11-10T12:39:21,981675+01:00 orin_fault_injector: disabled
+2026-11-10T12:39:22,066671+01:00 orin_fault_injector: disabled
+2026-11-10T12:39:37,556306+01:00 orin_fault_injector: disabled

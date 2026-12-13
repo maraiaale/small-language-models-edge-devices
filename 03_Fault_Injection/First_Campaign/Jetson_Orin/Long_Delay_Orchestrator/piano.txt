@@ -1,0 +1,27 @@
+# ============================================================
+# piano.txt - passi eseguiti in ordine da orchestra_lunghe.sh.
+# Un passo per riga:   modello   blocco   argomento   [VARIABILE=valore ...]
+#   modello:    cartella in ~/maraia/fault_injection (con scripts/catena_lunga.sh)
+#   blocco:     ctrl  = controlli senza guasto (argomento = tag, es. _q1e)
+#               load  = 14 target di caricamento   } argomento = ritardi in s,
+#               sync  = syncpoint_wait              } separati da virgole (25,65);
+#               irq   = irq_host1x, irq_nonstall, irq_stall   } dentro un blocco
+#                       catena_lunga.sh fa tutti i 25 s prima dei 65 s
+#   variabili:  quelle di catena_lunga.sh (es. DATASETS=asqa, REPS=10); liste con virgole
+# Un passo finito viene segnato in stato/fatti_piano.tsv e non si rifa'.
+# Dentro un passo le campagne gia' complete o chiuse dopo un crash vengono saltate.
+# ============================================================
+
+# --- Qwen2.5-7B: controlli, caricamento, sync, IRQ, controlli finali ---
+qwen2.5-7b-instruct    ctrl   _q1e
+qwen2.5-7b-instruct    load   25,65
+qwen2.5-7b-instruct    sync   25,65
+qwen2.5-7b-instruct    irq    25,65
+qwen2.5-7b-instruct    ctrl   _q1epost
+
+# --- Mistral-7B: stesso ordine ---
+mistral-7b-instruct    ctrl   _q1e
+mistral-7b-instruct    load   25,65
+mistral-7b-instruct    sync   25,65
+mistral-7b-instruct    irq    25,65
+mistral-7b-instruct    ctrl   _q1epost

@@ -1,0 +1,61 @@
+2026-11-12T11:46:30,286330+01:00 orin_fault_injector: disabled
+2026-11-12T11:46:30,298148+01:00 orin_fault_injector: disabled
+2026-11-12T11:46:30,316845+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:46:30,340655+01:00 orin_fault_injector: max_corruptions = 97
+2026-11-12T11:46:30,349802+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:46:32,406543+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:46:41,502061+01:00 orin_fault_injector: disabled
+2026-11-12T11:46:41,515485+01:00 orin_fault_injector: disabled
+2026-11-12T11:46:41,536416+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:46:41,562961+01:00 orin_fault_injector: max_corruptions = 98
+2026-11-12T11:46:41,573651+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:46:43,632799+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:46:53,678080+01:00 orin_fault_injector: disabled
+2026-11-12T11:46:53,691171+01:00 orin_fault_injector: disabled
+2026-11-12T11:46:53,712167+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:46:53,739181+01:00 orin_fault_injector: max_corruptions = 99
+2026-11-12T11:46:53,749926+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:46:55,809105+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:47:06,033620+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:06,046815+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:06,067958+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:47:06,094986+01:00 orin_fault_injector: max_corruptions = 100
+2026-11-12T11:47:06,105518+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:47:08,164495+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:47:18,822156+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:18,835401+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:18,856285+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:47:18,883443+01:00 orin_fault_injector: max_corruptions = 101
+2026-11-12T11:47:18,894009+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:47:20,953420+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:47:30,389854+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:30,403055+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:30,423980+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:47:30,451294+01:00 orin_fault_injector: max_corruptions = 102
+2026-11-12T11:47:30,461905+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:47:32,520719+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:47:42,614122+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:42,627284+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:42,648323+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:47:42,675243+01:00 orin_fault_injector: max_corruptions = 103
+2026-11-12T11:47:42,685709+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:47:44,745032+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:47:55,143139+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:55,156526+01:00 orin_fault_injector: disabled
+2026-11-12T11:47:55,177521+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:47:55,204342+01:00 orin_fault_injector: max_corruptions = 104
+2026-11-12T11:47:55,214844+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:47:57,273564+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:48:07,670901+01:00 orin_fault_injector: disabled
+2026-11-12T11:48:07,684400+01:00 orin_fault_injector: disabled
+2026-11-12T11:48:07,705565+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:48:07,732529+01:00 orin_fault_injector: max_corruptions = 105
+2026-11-12T11:48:07,743282+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:48:09,802993+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:48:18,857155+01:00 orin_fault_injector: disabled
+2026-11-12T11:48:18,870420+01:00 orin_fault_injector: disabled
+2026-11-12T11:48:18,891592+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-12T11:48:18,919101+01:00 orin_fault_injector: max_corruptions = 106
+2026-11-12T11:48:18,929768+01:00 orin_fault_injector: ENABLED
+2026-11-12T11:48:20,989256+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in tegra_drm_open
+2026-11-12T11:48:30,582427+01:00 orin_fault_injector: disabled

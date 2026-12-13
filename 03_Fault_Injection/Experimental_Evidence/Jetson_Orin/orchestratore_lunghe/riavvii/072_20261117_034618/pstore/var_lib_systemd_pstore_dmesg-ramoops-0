@@ -1,0 +1,1096 @@
+Panic#1 Part1
+<6>[    0.000000] Booting Linux on physical CPU 0x0000000000 [0x410fd421]
+<5>[    0.000000] Linux version 5.15.148-tegra-kprobe (orinagx@ubuntu) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #1 SMP PREEMPT Wed Sep 2 16:53:41 CEST 2026 ()
+<6>[    0.000000] Machine model: NVIDIA Jetson AGX Orin Developer Kit
+<6>[    0.000000] efi: EFI v2.70 by EDK II
+<6>[    0.000000] efi: RTPROP=0x1027f8f198 TPMFinalLog=0x1018b50000 SMBIOS=0xffff0000 SMBIOS 3.0=0x1027980000 MEMATTR=0x1021017018 ESRT=0x1020f79c98 TPMEventLog=0x1018b68018 RNG=0x10144b0018 MEMRESERVE=0x1018b6ac18 
+<5>[    0.000000] random: crng init done
+<6>[    0.000000] secureboot: Secure boot disabled
+<6>[    0.000000] esrt: Reserving ESRT space from 0x0000001020f79c98 to 0x0000001020f79cd0.
+<6>[    0.000000] Reserved memory: created CMA memory pool at 0x0000000ff4000000, size 512 MiB
+<6>[    0.000000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+<6>[    0.000000] NUMA: No NUMA configuration found
+<6>[    0.000000] NUMA: Faking a node at [mem 0x0000000080000000-0x0000001033ffffff]
+<6>[    0.000000] NUMA: NODE_DATA [mem 0x1022d19800-0x1022d1bfff]
+<6>[    0.000000] Zone ranges:
+<6>[    0.000000]   DMA      [mem 0x0000000080000000-0x00000000ffffffff]
+<6>[    0.000000]   DMA32    empty
+<6>[    0.000000]   Normal   [mem 0x0000000100000000-0x0000001033ffffff]
+<6>[    0.000000] Movable zone start for each node
+<6>[    0.000000] Early memory node ranges
+<6>[    0.000000]   node   0: [mem 0x0000000080000000-0x00000000fffdffff]
+<6>[    0.000000]   node   0: [mem 0x00000000fffe0000-0x00000000ffffffff]
+<6>[    0.000000]   node   0: [mem 0x0000000100000000-0x00000010189d8fff]
+<6>[    0.000000]   node   0: [mem 0x00000010189d9000-0x0000001018b5ffff]
+<6>[    0.000000]   node   0: [mem 0x0000001018b60000-0x0000001018b6afff]
+<6>[    0.000000]   node   0: [mem 0x0000001018b6b000-0x0000001018b6bfff]
+<6>[    0.000000]   node   0: [mem 0x0000001018b6c000-0x000000102604ffff]
+<6>[    0.000000]   node   0: [mem 0x0000001026050000-0x0000001027f8ffff]
+<6>[    0.000000]   node   0: [mem 0x0000001027f90000-0x000000102c5fffff]
+<6>[    0.000000]   node   0: [mem 0x000000102c600000-0x000000102c7fffff]
+<6>[    0.000000]   node   0: [mem 0x000000102c800000-0x000000102cd6ffff]
+<6>[    0.000000]   node   0: [mem 0x000000102d700000-0x000000102d7fffff]
+<6>[    0.000000]   node   0: [mem 0x0000001032000000-0x0000001033ffffff]
+<7>[    0.000000] mminit::pageflags_layout_widths Section 0 Node 4 Zone 2 Lastcpupid 16 Kasantag 0 Flags 24
+<7>[    0.000000] mminit::pageflags_layout_shifts Section 21 Node 4 Zone 2 Lastcpupid 16 Kasantag 0
+<7>[    0.000000] mminit::pageflags_layout_pgshifts Section 0 Node 60 Zone 58 Lastcpupid 42 Kasantag 0
+<7>[    0.000000] mminit::pageflags_layout_nodezoneid Node/Zone ID: 64 -> 58
+<7>[    0.000000] mminit::pageflags_layout_usage location: 64 -> 42 layout 42 -> 24 unused 24 -> 0 page-flags
+<6>[    0.000000] Initmem setup node 0 [mem 0x0000000080000000-0x0000001033ffffff]
+<7>[    0.000000] mminit::memmap_init Initialising map node 0 zone 0 pfns 524288 -> 1048576
+<7>[    0.000000] mminit::memmap_init Initialising map node 0 zone 2 pfns 1048576 -> 16990208
+<6>[    0.000000] On node 0, zone Normal: 2448 pages in unavailable ranges
+<6>[    0.000000] On node 0, zone Normal: 18432 pages in unavailable ranges
+<6>[    0.000000] On node 0, zone Normal: 16384 pages in unavailable ranges
+<6>[    0.000000] psci: probing for conduit method from DT.
+<6>[    0.000000] psci: PSCIv1.1 detected in firmware.
+<6>[    0.000000] psci: Using standard PSCI v0.2 function IDs
+<6>[    0.000000] psci: Trusted OS migration not required
+<6>[    0.000000] psci: SMC Calling Convention v1.2
+<6>[    0.000000] percpu: Embedded 29 pages/cpu s80472 r8192 d30120 u118784
+<7>[    0.000000] pcpu-alloc: s80472 r8192 d30120 u118784 alloc=29*4096
+<7>[    0.000000] pcpu-alloc: [0] 00 [0] 01 [0] 02 [0] 03 [0] 04 [0] 05 [0] 06 [0] 07 
+<7>[    0.000000] pcpu-alloc: [0] 08 [0] 09 [0] 10 [0] 11 
+<6>[    0.000000] Detected PIPT I-cache on CPU0
+<6>[    0.000000] CPU features: detected: Address authentication (architected algorithm)
+<6>[    0.000000] CPU features: detected: GIC system register CPU interface
+<6>[    0.000000] CPU features: detected: Virtualization Host Extensions
+<6>[    0.000000] CPU features: detected: Hardware dirty bit management
+<6>[    0.000000] CPU features: detected: Spectre-v4
+<6>[    0.000000] CPU features: detected: Spectre-BHB
+<6>[    0.000000] CPU features: kernel page table isolation forced ON by KASLR
+<6>[    0.000000] CPU features: detected: Kernel page table isolation (KPTI)
+<6>[    0.000000] alternatives: patching kernel code
+<7>[    0.000000] mminit::zonelist general 0:DMA = 0:DMA 
+<7>[    0.000000] mminit::zonelist general 0:Normal = 0:Normal 0:DMA 
+<7>[    0.000000] mminit::zonelist thisnode 0:DMA = 0:DMA 
+<7>[    0.000000] mminit::zonelist thisnode 0:Normal = 0:Normal 0:DMA 
+<6>[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 16187760
+<6>[    0.000000] Policy zone: Normal
+<5>[    0.000000] Kernel command line: root=/dev/nvme0n1p1 rw rootwait rootfstype=ext4 mminit_loglevel=4 console=ttyTCU0,115200 console=ttyAMA0,115200 firmware_class.path=/etc/firmware fbcon=map:0 nospectre_bhb video=efifb:off console=tty0 nv-auto-config nvme_core.default_ps_max_latency_us=0 pcie_aspm=off bl_prof_dataptr=2031616@0x102C610000 bl_prof_ro_ptr=65536@0x102C600000 
+<6>[    0.000000] PCIe ASPM is disabled
+<5>[    0.000000] Unknown kernel command line parameters "nv-auto-config bl_prof_dataptr=2031616@0x102C610000 bl_prof_ro_ptr=65536@0x102C600000", will be passed to user space.
+<6>[    0.000000] Dentry cache hash table entries: 8388608 (order: 14, 67108864 bytes, linear)
+<6>[    0.000000] Inode-cache hash table entries: 4194304 (order: 13, 33554432 bytes, linear)
+<6>[    0.000000] mem auto-init: stack:off, heap alloc:off, heap free:off
+<6>[    0.000000] software IO TLB: mapped [mem 0x00000000fbfe0000-0x00000000fffe0000] (64MB)
+<6>[    0.000000] Memory: 63789008K/65780160K available (18816K kernel code, 4230K rwdata, 17144K rodata, 9856K init, 537K bss, 1466864K reserved, 524288K cma-reserved)
+<6>[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=12, Nodes=1
+<6>[    0.000000] ftrace: allocating 62196 entries in 243 pages
+<6>[    0.000000] ftrace: allocated 243 pages with 6 groups
+<6>[    0.000000] trace event string verifier disabled
+<6>[    0.000000] rcu: Preemptible hierarchical RCU implementation.
+<6>[    0.000000] rcu: 	RCU event tracing is enabled.
+<6>[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=256 to nr_cpu_ids=12.
+<6>[    0.000000] 	Trampoline variant of Tasks RCU enabled.
+<6>[    0.000000] 	Rude variant of Tasks RCU enabled.
+<6>[    0.000000] 	Tracing variant of Tasks RCU enabled.
+<6>[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+<6>[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=12
+<6>[    0.000000] NR_IRQS: 64, nr_irqs: 64, preallocated irqs: 0
+<6>[    0.000000] GICv3: GIC: Using split EOI/Deactivate mode
+<6>[    0.000000] GICv3: 960 SPIs implemented
+<6>[    0.000000] GICv3: 0 Extended SPIs implemented
+<6>[    0.000000] GICv3: Distributor has no Range Selector support
+<6>[    0.000000] Root IRQ handler: gic_handle_irq
+<6>[    0.000000] GICv3: 16 PPIs implemented
+<6>[    0.000000] GICv3: CPU0: found redistributor 0 region 0:0x000000000f440000
+<6>[    0.000000] arch_timer: cp15 timer(s) running at 31.25MHz (phys).
+<6>[    0.000000] clocksource: arch_sys_counter: mask: 0xffffffffffffff max_cycles: 0xe6a171046, max_idle_ns: 881590405314 ns
+<6>[    0.000003] sched_clock: 56 bits at 31MHz, resolution 32ns, wraps every 4398046511088ns
+<6>[    0.000587] Console: colour dummy device 80x25
+<6>[    0.000606] printk: console [tty0] enabled
+<6>[    0.000742] Calibrating delay loop (skipped), value calculated using timer frequency.. 62.50 BogoMIPS (lpj=125000)
+<6>[    0.000755] pid_max: default: 32768 minimum: 301
+<6>[    0.000850] LSM: Security Framework initializing
+<6>[    0.000895] Yama: becoming mindful.
+<6>[    0.000934] SELinux:  Initializing.
+<6>[    0.001295] Mount-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+<6>[    0.001599] Mountpoint-cache hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+<6>[    0.005412] rcu: Hierarchical SRCU implementation.
+<6>[    0.009841] Tegra Revision: A01 SKU: 208 CPU Process: 0 SoC Process: 0
+<6>[    0.010190] Remapping and enabling EFI services.
+<6>[    0.011459] smp: Bringing up secondary CPUs ...
+<6>[    0.012359] Detected PIPT I-cache on CPU1
+<6>[    0.012456] GICv3: CPU1: found redistributor 100 region 0:0x000000000f460000
+<6>[    0.012556] CPU1: Booted secondary processor 0x0000000100 [0x410fd421]
+<6>[    0.013352] Detected PIPT I-cache on CPU2
+<6>[    0.013366] GICv3: CPU2: found redistributor 200 region 0:0x000000000f480000
+<6>[    0.013391] CPU2: Booted secondary processor 0x0000000200 [0x410fd421]
+<6>[    0.014018] Detected PIPT I-cache on CPU3
+<6>[    0.014029] GICv3: CPU3: found redistributor 300 region 0:0x000000000f4a0000
+<6>[    0.014045] CPU3: Booted secondary processor 0x0000000300 [0x410fd421]
+<6>[    0.016750] Detected PIPT I-cache on CPU4
+<6>[    0.016774] GICv3: CPU4: found redistributor 10000 region 0:0x000000000f4c0000
+<6>[    0.016808] CPU4: Booted secondary processor 0x0000010000 [0x410fd421]
+<6>[    0.017500] Detected PIPT I-cache on CPU5
+<6>[    0.017514] GICv3: CPU5: found redistributor 10100 region 0:0x000000000f4e0000
+<6>[    0.017535] CPU5: Booted secondary processor 0x0000010100 [0x410fd421]
+<6>[    0.018233] Detected PIPT I-cache on CPU6
+<6>[    0.018249] GICv3: CPU6: found redistributor 10200 region 0:0x000000000f500000
+<6>[    0.018269] CPU6: Booted secondary processor 0x0000010200 [0x410fd421]
+<6>[    0.018945] Detected PIPT I-cache on CPU7
+<6>[    0.018960] GICv3: CPU7: found redistributor 10300 region 0:0x000000000f520000
+<6>[    0.018982] CPU7: Booted secondary processor 0x0000010300 [0x410fd421]
+<6>[    0.021697] Detected PIPT I-cache on CPU8
+<6>[    0.021723] GICv3: CPU8: found redistributor 20000 region 0:0x000000000f540000
+<6>[    0.021755] CPU8: Booted secondary processor 0x0000020000 [0x410fd421]
+<6>[    0.022443] Detected PIPT I-cache on CPU9
+<6>[    0.022458] GICv3: CPU9: found redistributor 20100 region 0:0x000000000f560000
+<6>[    0.022479] CPU9: Booted secondary processor 0x0000020100 [0x410fd421]
+<6>[    0.023164] Detected PIPT I-cache on CPU10
+<6>[    0.023181] GICv3: CPU10: found redistributor 20200 region 0:0x000000000f580000
+<6>[    0.023201] CPU10: Booted secondary processor 0x0000020200 [0x410fd421]
+<6>[    0.023864] Detected PIPT I-cache on CPU11
+<6>[    0.023879] GICv3: CPU11: found redistributor 20300 region 0:0x000000000f5a0000
+<6>[    0.023899] CPU11: Booted secondary processor 0x0000020300 [0x410fd421]
+<6>[    0.023962] smp: Brought up 1 node, 12 CPUs
+<6>[    0.023968] SMP: Total of 12 processors activated.
+<6>[    0.023974] CPU features: detected: 32-bit EL0 Support
+<6>[    0.023976] CPU features: detected: Data cache clean to the PoU not required for I/D coherence
+<6>[    0.023981] CPU features: detected: Common not Private translations
+<6>[    0.023982] CPU features: detected: CRC32 instructions
+<6>[    0.023984] CPU features: detected: Data cache clean to Point of Persistence
+<6>[    0.023988] CPU features: detected: Generic authentication (architected algorithm)
+<6>[    0.023990] CPU features: detected: RCpc load-acquire (LDAPR)
+<6>[    0.023991] CPU features: detected: LSE atomic instructions
+<6>[    0.023994] CPU features: detected: Privileged Access Never
+<6>[    0.023996] CPU features: detected: RAS Extension Support
+<6>[    0.023999] CPU features: detected: Speculative Store Bypassing Safe (SSBS)
+<6>[    0.052287] spectre-bhb mitigation disabled by command line option
+<6>[    0.079918] CPU: All CPU(s) started at EL2
+<6>[    0.087461] devtmpfs: initialized
+<6>[    0.112080] KASLR enabled
+<6>[    0.112312] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+<6>[    0.112339] futex hash table entries: 4096 (order: 6, 262144 bytes, linear)
+<6>[    0.121960] pinctrl core: initialized pinctrl subsystem
+<6>[    0.122966] SMBIOS 3.6.0 present.
+<6>[    0.122975] DMI: NVIDIA NVIDIA Jetson AGX Orin Developer Kit/Jetson, BIOS 36.4.7-gcid-42132812 09/18/2025
+<6>[    0.123603] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+<6>[    0.125969] DMA: preallocated 8192 KiB GFP_KERNEL pool for atomic allocations
+<6>[    0.126660] DMA: preallocated 8192 KiB GFP_KERNEL|GFP_DMA pool for atomic allocations
+<6>[    0.127321] DMA: preallocated 8192 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+<6>[    0.127396] audit: initializing netlink subsys (disabled)
+<5>[    0.127547] audit: type=2000 audit(0.124:1): state=initialized audit_enabled=0 res=1
+<6>[    0.129592] thermal_sys: Registered thermal governor 'step_wise'
+<6>[    0.129597] thermal_sys: Registered thermal governor 'user_space'
+<6>[    0.129597] thermal_sys: Registered thermal governor 'power_allocator'
+<6>[    0.134817] cpuidle: using governor menu
+<6>[    0.135044] hw-breakpoint: found 6 breakpoint and 4 watchpoint registers.
+<6>[    0.135205] ASID allocator initialised with 32768 entries
+<6>[    0.137212] Serial: AMBA PL011 UART driver
+<6>[    0.148573] 31d0000.serial: ttyAMA0 at MMIO 0x31d0000 (irq = 118, base_baud = 0) is a SBSA
+<6>[    0.148617] printk: console [ttyAMA0] enabled
+<6>[    0.159579] platform bpmp: Fixing up cyclic dependency with 2c60000.external-memory-controller
+<6>[    0.168356] HugeTLB registered 1.00 GiB page size, pre-allocated 0 pages
+<6>[    0.168363] HugeTLB registered 32.0 MiB page size, pre-allocated 0 pages
+<6>[    0.168364] HugeTLB registered 2.00 MiB page size, pre-allocated 0 pages
+<6>[    0.168365] HugeTLB registered 64.0 KiB page size, pre-allocated 0 pages
+<6>[    0.169472] cryptd: max_cpu_qlen set to 1000
+<6>[    0.171803] ACPI: Interpreter disabled.
+<6>[    0.173672] iommu: Default domain type: Translated 
+<6>[    0.173677] iommu: DMA domain TLB invalidation policy: strict mode 
+<5>[    0.173999] SCSI subsystem initialized
+<7>[    0.174103] libata version 3.00 loaded.
+<6>[    0.174174] vgaarb: loaded
+<6>[    0.174360] usbcore: registered new interface driver usbfs
+<6>[    0.174389] usbcore: registered new interface driver hub
+<6>[    0.174410] usbcore: registered new device driver usb
+<6>[    0.174786] pps_core: LinuxPPS API ver. 1 registered
+<6>[    0.174789] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+<6>[    0.174799] PTP clock support registered
+<6>[    0.174866] EDAC MC: Ver: 3.0.0
+<6>[    0.176336] Registered efivars operations
+<6>[    0.176929] FPGA manager framework
+<6>[    0.177009] Advanced Linux Sound Architecture Driver Initialized.
+<6>[    0.177606] Bluetooth: Core ver 2.22
+<6>[    0.177637] NET: Registered PF_BLUETOOTH protocol family
+<6>[    0.177639] Bluetooth: HCI device and connection manager initialized
+<6>[    0.177648] Bluetooth: HCI socket layer initialized
+<6>[    0.177654] Bluetooth: L2CAP socket layer initialized
+<6>[    0.177670] Bluetooth: SCO socket layer initialized
+<6>[    0.178079] clocksource: Switched to clocksource arch_sys_counter
+<5>[    0.237366] VFS: Disk quotas dquot_6.6.0
+<6>[    0.237438] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+<6>[    0.237689] pnp: PnP ACPI: disabled
+<6>[    0.240891] NET: Registered PF_INET protocol family
+<6>[    0.241555] IP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+<6>[    0.243859] tcp_listen_portaddr_hash hash table entries: 32768 (order: 7, 524288 bytes, linear)
+<6>[    0.244517] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+<6>[    0.244567] TCP established hash table entries: 524288 (order: 10, 4194304 bytes, linear)
+<6>[    0.244969] TCP bind hash table entries: 65536 (order: 8, 1048576 bytes, linear)
+<6>[    0.246281] TCP: Hash tables configured (established 524288 bind 65536)
+<6>[    0.246525] UDP hash table entries: 32768 (order: 8, 1048576 bytes, linear)
+<6>[    0.246644] UDP-Lite hash table entries: 32768 (order: 8, 1048576 bytes, linear)
+<6>[    0.246995] NET: Registered PF_UNIX/PF_LOCAL protocol family
+<6>[    0.247483] RPC: Registered named UNIX socket transport module.
+<6>[    0.247487] RPC: Registered udp transport module.
+<6>[    0.247488] RPC: Registered tcp transport module.
+<6>[    0.247489] RPC: Registered tcp NFSv4.1 backchannel transport module.
+<6>[    0.247506] PCI: CLS 0 bytes, default 64
+<6>[    0.247767] Unpacking initramfs...
+<6>[    0.255320] hw perfevents: enabled with armv8_cortex_a78 PMU driver, 7 counters available
+<6>[    0.255646] kvm [1]: IPA Size Limit: 48 bits
+<6>[    0.255689] kvm [1]: GICv3: no GICV resource entry
+<6>[    0.255696] kvm [1]: disabling GICv2 emulation
+<6>[    0.255723] kvm [1]: GIC system register CPU interface enabled
+<6>[    0.255850] kvm [1]: vgic interrupt IRQ9
+<6>[    0.256045] kvm [1]: VHE mode initialized successfully
+<5>[    0.259508] Initialise system trusted keyrings
+<5>[    0.259554] Key type blacklist registered
+<6>[    0.259663] workingset: timestamp_bits=42 max_order=24 bucket_order=0
+<6>[    0.263673] squashfs: version 4.0 (2009/01/31) Phillip Lougher
+<5>[    0.264143] NFS: Registering the id_resolver key type
+<5>[    0.264181] Key type id_resolver registered
+<5>[    0.264184] Key type id_legacy registered
+<6>[    0.264244] nfs4filelayout_init: NFSv4 File Layout Driver Registering...
+<6>[    0.264265] nfs4flexfilelayout_init: NFSv4 Flexfile Layout Driver Registering...
+<6>[    0.264288] ntfs: driver 2.1.32 [Flags: R/O].
+<6>[    0.264517] 9p: Installing v9fs 9p2000 file system support
+<5>[    0.265206] integrity: Platform Keyring initialized
+<5>[    0.275519] Key type asymmetric registered
+<5>[    0.275523] Asymmetric key parser 'x509' registered
+<6>[    0.275595] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 245)
+<6>[    0.275603] io scheduler mq-deadline registered
+<6>[    0.275609] io scheduler kyber registered
+<6>[    0.287276] EINJ: ACPI disabled.
+<6>[    0.298932] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+<6>[    0.300716] SuperH (H)SCI(F) driver initialized
+<6>[    0.301039] msm_serial: driver initialized
+<6>[    0.301612] printk: console [ttyTCU0] enabled
+<5>[    0.302496] arm-smmu 8000000.iommu: probing hardware configuration...
+<5>[    0.302503] arm-smmu 8000000.iommu: SMMUv2 with:
+<5>[    0.302510] arm-smmu 8000000.iommu: 	stage 1 translation
+<5>[    0.302513] arm-smmu 8000000.iommu: 	stage 2 translation
+<5>[    0.302515] arm-smmu 8000000.iommu: 	nested translation
+<5>[    0.302530] arm-smmu 8000000.iommu: 	stream matching with 128 register groups
+<5>[    0.302537] arm-smmu 8000000.iommu: 	128 context banks (0 stage-2 only)
+<5>[    0.302558] arm-smmu 8000000.iommu: 	Supported page sizes: 0x61311000
+<5>[    0.302563] arm-smmu 8000000.iommu: 	Stage-1: 48-bit VA -> 48-bit IPA
+<5>[    0.302566] arm-smmu 8000000.iommu: 	Stage-2: 48-bit IPA -> 48-bit PA
+<5>[    0.303486] arm-smmu 10000000.iommu: probing hardware configuration...
+<5>[    0.303490] arm-smmu 10000000.iommu: SMMUv2 with:
+<5>[    0.303491] arm-smmu 10000000.iommu: 	stage 1 translation
+<5>[    0.303492] arm-smmu 10000000.iommu: 	stage 2 translation
+<5>[    0.303493] arm-smmu 10000000.iommu: 	nested translation
+<5>[    0.303495] arm-smmu 10000000.iommu: 	stream matching with 128 register groups
+<5>[    0.303497] arm-smmu 10000000.iommu: 	128 context banks (0 stage-2 only)
+<5>[    0.303501] arm-smmu 10000000.iommu: 	Supported page sizes: 0x61311000
+<5>[    0.303502] arm-smmu 10000000.iommu: 	Stage-1: 48-bit VA -> 48-bit IPA
+<5>[    0.303503] arm-smmu 10000000.iommu: 	Stage-2: 48-bit IPA -> 48-bit PA
+<5>[    0.303818] arm-smmu 12000000.iommu: probing hardware configuration...
+<5>[    0.303821] arm-smmu 12000000.iommu: SMMUv2 with:
+<5>[    0.303823] arm-smmu 12000000.iommu: 	stage 1 translation
+<5>[    0.303823] arm-smmu 12000000.iommu: 	stage 2 translation
+<5>[    0.303824] arm-smmu 12000000.iommu: 	nested translation
+<5>[    0.303827] arm-smmu 12000000.iommu: 	stream matching with 128 register groups
+<5>[    0.303829] arm-smmu 12000000.iommu: 	128 context banks (0 stage-2 only)
+<5>[    0.303832] arm-smmu 12000000.iommu: 	Supported page sizes: 0x61311000
+<5>[    0.303835] arm-smmu 12000000.iommu: 	Stage-1: 48-bit VA -> 48-bit IPA
+<5>[    0.303836] arm-smmu 12000000.iommu: 	Stage-2: 48-bit IPA -> 48-bit PA
+<6>[    0.314117] loop: module loaded
+<6>[    0.315239] megasas: 07.717.02.00-rc1
+<6>[    0.319496] tun: Universal TUN/TAP device driver, 1.6
+<6>[    0.320072] thunder_xcv, ver 1.0
+<6>[    0.320098] thunder_bgx, ver 1.0
+<6>[    0.320118] nicpf, ver 1.0
+<6>[    0.320947] hclge is initializing
+<6>[    0.320979] hns3: Hisilicon Ethernet Network Driver for Hip08 Family - version
+<6>[    0.320986] hns3: Copyright (c) 2017 Huawei Corporation.
+<6>[    0.321027] e1000: Intel(R) PRO/1000 Network Driver
+<6>[    0.321033] e1000: Copyright (c) 1999-2006 Intel Corporation.
+<6>[    0.321058] e1000e: Intel(R) PRO/1000 Network Driver
+<6>[    0.321064] e1000e: Copyright(c) 1999 - 2015 Intel Corporation.
+<6>[    0.321090] igb: Intel(R) Gigabit Ethernet Network Driver
+<6>[    0.321095] igb: Copyright (c) 2007-2014 Intel Corporation.
+<6>[    0.321111] igbvf: Intel(R) Gigabit Virtual Function Network Driver
+<6>[    0.321117] igbvf: Copyright (c) 2009 - 2012 Intel Corporation.
+<6>[    0.321332] sky2: driver version 1.30
+<6>[    0.321966] VFIO - User Level meta-driver version: 0.3
+<6>[    0.323508] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+<6>[    0.323517] ehci-pci: EHCI PCI platform driver
+<6>[    0.323543] ehci-platform: EHCI generic platform driver
+<6>[    0.323620] ehci-orion: EHCI orion driver
+<6>[    0.323686] ehci-exynos: EHCI Exynos driver
+<6>[    0.323747] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+<6>[    0.323768] ohci-pci: OHCI PCI platform driver
+<6>[    0.323796] ohci-platform: OHCI generic platform driver
+<6>[    0.323863] ohci-exynos: OHCI Exynos driver
+<6>[    0.324305] usbcore: registered new interface driver usb-storage
+<6>[    0.326143] i2c_dev: i2c /dev entries driver
+<6>[    0.327439] pps pps0: new PPS source ktimer
+<6>[    0.327447] pps pps0: ktimer PPS source registered
+<6>[    0.327456] pps_ldisc: PPS line discipline registered
+<6>[    0.329563] device-mapper: ioctl: 4.45.0-ioctl (2021-03-22) initialised: dm-devel@redhat.com
+<6>[    0.331500] sdhci: Secure Digital Host Controller Interface driver
+<6>[    0.331505] sdhci: Copyright(c) Pierre Ossman
+<6>[    0.331929] Synopsys Designware Multimedia Card Interface Driver
+<6>[    0.332515] sdhci-pltfm: SDHCI platform and OF driver helper
+<6>[    0.333682] ledtrig-cpu: registered to indicate activity on CPUs
+<6>[    0.334621] SMCCC: SOC_ID: ID = jep106:036b:0234 Revision = 0x00000401
+<6>[    0.335095] tegra-bpmp bpmp: Adding to iommu group 0
+<6>[    0.336390] tegra-bpmp bpmp: firmware: 39f77b2baaf3f0522607-da583751bbf
+<6>[    0.459398] Freeing initrd memory: 19872K
+<6>[    3.984498] clocksource: tsc: mask: 0xffffffffffffff max_cycles: 0xe6a171046, max_idle_ns: 881590405314 ns
+<6>[    3.984512] clocksource: osc: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 49772407460 ns
+<6>[    3.984518] clocksource: usec: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 1911260446275 ns
+<6>[    3.984734] hid: raw HID events driver (C) Jiri Kosina
+<6>[    3.985099] usbcore: registered new interface driver usbhid
+<6>[    3.985103] usbhid: USB HID core driver
+<6>[    3.989825] optee: probing for conduit method.
+<6>[    3.989872] optee: revision 4.2 (d78bc5fa)
+<6>[    4.049017] optee: dynamic shared memory is enabled
+<6>[    4.049268] optee: initialized driver
+<6>[    4.051674] usbcore: registered new interface driver snd-usb-audio
+<6>[    4.053168] NET: Registered PF_PACKET protocol family
+<6>[    4.054235] Bluetooth: RFCOMM TTY layer initialized
+<6>[    4.054246] Bluetooth: RFCOMM socket layer initialized
+<6>[    4.054268] Bluetooth: RFCOMM ver 1.11
+<6>[    4.054475] 9pnet: Installing 9P2000 support
+<5>[    4.054563] Key type dns_resolver registered
+<6>[    4.055461] printk: console [tty0]: printing thread started
+<6>[    4.056012] printk: console [ttyTCU0]: printing thread started
+<6>[    4.056428] printk: console [ttyAMA0]: printing thread started
+<5>[    4.056691] Loading compiled-in X.509 certificates
+<5>[    4.059821] Loaded X.509 cert 'Build time autogenerated kernel key: 44159b4713bdd50d450492d93250a0bfc4fc762f'
+<6>[    4.120204] gpio-394 (camera-control-output-low): hogged as output/low
+<6>[    4.120228] gpio-397 (camera-control-output-low): hogged as output/low
+<6>[    4.120246] gpio-487 (camera-control-output-low): hogged as output/low
+<6>[    4.120261] gpio-486 (camera-control-output-low): hogged as output/low
+<6>[    4.123840] tegra-gpcdma 2600000.dma-controller: Adding to iommu group 1
+<6>[    4.125728] tegra-gpcdma 2600000.dma-controller: GPC DMA driver register 31 channels
+<6>[    4.127398] serial-tegra 3100000.serial: RX in PIO mode
+<6>[    4.127406] serial-tegra 3100000.serial: TX in PIO mode
+<6>[    4.127539] 3100000.serial: ttyTHS1 at MMIO 0x3100000 (irq = 112, base_baud = 0) is a TEGRA_UART
+<6>[    4.128419] serial-tegra 3110000.serial: RX in PIO mode
+<6>[    4.128421] serial-tegra 3110000.serial: TX in PIO mode
+<6>[    4.128448] 3110000.serial: ttyTHS2 at MMIO 0x3110000 (irq = 206, base_baud = 0) is a TEGRA_UART
+<6>[    4.131475] tegra_rtc c2a0000.rtc: registered as rtc1
+<5>[    4.131484] tegra_rtc c2a0000.rtc: Tegra internal Real Time Clock
+<6>[    4.131884] tegra-i2c 3160000.i2c: Adding to iommu group 1
+<6>[    4.136806] tegra-i2c 3180000.i2c: Adding to iommu group 1
+<6>[    4.140335] tegra-i2c 3190000.i2c: Adding to iommu group 1
+<6>[    4.143961] tegra-i2c 31b0000.i2c: Adding to iommu group 1
+<6>[    4.147550] tegra-i2c 31c0000.i2c: Adding to iommu group 1
+<6>[    4.151274] tegra-i2c 31e0000.i2c: Adding to iommu group 1
+<6>[    4.155926] tegra-i2c c240000.i2c: Adding to iommu group 1
+<6>[    4.162761] tegra-i2c c250000.i2c: Adding to iommu group 1
+<6>[    4.198206] cpufreq: cpufreq_online: CPU4: Running at unlisted initial frequency: 2009000 KHz, changing to: 2035200 KHz
+<6>[    4.200644] cpufreq: cpufreq_online: CPU8: Running at unlisted initial frequency: 2010000 KHz, changing to: 2035200 KHz
+<6>[    4.202869] sdhci-tegra 3460000.mmc: Adding to iommu group 2
+<6>[    4.203773] sdhci-tegra 3400000.mmc: Adding to iommu group 3
+<6>[    4.205168] irq: IRQ233: trimming hierarchy from :bus@0:pmc@c360000
+<6>[    4.205224] irq: IRQ234: trimming hierarchy from :bus@0:interrupt-controller@f400000-1
+<6>[    4.205283] irq: IRQ235: trimming hierarchy from :bus@0:pmc@c360000
+<6>[    4.205342] input: gpio-keys as /devices/platform/gpio-keys/input/input0
+<6>[    4.701127] ALSA device list:
+<6>[    4.701131]   No soundcards found.
+<6>[    4.701230] sdhci-tegra 3400000.mmc: Got CD GPIO
+<6>[    4.713062] mmc0: CQHCI version 5.10
+<6>[    4.750141] mmc0: SDHCI controller on 3460000.mmc [3460000.mmc] using ADMA 64-bit
+<6>[    4.751569] irq: IRQ236: trimming hierarchy from :bus@0:interrupt-controller@f400000-1
+<6>[    4.752513] mmc1: SDHCI controller on 3400000.mmc [3400000.mmc] using ADMA 64-bit
+<6>[    4.755161] Freeing unused kernel memory: 9856K
+<6>[    4.755525] Run /init as init process
+<7>[    4.755526]   with arguments:
+<7>[    4.755527]     /init
+<7>[    4.755527]     nv-auto-config
+<7>[    4.755528]   with environment:
+<7>[    4.755528]     HOME=/
+<7>[    4.755529]     TERM=linux
+<7>[    4.755529]     bl_prof_dataptr=2031616@0x102C610000
+<7>[    4.755530]     bl_prof_ro_ptr=65536@0x102C600000
+<6>[    4.867742] mmc0: Command Queue Engine enabled
+<6>[    4.867748] mmc0: new HS400 Enhanced strobe MMC card at address 0001
+<6>[    4.868316] mmcblk0: mmc0:0001 DG4064 59.2 GiB 
+<6>[    4.876047]  mmcblk0: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15
+<6>[    4.880569] mmcblk0boot0: mmc0:0001 DG4064 4.00 MiB 
+<6>[    4.881385] mmcblk0boot1: mmc0:0001 DG4064 4.00 MiB 
+<6>[    4.886414] mmcblk0rpmb: mmc0:0001 DG4064 4.00 MiB, chardev (511:0)
+<6>[    5.060831] spi-tegra114 3210000.spi: Adding to iommu group 1
+<6>[    5.070810] spi-tegra114 3230000.spi: Adding to iommu group 1
+<6>[    5.071886] tegra194-pcie 14100000.pcie: Adding to iommu group 4
+<6>[    5.073397] tegra194-pcie 14100000.pcie: host bridge /bus@0/pcie@14100000 ranges:
+<6>[    5.073410] tegra194-pcie 14100000.pcie:      MEM 0x2080000000..0x20a7ffffff -> 0x2080000000
+<6>[    5.073416] tegra194-pcie 14100000.pcie:      MEM 0x20a8000000..0x20afffffff -> 0x0040000000
+<6>[    5.073418] tegra194-pcie 14100000.pcie:       IO 0x0030100000..0x00301fffff -> 0x0030100000
+<6>[    5.073698] tegra194-pcie 14100000.pcie: iATU unroll: enabled
+<6>[    5.073701] tegra194-pcie 14100000.pcie: Detected iATU regions: 8 outbound, 2 inbound
+<6>[    5.090217] gic 2a41000.interrupt-controller: GIC IRQ controller registered
+<6>[    5.090574] tegra-aconnect bus@0:aconnect@2900000: Tegra ACONNECT bus registered
+<6>[    5.104333] irq: IRQ238: trimming hierarchy from :bus@0:pmc@c360000
+<6>[    5.182085] tegra194-pcie 14100000.pcie: Link up
+<6>[    5.183719] tegra194-pcie 14100000.pcie: Link up
+<6>[    5.183815] tegra194-pcie 14100000.pcie: PCI host bridge to bus 0001:00
+<6>[    5.183820] pci_bus 0001:00: root bus resource [io  0x0000-0xfffff] (bus address [0x30100000-0x301fffff])
+<6>[    5.183822] pci_bus 0001:00: root bus resource [mem 0x20a8000000-0x20afffffff] (bus address [0x40000000-0x47ffffff])
+<6>[    5.183825] pci_bus 0001:00: root bus resource [bus 00-ff]
+<6>[    5.183826] pci_bus 0001:00: root bus resource [mem 0x2080000000-0x20a7ffffff pref]
+<6>[    5.183874] pci 0001:00:00.0: [10de:229e] type 01 class 0x060400
+<6>[    5.184037] pci 0001:00:00.0: PME# supported from D0 D3hot
+<6>[    5.187636] pci 0001:01:00.0: [10ec:c822] type 00 class 0x028000
+<6>[    5.187807] pci 0001:01:00.0: reg 0x10: [io  0x0000-0x00ff]
+<6>[    5.188006] pci 0001:01:00.0: reg 0x18: [mem 0x20a8000000-0x20a800ffff 64bit]
+<6>[    5.189025] pci 0001:01:00.0: supports D1 D2
+<6>[    5.189028] pci 0001:01:00.0: PME# supported from D0 D1 D2 D3hot D3cold
+<6>[    5.192305] pci 0001:00:00.0: BAR 14: assigned [mem 0x20a8000000-0x20a80fffff]
+<6>[    5.192311] pci 0001:00:00.0: BAR 13: assigned [io  0x1000-0x1fff]
+<6>[    5.192314] pci 0001:01:00.0: BAR 2: assigned [mem 0x20a8000000-0x20a800ffff 64bit]
+<6>[    5.192416] pci 0001:01:00.0: BAR 0: assigned [io  0x1000-0x10ff]
+<6>[    5.192446] pci 0001:00:00.0: PCI bridge to [bus 01-ff]
+<6>[    5.192450] pci 0001:00:00.0:   bridge window [io  0x1000-0x1fff]
+<6>[    5.192453] pci 0001:00:00.0:   bridge window [mem 0x20a8000000-0x20a80fffff]
+<6>[    5.192589] pcieport 0001:00:00.0: Adding to iommu group 4
+<6>[    5.192695] pcieport 0001:00:00.0: PME: Signaling with IRQ 200
+<6>[    5.192811] pcieport 0001:00:00.0: AER: enabled with IRQ 200
+<6>[    5.194228] tegra194-pcie 14160000.pcie: Adding to iommu group 5
+<6>[    5.195907] tegra194-pcie 14160000.pcie: host bridge /bus@0/pcie@14160000 ranges:
+<6>[    5.195918] tegra194-pcie 14160000.pcie:      MEM 0x2140000000..0x2427ffffff -> 0x2140000000
+<6>[    5.195923] tegra194-pcie 14160000.pcie:      MEM 0x2428000000..0x242fffffff -> 0x0040000000
+<6>[    5.195925] tegra194-pcie 14160000.pcie:       IO 0x0036100000..0x00361fffff -> 0x0036100000
+<6>[    5.196223] tegra194-pcie 14160000.pcie: iATU unroll: enabled
+<6>[    5.196225] tegra194-pcie 14160000.pcie: Detected iATU regions: 8 outbound, 2 inbound
+<6>[    5.302077] tegra194-pcie 14160000.pcie: Link up
+<6>[    5.312007] tegra194-pcie 14160000.pcie: Link up
+<6>[    5.312052] tegra194-pcie 14160000.pcie: PCI host bridge to bus 0004:00
+<6>[    5.312056] pci_bus 0004:00: root bus resource [io  0x100000-0x1fffff] (bus address [0x36100000-0x361fffff])
+<6>[    5.312058] pci_bus 0004:00: root bus resource [mem 0x2428000000-0x242fffffff] (bus address [0x40000000-0x47ffffff])
+<6>[    5.312060] pci_bus 0004:00: root bus resource [bus 00-ff]
+<6>[    5.312061] pci_bus 0004:00: root bus resource [mem 0x2140000000-0x2427ffffff pref]
+<6>[    5.312101] pci 0004:00:00.0: [10de:229c] type 01 class 0x060400
+<6>[    5.312238] pci 0004:00:00.0: PME# supported from D0 D3hot
+<6>[    5.315318] pci 0004:01:00.0: [1987:5027] type 00 class 0x010802
+<6>[    5.315496] pci 0004:01:00.0: reg 0x10: [mem 0x00000000-0x00003fff 64bit]
+<6>[    5.319957] pci 0004:00:00.0: BAR 14: assigned [mem 0x2428000000-0x24280fffff]
+<6>[    5.319962] pci 0004:01:00.0: BAR 0: assigned [mem 0x2428000000-0x2428003fff 64bit]
+<6>[    5.320041] pci 0004:00:00.0: PCI bridge to [bus 01-ff]
+<6>[    5.320045] pci 0004:00:00.0:   bridge window [mem 0x2428000000-0x24280fffff]
+<6>[    5.320143] pcieport 0004:00:00.0: Adding to iommu group 5
+<6>[    5.320250] pcieport 0004:00:00.0: PME: Signaling with IRQ 202
+<6>[    5.320367] pcieport 0004:00:00.0: AER: enabled with IRQ 202
+<6>[    5.320537] nvme 0004:01:00.0: Adding to iommu group 5
+<6>[    5.320800] nvme nvme0: pci function 0004:01:00.0
+<6>[    5.320853] nvme 0004:01:00.0: enabling device (0000 -> 0002)
+<6>[    5.321389] tegra194-pcie 141a0000.pcie: Adding to iommu group 6
+<6>[    5.337446] nvme nvme0: allocated 64 MiB host memory buffer.
+<6>[    5.352531] nvme nvme0: 12/0/0 default/read/poll queues
+<6>[    5.359033]  nvme0n1: p1 p2 p3 p4 p5 p6 p7 p8 p9 p10 p11 p12 p13 p14 p15
+<6>[    5.434680] tegra194-pcie 141a0000.pcie: host bridge /bus@0/pcie@141a0000 ranges:
+<6>[    5.434704] tegra194-pcie 141a0000.pcie:      MEM 0x2800000000..0x2b27ffffff -> 0x2800000000
+<6>[    5.434709] tegra194-pcie 141a0000.pcie:      MEM 0x2b28000000..0x2b2fffffff -> 0x0040000000
+<6>[    5.434716] tegra194-pcie 141a0000.pcie:       IO 0x003a100000..0x003a1fffff -> 0x003a100000
+<6>[    5.435060] tegra194-pcie 141a0000.pcie: iATU unroll: enabled
+<6>[    5.435062] tegra194-pcie 141a0000.pcie: Detected iATU regions: 8 outbound, 2 inbound
+<6>[    6.546084] tegra194-pcie 141a0000.pcie: Phy link never came up
+<6>[    7.546655] tegra194-pcie 141a0000.pcie: Phy link never came up
+<6>[    7.546720] tegra194-pcie 141a0000.pcie: PCI host bridge to bus 0005:00
+<6>[    7.546724] pci_bus 0005:00: root bus resource [io  0x200000-0x2fffff] (bus address [0x3a100000-0x3a1fffff])
+<6>[    7.546727] pci_bus 0005:00: root bus resource [mem 0x2b28000000-0x2b2fffffff] (bus address [0x40000000-0x47ffffff])
+<6>[    7.546729] pci_bus 0005:00: root bus resource [bus 00-ff]
+<6>[    7.546731] pci_bus 0005:00: root bus resource [mem 0x2800000000-0x2b27ffffff pref]
+<6>[    7.546781] pci 0005:00:00.0: [10de:229a] type 01 class 0x060400
+<6>[    7.546939] pci 0005:00:00.0: PME# supported from D0 D3hot
+<6>[    7.552681] pci 0005:00:00.0: PCI bridge to [bus 01-ff]
+<6>[    7.552802] pcieport 0005:00:00.0: Adding to iommu group 6
+<6>[    7.552909] pcieport 0005:00:00.0: PME: Signaling with IRQ 204
+<6>[    7.553020] pcieport 0005:00:00.0: AER: enabled with IRQ 204
+<6>[    7.553342] pci_bus 0005:01: busn_res: [bus 01-ff] is released
+<6>[    7.553783] pci 0005:00:00.0: Removing from iommu group 6
+<6>[    7.553802] pci_bus 0005:00: busn_res: [bus 00-ff] is released
+<6>[    7.556569] tegra-xusb 3610000.usb: Adding to iommu group 7
+<6>[    7.571075] tegra-xusb 3610000.usb: Firmware timestamp: 2023-02-10 03:48:10 UTC
+<6>[    7.571080] tegra-xusb 3610000.usb: xHCI Host Controller
+<6>[    7.571087] tegra-xusb 3610000.usb: new USB bus registered, assigned bus number 1
+<6>[    7.571817] tegra-xusb 3610000.usb: hcc params 0x0180ff05 hci version 0x120 quirks 0x0000000000010810
+<6>[    7.571833] tegra-xusb 3610000.usb: irq 127, io mem 0x03610000
+<6>[    7.571933] tegra-xusb 3610000.usb: xHCI Host Controller
+<6>[    7.571936] tegra-xusb 3610000.usb: new USB bus registered, assigned bus number 2
+<6>[    7.571938] tegra-xusb 3610000.usb: Host supports USB 3.1 Enhanced SuperSpeed
+<6>[    7.572118] hub 1-0:1.0: USB hub found
+<6>[    7.572130] hub 1-0:1.0: 4 ports detected
+<6>[    7.572370] hub 2-0:1.0: USB hub found
+<6>[    7.572379] hub 2-0:1.0: 4 ports detected
+<6>[    7.910214] usb 1-3: new full-speed USB device number 2 using tegra-xusb
+<6>[    8.187193] usb 2-3: new SuperSpeed Plus Gen 2x1 USB device number 2 using tegra-xusb
+<6>[    8.239094] hub 2-3:1.0: USB hub found
+<6>[    8.241431] hub 2-3:1.0: 4 ports detected
+<6>[    8.342070] usb 1-4: new high-speed USB device number 3 using tegra-xusb
+<6>[    8.511727] hub 1-4:1.0: USB hub found
+<6>[    8.513372] hub 1-4:1.0: 4 ports detected
+<4>[   35.806253] nvme nvme0: I/O 703 QID 1 timeout, completion polled
+<6>[   35.871803] EXT4-fs (nvme0n1p1): 1 orphan inode deleted
+<6>[   35.871811] EXT4-fs (nvme0n1p1): recovery complete
+<6>[   35.874996] EXT4-fs (nvme0n1p1): mounted filesystem with ordered data mode. Opts: (null). Quota mode: none.
+<30>[   35.985440] systemd[1]: System time before build time, advancing clock.
+<6>[   36.007950] NET: Registered PF_INET6 protocol family
+<6>[   36.008747] Segment Routing with IPv6
+<6>[   36.008753] In-situ OAM (IOAM) with IPv6
+<30>[   36.034575] systemd[1]: systemd 249.11-0ubuntu3.22 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)
+<30>[   36.034895] systemd[1]: Detected architecture arm64.
+<30>[   36.035981] systemd[1]: Hostname set to <ubuntu>.
+<30>[   36.074201] systemd[1]: Using hardware watchdog 'NVIDIA Tegra186 WDT', version 0, device /dev/watchdog
+<30>[   36.074216] systemd[1]: Set hardware watchdog to 2min.
+<28>[   36.204368] systemd[1]: /lib/systemd/system/snapd.service:23: Unknown key name 'RestartMode' in section 'Service', ignoring.
+<29>[   36.220330] systemd[1]: /etc/systemd/system/nvs-service.service:41: Standard output type syslog is obsolete, automatically updating to journal. Please update your unit file, and consider removing the setting altogether.
+<29>[   36.227166] systemd[1]: /etc/systemd/system/nvargus-daemon.service:42: Standard output type syslog is obsolete, automatically updating to journal. Please update your unit file, and consider removing the setting altogether.
+<30>[   36.283485] systemd[1]: Queued start job for default target Graphical Interface.
+<30>[   36.285021] systemd[1]: Created slice Slice /system/modprobe.
+<30>[   36.285608] systemd[1]: Created slice Slice /system/serial-getty.
+<30>[   36.286156] systemd[1]: Created slice Slice /system/systemd-fsck.
+<30>[   36.286503] systemd[1]: Created slice User and Session Slice.
+<30>[   36.319518] systemd[1]: Started Forward Password Requests to Wall Directory Watch.
+<30>[   36.319802] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.
+<30>[   36.319943] systemd[1]: Reached target Slice Units.
+<30>[   36.319990] systemd[1]: Reached target Mounting snaps.
+<30>[   36.320044] systemd[1]: Reached target Local Verity Protected Volumes.
+<30>[   36.320161] systemd[1]: Listening on Device-mapper event daemon FIFOs.
+<30>[   36.320326] systemd[1]: Listening on LVM2 poll daemon socket.
+<30>[   36.325794] systemd[1]: Listening on RPCbind Server Activation Socket.
+<30>[   36.378314] systemd[1]: Listening on Syslog Socket.
+<30>[   36.378499] systemd[1]: Listening on fsck to fsckd communication Socket.
+<30>[   36.378609] systemd[1]: Listening on initctl Compatibility Named Pipe.
+<30>[   36.378871] systemd[1]: Listening on Journal Audit Socket.
+<30>[   36.379014] systemd[1]: Listening on Journal Socket (/dev/log).
+<30>[   36.379204] systemd[1]: Listening on Journal Socket.
+<30>[   36.379440] systemd[1]: Listening on udev Control Socket.
+<30>[   36.379564] systemd[1]: Listening on udev Kernel Socket.
+<30>[   36.380504] systemd[1]: Mounting Huge Pages File System...
+<30>[   36.381494] systemd[1]: Mounting POSIX Message Queue File System...
+<30>[   36.382899] systemd[1]: Mounting Kernel Debug File System...
+<30>[   36.432463] systemd[1]: Mounting Kernel Trace File System...
+<30>[   36.458287] systemd[1]: Starting Journal Service...
+<30>[   36.458541] systemd[1]: Finished Availability of block devices.
+<30>[   36.459861] systemd[1]: Starting Set the console keyboard layout...
+<30>[   36.461232] systemd[1]: Starting Create List of Static Device Nodes...
+<30>[   36.462858] systemd[1]: Starting Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling...
+<30>[   36.500320] systemd[1]: Starting Load Kernel Module configfs...
+<30>[   36.501462] systemd[1]: Starting Load Kernel Module drm...
+<30>[   36.502811] systemd[1]: Starting Load Kernel Module efi_pstore...
+<30>[   36.522102] systemd[1]: Starting Load Kernel Module fuse...
+<30>[   36.523394] systemd[1]: Starting NVIDIA specific first-boot udev script...
+<30>[   36.524758] systemd[1]: Started Nameserver information manager.
+<30>[   36.524946] systemd[1]: Reached target Preparation for Network.
+<30>[   36.525163] systemd[1]: Condition check resulted in File System Check on Root Device being skipped.
+<30>[   36.527090] systemd[1]: Starting Load Kernel Modules...
+<4>[   36.533499] nvsciipc: loading out-of-tree module taints kernel.
+<6>[   36.535162] fuse: init (API version 7.34)
+<6>[   36.540445] nvsciipc: loaded module
+<6>[   36.550575] nvmap_heap_init: nvmap_heap_init: created heap block cache
+<6>[   36.550988] nvmap_co_device_init: vpr :dma coherent mem declare 0x0000001049800000,914358272
+<6>[   36.550993] tegra-carveouts tegra-carveouts: assigned reserved memory node vpr-carveout
+<6>[   36.551004] nvmap_page_pool_init: Total RAM pages: 16085756
+<6>[   36.551005] nvmap_page_pool_init: nvmap page pool size: 2010719 pages (3758 MB)
+<6>[   36.551053] nvmap_background_zero_thread: PP zeroing thread starting.
+<6>[   36.551069] nvmap_heap_create: created heap vpr base 0x0000001049800000 size (892928KiB)
+<6>[   36.551091] nvmap_heap_create: fsi :dma coherent mem declare 0x000000102f000000,16777216
+<6>[   36.551092] nvmap_heap_create: created heap fsi base 0x000000102f000000 size (16384KiB)
+<30>[   36.568956] systemd[1]: Starting Remount Root and Kernel File Systems...
+<6>[   36.570634] tegra-host1x 13e00000.host1x: Adding to iommu group 8
+<6>[   36.571746] host1x-context host1x-ctx.0: Adding to iommu group 9
+<6>[   36.571872] host1x-context host1x-ctx.1: Adding to iommu group 10
+<6>[   36.571969] host1x-context host1x-ctx.2: Adding to iommu group 11
+<6>[   36.572064] host1x-context host1x-ctx.3: Adding to iommu group 12
+<6>[   36.572159] host1x-context host1x-ctx.4: Adding to iommu group 13
+<6>[   36.572249] host1x-context host1x-ctx.5: Adding to iommu group 14
+<6>[   36.572342] host1x-context host1x-ctx.6: Adding to iommu group 15
+<6>[   36.572437] host1x-context host1x-ctx.7: Adding to iommu group 16
+<6>[   36.572540] host1x-context host1x-ctx.8: Adding to iommu group 17
+<6>[   36.572637] host1x-context host1x-ctx.9: Adding to iommu group 18
+<6>[   36.572726] host1x-context host1x-ctx.10: Adding to iommu group 19
+<6>[   36.572820] host1x-context host1x-ctx.11: Adding to iommu group 20
+<6>[   36.572912] host1x-context host1x-ctx.12: Adding to iommu group 21
+<6>[   36.573001] host1x-context host1x-ctx.13: Adding to iommu group 22
+<6>[   36.573098] host1x-context host1x-ctx.14: Adding to iommu group 23
+<6>[   36.573191] host1x-context host1x-ctx.15: Adding to iommu group 24
+<6>[   36.575579] EXT4-fs (nvme0n1p1): re-mounted. Opts: (null). Quota mode: none.
+<30>[   36.607107] systemd[1]: Starting Coldplug All udev Devices...
+<6>[   36.666800] nvgpu: 17000000.gpu          nvgpu_nvhost_syncpt_init:122  [INFO]  syncpt_unit_base 60000000 syncpt_unit_size 4000000 size 10000
+<6>[   36.666800] 
+<30>[   36.675583] systemd[1]: Started Journal Service.
+<46>[   36.821478] systemd-journald[390]: Received client request to flush runtime journal.
+<6>[   36.825262] Adding 67108860k swap on /swapfile.  Priority:-2 extents:604 across:461348864k SS
+<44>[   36.826458] systemd-journald[390]: File /var/log/journal/5dbfb12414a3456d9014d88183e338b1/system.journal corrupted or uncleanly shut down, renaming and replacing.
+<6>[   36.875403] loop0: detected capacity change from 0 to 8
+<6>[   36.876601] loop1: detected capacity change from 0 to 141272
+<3>[   36.877063] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   36.877065] unable to read xattr id index table
+<6>[   36.878191] loop2: detected capacity change from 0 to 141288
+<3>[   36.878761] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   36.878764] unable to read xattr id index table
+<6>[   36.879412] loop3: detected capacity change from 0 to 126640
+<3>[   36.879841] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   36.879842] unable to read xattr id index table
+<6>[   36.881237] loop4: detected capacity change from 0 to 126832
+<3>[   36.881789] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   36.881791] unable to read xattr id index table
+<6>[   36.932475] loop5: detected capacity change from 0 to 539464
+<6>[   36.933598] loop6: detected capacity change from 0 to 537936
+<6>[   36.935198] loop7: detected capacity change from 0 to 1030064
+<6>[   36.936772] loop8: detected capacity change from 0 to 1030424
+<6>[   36.939067] loop9: detected capacity change from 0 to 1149192
+<6>[   36.939260] loop10: detected capacity change from 0 to 1150960
+<6>[   36.941755] loop11: detected capacity change from 0 to 187776
+<6>[   36.944188] loop12: detected capacity change from 0 to 357512
+<6>[   36.945255] loop13: detected capacity change from 0 to 385528
+<6>[   36.946865] loop14: detected capacity change from 0 to 79128
+<3>[   36.947332] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   36.947334] unable to read xattr id index table
+<6>[   36.947813] loop15: detected capacity change from 0 to 57152
+<3>[   36.948250] squashfs: SQUASHFS error: Xattrs in filesystem, these will be ignored
+<3>[   36.948251] unable to read xattr id index table
+<6>[   37.227931] tsec 15500000.tsec: Adding to iommu group 25
+<6>[   37.232545] mc: Linux media interface: v0.10
+<6>[   37.247797] tegra-se 15820000.crypto: Adding to iommu group 26
+<6>[   37.251637] tegra-se 15840000.crypto: Adding to iommu group 27
+<6>[   37.254193] tegra-soc-hwpm f100000.hwpm: Adding to iommu group 28
+<6>[   37.254839] videodev: Linux video capture interface: v2.00
+<6>[   37.265488] scare-pigeon 13e00000.host1x:vi0-thi@15f00000: Adding to iommu group 29
+<6>[   37.274630] scare-pigeon 13e00000.host1x:vi0-thi@15f00000: syncpt_unit_base 60000000 syncpt_unit_size 4000000 size 10000
+<6>[   37.276174] nvdla 15880000.nvdla0: Adding to iommu group 30
+<6>[   37.285673] scare-pigeon 13e00000.host1x:vi1-thi@14f00000: Adding to iommu group 31
+<6>[   37.289546] pva 16000000.pva0: Adding to iommu group 32
+<6>[   37.291005] scare-pigeon 13e00000.host1x:vi1-thi@14f00000: syncpt_unit_base 60000000 syncpt_unit_size 4000000 size 10000
+<6>[   37.292618] scare-pigeon 13e00000.host1x:isp-thi@14b00000: Adding to iommu group 33
+<6>[   37.295041] scare-pigeon 13e00000.host1x:isp-thi@14b00000: syncpt_unit_base 60000000 syncpt_unit_size 4000000 size 10000
+<6>[   37.298034] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx0: Adding to iommu group 34
+<6>[   37.299531] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx0: initialized (streamid=18, iommu=smmu.0x0000000008000000)
+<6>[   37.300680] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx1: Adding to iommu group 35
+<6>[   37.300768] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx1: initialized (streamid=19, iommu=smmu.0x0000000008000000)
+<6>[   37.301414] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx2: Adding to iommu group 36
+<6>[   37.301489] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx2: initialized (streamid=20, iommu=smmu.0x0000000008000000)
+<6>[   37.305593] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx3: Adding to iommu group 37
+<6>[   37.305686] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx3: initialized (streamid=21, iommu=smmu.0x0000000008000000)
+<6>[   37.305812] nvdla 15880000.nvdla0: syncpt_unit_base 60000000 syncpt_unit_size 4000000 size 10000
+<6>[   37.306054] nvdla 158c0000.nvdla1: Adding to iommu group 38
+<6>[   37.309144] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx4: Adding to iommu group 39
+<6>[   37.310267] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx4: initialized (streamid=22, iommu=smmu.0x0000000008000000)
+<6>[   37.316295] nvdla 158c0000.nvdla1: syncpt_unit_base 60000000 syncpt_unit_size 4000000 size 10000
+<6>[   37.316609] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx5: Adding to iommu group 40
+<6>[   37.317027] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx5: initialized (streamid=23, iommu=smmu.0x0000000008000000)
+<6>[   37.319154] tegra-vic 15340000.vic: Adding to iommu group 41
+<6>[   37.324817] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx6: Adding to iommu group 42
+<6>[   37.326504] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx6: initialized (streamid=24, iommu=smmu.0x0000000008000000)
+<6>[   37.330695] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx7: Adding to iommu group 43
+<6>[   37.330765] Inserting ivc_ext.ko module
+<6>[   37.331798] pva_iommu_context_dev 16000000.pva0:pva0_niso1_ctx7: initialized (streamid=25, iommu=smmu.0x0000000008000000)
+<6>[   37.333128] pva 16000000.pva0: pdata->version is HW_GEN2
+<6>[   37.339255] tsec 15500000.tsec: tsec fw req success in 100 ms
+<6>[   37.339655] pva 16000000.pva0: Completed nvhost_client_device_init
+<6>[   37.341071] pva 16000000.pva0: syncpt_unit_base 60000000 syncpt_unit_size 4000000 size 10000
+<6>[   37.341658] tsec 15500000.tsec: RISC-V boot using kernel allocated Mem
+<6>[   37.345895] tegra-nvdec 15480000.nvdec: Adding to iommu group 44
+<6>[   37.348395] tsec 15500000.tsec: RISC-V boot success
+<6>[   37.371780] tegra-nvenc 154c0000.nvenc: Adding to iommu group 45
+<6>[   37.382238] tegra-nvjpg 15380000.nvjpg: Adding to iommu group 46
+<6>[   37.382378] tegra186-cam-rtcpu bc00000.rtcpu: Adding to iommu group 47
+<6>[   37.382950] tegra-dce d800000.dce: Adding to iommu group 48
+<6>[   37.383282] dce: dce_ipc_channel_init:311  Invalid Channel State [0x0] for ch_type [2]
+<6>[   37.383502] dce: tegra_dce_probe:245  Found display consumer device
+<6>[   37.383907] dce: dce_mailbox_set_full_interrupt:157  Intr bit set multiple times for MB : [0x5]
+<6>[   37.383912] dce: dce_mailbox_set_full_interrupt:157  Intr bit set multiple times for MB : [0x5]
+<6>[   37.384156] dce: dce_admin_send_cmd_ver:456  version : [0x3] err : [0x0]
+<6>[   37.384344] dce: dce_mailbox_set_full_interrupt:157  Intr bit set multiple times for MB : [0x1]
+<6>[   37.384373] dce: dce_admin_setup_clients_ipc:585  Channel Reset Complete for Type [1] ...
+<6>[   37.384374] dce: dce_admin_setup_clients_ipc:561  Get queue info failed for [2]
+<6>[   37.384484] tegra186-cam-rtcpu bc00000.rtcpu: Trace buffer configured at IOVA=0xbff00000
+<6>[   37.384573] dce: dce_mailbox_set_full_interrupt:157  Intr bit set multiple times for MB : [0x2]
+<6>[   37.384594] dce: dce_admin_setup_clients_ipc:585  Channel Reset Complete for Type [3] ...
+<6>[   37.385300] tegra-nvjpg 15540000.nvjpg: Adding to iommu group 49
+<6>[   37.385556] dce: dce_start_boot_flow:166  DCE_BOOT_DONE
+<6>[   37.388687] nvvrs11 4-0020: NVVRS11 Vendor ID: 0x11 
+<6>[   37.389404] nvvrs_pseq 4-003c: NVVRS Vendor ID: 0x9
+<6>[   37.391429] tegra-ivc-bus bc00000.rtcpu:ivc-bus: region 0: iova=0xbfec0000-0xbfee027f size=131712
+<6>[   37.391431] nvvrs11 4-0020: NVVRS11 Model Rev: 0xE1
+<6>[   37.391433] nvvrs11 4-0020: NVVRS11 probe successful
+<6>[   37.391731] nvvrs_pseq 4-003c: NVVRS Model Rev: 0x82
+<6>[   37.391906] tegra-ivc-bus bc00000.rtcpu:ivc-bus:echo@0: echo: ver=0 grp=1 RX[16x64]=0x1000-0x1480 TX[16x64]=0x1480-0x1900
+<6>[   37.391932] tegra-ivc-bus bc00000.rtcpu:ivc-bus:dbg@1: dbg: ver=0 grp=1 RX[1x512]=0x1900-0x1b80 TX[1x512]=0x1b80-0x1e00
+<6>[   37.391964] tegra-ivc-bus bc00000.rtcpu:ivc-bus:dbg@2: dbg: ver=0 grp=1 RX[1x8192]=0x1e00-0x3e80 TX[1x8192]=0x3e80-0x5f00
+<6>[   37.391982] tegra-ivc-bus bc00000.rtcpu:ivc-bus:ivccontrol@3: ivccontrol: ver=0 grp=1 RX[64x320]=0x5f00-0xaf80 TX[64x320]=0xaf80-0x10000
+<6>[   37.392006] tegra-ivc-bus bc00000.rtcpu:ivc-bus:ivccapture@4: ivccapture: ver=0 grp=1 RX[512x64]=0x10000-0x18080 TX[512x64]=0x18080-0x20100
+<6>[   37.392029] tegra-ivc-bus bc00000.rtcpu:ivc-bus:diag@5: diag: ver=0 grp=1 RX[1x64]=0x20100-0x201c0 TX[1x64]=0x201c0-0x20280
+<6>[   37.392128] tegra186-cam-rtcpu bc00000.rtcpu: using cam RTCPU IRQ (231)
+<6>[   37.392130] tegra186-cam-rtcpu bc00000.rtcpu: tegra_camrtc_mon_create is successful
+<6>[   37.392209] nvvrs_pseq 4-003c: NVVRS PSEQ probe successful
+<6>[   37.392375] tegra186-cam-rtcpu bc00000.rtcpu: firmware version cpu=rce cmd=6 sha1=e2238c99959d2df9350d393f04e1f44e5bef98cb
+<6>[   37.392434] tegra-ofa 15a50000.ofa: Adding to iommu group 50
+<4>[   37.392485] tegra-ivc-bus bc00000.rtcpu:ivc-bus:echo@0: ivc channel driver missing
+<4>[   37.392487] tegra-ivc-bus bc00000.rtcpu:ivc-bus:dbg@1: ivc channel driver missing
+<4>[   37.392488] tegra-ivc-bus bc00000.rtcpu:ivc-bus:dbg@2: ivc channel driver missing
+<4>[   37.392489] tegra-ivc-bus bc00000.rtcpu:ivc-bus:ivccontrol@3: ivc channel driver missing
+<4>[   37.392490] tegra-ivc-bus bc00000.rtcpu:ivc-bus:ivccapture@4: ivc channel driver missing
+<4>[   37.392491] tegra-ivc-bus bc00000.rtcpu:ivc-bus:diag@5: ivc channel driver missing
+<3>[   37.392497] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392500] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392502] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392504] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392505] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392514] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392516] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392517] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<3>[   37.392519] tegra-hsp b950000.tegra-hsp: Try increasing MBOX_TX_QUEUE_LEN
+<6>[   37.392817] nvvrs11 4-0022: NVVRS11 Vendor ID: 0x11 
+<6>[   37.394102] drm drm: [drm] Cannot find any crtc or sizes
+<6>[   37.394167] nvvrs11 4-0022: NVVRS11 Model Rev: 0xE1
+<6>[   37.394170] nvvrs11 4-0022: NVVRS11 probe successful
+<6>[   37.394185] hwmon hwmon4: temp1_input not attached to any thermal zone
+<6>[   37.394391] hwmon hwmon4: temp2_input not attached to any thermal zone
+<6>[   37.395113] [drm] Initialized tegra 1.0.99 20120330 for drm on minor 0
+<6>[   37.413749] nv_platform 13800000.display: Adding to iommu group 51
+<6>[   37.417506] platform 13800000.display:nvdisplay-niso: Adding to iommu group 52
+<6>[   37.418660] thermal-trip-event cpu-throttle-alert: cooling device registered.
+<6>[   37.421114] thermal-trip-event gpu-throttle-alert: cooling device registered.
+<6>[   37.421333] thermal-trip-event cv0-throttle-alert: cooling device registered.
+<6>[   37.421598] thermal-trip-event cv1-throttle-alert: cooling device registered.
+<6>[   37.421759] thermal-trip-event cv2-throttle-alert: cooling device registered.
+<6>[   37.421891] thermal-trip-event soc0-throttle-alert: cooling device registered.
+<6>[   37.422017] thermal-trip-event soc1-throttle-alert: cooling device registered.
+<6>[   37.422169] thermal-trip-event soc2-throttle-alert: cooling device registered.
+<6>[   37.422946] thermal-trip-event hot-surface-alert: cooling device registered.
+<6>[   37.437936] scf-pmu-drv scf-pmu: Registered T23x SCF Uncore PMU
+<6>[   37.438102] [RCE] TCU debug prints will be routed to traces.
+<6>[   37.451414] tegra-camrtc-capture-vi tegra-capture-vi: ep of_device is not enabled endpoint.
+<6>[   37.451420] tegra-camrtc-capture-vi tegra-capture-vi: ep of_device is not enabled endpoint.
+<6>[   37.451421] tegra-camrtc-capture-vi tegra-capture-vi: ep of_device is not enabled endpoint.
+<6>[   37.451422] tegra-camrtc-capture-vi tegra-capture-vi: ep of_device is not enabled endpoint.
+<6>[   37.451423] tegra-camrtc-capture-vi tegra-capture-vi: ep of_device is not enabled endpoint.
+<6>[   37.451424] tegra-camrtc-capture-vi tegra-capture-vi: ep of_device is not enabled endpoint.
+<6>[   37.463317] tegra194-isp5 14800000.isp: Adding to iommu group 33
+<6>[   37.465770] tegra194-vi5 13e00000.host1x:vi0@15c00000: Adding to iommu group 29
+<6>[   37.475016] tegra194-vi5 13e00000.host1x:vi1@14c00000: Adding to iommu group 31
+<4>[   37.476110] (NULL device *): fops function table already registered
+<6>[   37.525471] tegra-xudc 3550000.usb: Adding to iommu group 53
+<6>[   37.557324] tegra-hda 3510000.hda: Adding to iommu group 54
+<5>[   37.589018] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+<5>[   37.589694] cfg80211: Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'
+<5>[   37.589915] cfg80211: Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'
+<6>[   37.609074] at24 0-0050: 256 byte 24c02 EEPROM, read-only
+<6>[   37.609450] at24 0-0056: 256 byte 24c02 EEPROM, read-only
+<6>[   37.647810] CAN device driver interface
+<6>[   37.649004] nvpps c6a0000.nvpps: nvpps_probe
+<6>[   37.649093] nvpps c6a0000.nvpps: primary-emac found ethernet@6800000
+<6>[   37.649104] nvpps c6a0000.nvpps: primary emac base address 0x6810000
+<6>[   37.649108] nvpps c6a0000.nvpps: using ptp notifier method on emac ethernet@6800000
+<6>[   37.649109] nvpps c6a0000.nvpps: tsc_res_ns(32)
+<6>[   37.649117] nvpps c6a0000.nvpps: PPS GPIO not provided in DT, only Timer mode available
+<6>[   37.654340] nvpps c6a0000.nvpps: nvpps cdev(488:0)
+<6>[   37.654369] nvpps c6a0000.nvpps: TSC config ptx 0x113
+<6>[   37.677990] rtl88x2ce 0001:01:00.0: Adding to iommu group 4
+<6>[   37.679379] rtl88x2ce 0001:01:00.0: enabling device (0000 -> 0003)
+<6>[   37.680543] TT CAN feature is not supported
+<6>[   37.681083] 	 Message RAM Configuration
+<6>[   37.681083] 	| base addr   |0x0c312000|
+<6>[   37.681083] 	| sidfc_flssa |0x00000000|
+<6>[   37.681083] 	| xidfc_flesa |0x00000040|
+<6>[   37.681083] 	| rxf0c_f0sa  |0x000000c0|
+<6>[   37.681083] 	| rxf1c_f1sa  |0x000009c0|
+<6>[   37.681083] 	| rxbc_rbsa   |0x000009c0|
+<6>[   37.681083] 	| txefc_efsa  |0x000009c0|
+<6>[   37.681083] 	| txbc_tbsa   |0x00000a40|
+<6>[   37.681083] 	| tmc_tmsa    |0x00000ec0|
+<6>[   37.681083] 	| mram size   |0x00001000|
+<6>[   37.681834] nvethernet 6800000.ethernet: Adding to iommu group 55
+<6>[   37.682620] Release 3.2.3 from 09.06.2018
+<6>[   37.682894] nvethernet 6800000.ethernet: failed to read skip mac reset flag, default 0
+<6>[   37.682899] nvethernet 6800000.ethernet: setting to default DMA bit mask
+<6>[   37.682906] nvethernet 6800000.ethernet: failed to read UPHY GBE mode- default to 10G
+<6>[   37.682962] input: NVIDIA Jetson AGX Orin HDA HDMI/DP,pcm=3 as /devices/platform/bus@0/3510000.hda/sound/card0/input1
+<6>[   37.683264] input: NVIDIA Jetson AGX Orin HDA HDMI/DP,pcm=7 as /devices/platform/bus@0/3510000.hda/sound/card0/input2
+<6>[   37.694950] input: NVIDIA Jetson AGX Orin HDA HDMI/DP,pcm=8 as /devices/platform/bus@0/3510000.hda/sound/card0/input3
+<6>[   37.698550] tegra234-aon c000000.aon: Adding to iommu group 56
+<6>[   37.702732]  c000000.aon:hsp: probed
+<6>[   37.705879] input: NVIDIA Jetson AGX Orin HDA HDMI/DP,pcm=9 as /devices/platform/bus@0/3510000.hda/sound/card0/input4
+<6>[   37.706608] tegra234-aon c000000.aon: init done
+<6>[   37.707064] platform 2901000.i2s: Fixing up cyclic dependency with 8-001c
+<6>[   37.707690] net can0: mttcan device registered (regs=000000005c2f1d7b, irq=211)
+<6>[   37.717863] TT CAN feature is not supported
+<6>[   37.718127] irq: IRQ274: trimming hierarchy from :bus@0:pmc@c360000
+<6>[   37.718299] 	 Message RAM Configuration
+<6>[   37.718299] 	| base addr   |0x0c322000|
+<6>[   37.718299] 	| sidfc_flssa |0x00000000|
+<6>[   37.718299] 	| xidfc_flesa |0x00000040|
+<6>[   37.718299] 	| rxf0c_f0sa  |0x000000c0|
+<6>[   37.718299] 	| rxf1c_f1sa  |0x000009c0|
+<6>[   37.718299] 	| rxbc_rbsa   |0x000009c0|
+<6>[   37.718299] 	| txefc_efsa  |0x000009c0|
+<6>[   37.718299] 	| txbc_tbsa   |0x00000a40|
+<6>[   37.718299] 	| tmc_tmsa    |0x00000ec0|
+<6>[   37.718299] 	| mram size   |0x00001000|
+<6>[   37.719621] Release 3.2.3 from 09.06.2018
+<6>[   37.739914] net can1: mttcan device registered (regs=00000000c6a8ec1e, irq=212)
+<6>[   37.755180] tegra-adma 2930000.dma-controller: Tegra210 ADMA driver registered 32 channels
+<6>[   37.846639] usbcore: registered new interface driver btusb
+<7>[   37.849678] rtk_btusb: Realtek Bluetooth USB driver ver 3.1.6fd4e69.20220818-105856
+<7>[   37.849684] rtk_btcoex: rtk_btcoex_init: version: 1.2
+<7>[   37.849685] rtk_btcoex: create workqueue
+<7>[   37.849789] rtk_btcoex: alloc buffers 1792, 2432 for ev and l2
+<7>[   37.849838] rtk_btusb: btusb_probe intf->cur_altsetting->desc.bInterfaceNumber 0
+<7>[   37.849839] rtk_btusb: btusb_probe can_wakeup 1, may wakeup 0
+<7>[   37.849840] rtk_btusb: patch_add
+<7>[   37.849840] rtk_btusb: auto suspend is disabled
+<7>[   37.849841] rtk_btusb: pid = 0x3549
+<7>[   37.849842] rtk_btusb: patch_add: Reset gEVersion to 0xff
+<7>[   37.849848] rtk_btusb: set_bit(HCI_QUIRK_RESET_ON_CLOSE, &hdev->quirks);
+<7>[   37.849985] rtk_btusb: btusb_probe: done
+<6>[   37.850029] usbcore: registered new interface driver rtk_btusb
+<7>[   37.850042] rtk_btusb: btusb_open start
+<7>[   37.850045] rtk_btusb: btusb_open hdev->promisc ==0
+<7>[   37.850046] rtk_btusb: download_patch start
+<6>[   37.850047] rtk_btusb: chip type value: 0x73
+<7>[   37.851498] rtk_btusb: chip_type->status = 0x0, chip_type->chip = 0xbeef
+<7>[   37.851502] rtk_btusb: HCI reset.
+<7>[   37.862501] rtk_btusb: read_ver_rsp->lmp_subver = 0x8822
+<7>[   37.862508] rtk_btusb: read_ver_rsp->hci_rev = 0xc
+<7>[   37.862509] rtk_btusb: patch_entry->lmp_sub = 0x8822
+<7>[   37.862510] rtk_btusb: load_firmware start
+<7>[   37.862511] rtk_btusb: lmp_version = 0x8822
+<6>[   37.862512] rtk_btusb: config filename rtl8822cu_config
+<7>[   37.862913] rtk_btusb: no bdaddr file /opt/bdaddr
+<6>[   37.862915] rtk_btusb: Origin cfg len 6
+<7>[   37.862915] rtk_btusb: 55 ab 23 87 00 00
+<6>[   37.862917] rtk_btusb: New cfg len 6
+<7>[   37.862917] rtk_btusb: 55 ab 23 87 00 00
+<7>[   37.862921] rtk_btusb: fw name is  rtl8822cu_fw
+<7>[   37.863290] rtk_btusb: This is not 8723a, use new patch style!
+<7>[   37.863292] rtk_btusb: rtk_get_eversion: gEVersion 255
+<7>[   37.864506] rtk_btusb: eversion->status = 0x0, eversion->version = 0x3
+<7>[   37.864510] rtk_btusb: load_firmware: New gEVersion 3
+<7>[   37.864512] rtk_btusb: rtk_get_fw_project_id: opcode 0, len 1, data 13
+<7>[   37.864513] rtk_btusb: lmp_version is 8822, project_id is 8822, match!
+<7>[   37.864514] rtk_btusb: fw_version = 0x9a8cbc9
+<7>[   37.864515] rtk_btusb: number_of_total_patch = 3
+<7>[   37.864516] rtk_btusb: chipID 4
+<7>[   37.864516] rtk_btusb: patch_length 0x8590
+<7>[   37.864517] rtk_btusb: start_offset 0x00005d00
+<7>[   37.864517] rtk_btusb: Svn version: 1940234490
+<7>[   37.864518] rtk_btusb: Coexistence: BTCOEX_20210106-2020
+<7>[   37.864519] rtk_btusb: buf_len = 0x8596
+<7>[   37.864526] rtk_btusb: fw: exists, config file: exists
+<7>[   37.864527] rtk_btusb: load_firmware done
+<7>[   37.864537] rtk_btusb: download_data start
+<6>[   37.888060] nvvrs-pseq-rtc nvvrs-pseq-rtc: registered as rtc0
+<6>[   37.889208] nvvrs-pseq-rtc nvvrs-pseq-rtc: setting system clock to 2026-11-17T02:41:26 UTC (1794883286)
+<6>[   38.001236] rtl88x2ce 0001:01:00.0 wlP1p1s0: renamed from wlan0
+<7>[   38.035513] rtk_btusb: download_data done
+<7>[   38.035519] rtk_btusb: HCI reset.
+<6>[   38.047460] tegra210-admaif 290f000.admaif: Adding to iommu group 57
+<7>[   38.047504] rtk_btusb: read_ver_rsp->lmp_subver = 0xcbc9
+<7>[   38.047506] rtk_btusb: read_ver_rsp->hci_rev = 0x9a8
+<7>[   38.047507] rtk_btusb: patch_entry->lmp_sub = 0x8822
+<7>[   38.047512] rtk_btusb: Rtk patch end 0
+<6>[   38.047513] rtk_btusb: btusb_open set HCI UP RUNNING
+<6>[   38.047533] rtk_btcoex: Open BTCOEX
+<7>[   38.047536] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc1b
+<7>[   38.047541] rtk_btusb: btusb_open end
+<7>[   38.048508] rtk_btcoex: unknown hci command
+<7>[   38.051544] rtk_btcoex: BTCOEX hci_rev 0x09a8
+<7>[   38.051548] rtk_btcoex: BTCOEX lmp_subver 0xcbc9
+<6>[   38.069288] nvethernet 6800000.ethernet: Ethernet MAC address: 3c:6d:66:02:33:4a
+<7>[   38.070499] rtk_btusb: btusb_notify: hci0 evt 3
+<7>[   38.096758] -->macsec_probe()
+<6>[   38.096818] nvethernet 6800000.ethernet: macsec parameter is missing or disabled
+<7>[   38.096821] <--macsec_probe()
+<6>[   38.096822] nvethernet 6800000.ethernet: Macsec not supported/Not enabled
+<6>[   38.098881] nvethernet 6800000.ethernet: eth0 (HW ver: 31) created with 10 DMA channels
+<6>[   38.102293] nvethernet 6800000.ethernet eno1: renamed from eth0
+<6>[   38.181695] input: NVIDIA Jetson AGX Orin APE Headset Jack as /devices/platform/sound/sound/card1/input5
+<7>[   40.126098] rtk_btusb: btusb_flush add delay 
+<7>[   40.136131] rtk_btusb: btusb_close
+<6>[   40.146771] rtk_btcoex: Close BTCOEX
+<7>[   40.146776] rtk_btcoex: -x
+<4>[   40.176498] using random self ethernet address
+<4>[   40.176504] using random host ethernet address
+<6>[   40.203254] Bluetooth: BNEP (Ethernet Emulation) ver 1.3
+<6>[   40.203261] Bluetooth: BNEP filters: protocol multicast
+<6>[   40.203270] Bluetooth: BNEP socket layer initialized
+<6>[   40.205035] loop16: detected capacity change from 0 to 32768
+<6>[   40.208964] NET: Registered PF_ALG protocol family
+<7>[   40.219304] rtk_btusb: btusb_open start
+<7>[   40.219311] rtk_btusb: btusb_open hdev->promisc ==0
+<7>[   40.219312] rtk_btusb: download_patch start
+<6>[   40.219314] rtk_btusb: chip type value: 0x73
+<7>[   40.220491] rtk_btusb: chip_type->status = 0x0, chip_type->chip = 0xbeef
+<7>[   40.220497] rtk_btusb: HCI reset.
+<7>[   40.231500] rtk_btusb: read_ver_rsp->lmp_subver = 0xcbc9
+<7>[   40.231506] rtk_btusb: read_ver_rsp->hci_rev = 0x9a8
+<7>[   40.231507] rtk_btusb: patch_entry->lmp_sub = 0x8822
+<7>[   40.231508] rtk_btusb: Firmware already exists
+<7>[   40.231510] rtk_btusb: Rtk patch end 1
+<6>[   40.231512] rtk_btusb: btusb_open set HCI UP RUNNING
+<6>[   40.231535] rtk_btcoex: Open BTCOEX
+<7>[   40.231538] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc1b
+<7>[   40.231545] rtk_btusb: btusb_open end
+<7>[   40.232525] rtk_btcoex: unknown hci command
+<7>[   40.234524] rtk_btcoex: BTCOEX hci_rev 0x09a8
+<7>[   40.234528] rtk_btcoex: BTCOEX lmp_subver 0xcbc9
+<14>[   40.242286] nv_nvsciipc_init.sh[878]: found /dev/nvsciipc
+<6>[   40.247232] nvsciipc: set_db start
+<6>[   40.247253] nvsciipc: set_db done
+<6>[   40.329197] Mass Storage Function, version: 2009/09/11
+<6>[   40.329204] LUN: removable file: (no medium)
+<4>[   40.335542] using random self ethernet address
+<4>[   40.335548] using random host ethernet address
+<6>[   40.405464] nvgpu: 17000000.gpu                 tpc_pg_mask_store:1116 [INFO]  no value change, same mask already set
+<6>[   40.411923] pstore: Using crash dump compression: deflate
+<6>[   40.411987] printk: console [ramoops-1]: printing thread started
+<6>[   40.412003] printk: console [ramoops-1] enabled
+<6>[   40.412004] pstore: Registered ramoops as persistent store backend
+<6>[   40.412006] ramoops: using 0x200000@0x102cdf0000, ecc: 0
+<6>[   40.622197] nvgpu: 17000000.gpu                  gk20a_scale_init:541  [INFO]  enabled scaling for GPU
+<6>[   40.622197] 
+<6>[   40.934695] irq: IRQ308: trimming hierarchy from :bus@0:interrupt-controller@f400000-1
+<6>[   40.935417] hwmon hwmon8: temp1_input not attached to any thermal zone
+<6>[   41.468651] zram: Added device: zram0
+<6>[   41.469913] zram: Added device: zram1
+<6>[   41.471904] zram: Added device: zram2
+<6>[   41.473205] zram: Added device: zram3
+<6>[   41.474892] zram: Added device: zram4
+<6>[   41.476214] zram: Added device: zram5
+<6>[   41.477451] zram: Added device: zram6
+<6>[   41.478898] zram: Added device: zram7
+<6>[   41.480177] zram: Added device: zram8
+<6>[   41.480398] zram: Added device: zram9
+<6>[   41.481753] zram: Added device: zram10
+<6>[   41.483064] zram: Added device: zram11
+<6>[   41.497080] zram0: detected capacity change from 0 to 5361920
+<6>[   41.502714] Adding 2680956k swap on /dev/zram0.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.505307] zram1: detected capacity change from 0 to 5361920
+<6>[   41.510506] Adding 2680956k swap on /dev/zram1.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.513240] zram2: detected capacity change from 0 to 5361920
+<6>[   41.519478] Adding 2680956k swap on /dev/zram2.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.522816] zram3: detected capacity change from 0 to 5361920
+<6>[   41.528971] Adding 2680956k swap on /dev/zram3.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.532750] zram4: detected capacity change from 0 to 5361920
+<6>[   41.537811] Adding 2680956k swap on /dev/zram4.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.541271] zram5: detected capacity change from 0 to 5361920
+<6>[   41.546061] Adding 2680956k swap on /dev/zram5.  Priority:5 extents:1 across:2680956k SS
+<3>[   41.549592] overlayfs: idmapped layers are currently not supported
+<3>[   41.552876] overlayfs: idmapped layers are currently not supported
+<6>[   41.557915] zram6: detected capacity change from 0 to 5361920
+<6>[   41.565981] Adding 2680956k swap on /dev/zram6.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.569138] zram7: detected capacity change from 0 to 5361920
+<6>[   41.574995] Adding 2680956k swap on /dev/zram7.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.578288] zram8: detected capacity change from 0 to 5361920
+<6>[   41.583389] Adding 2680956k swap on /dev/zram8.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.585818] zram9: detected capacity change from 0 to 5361920
+<6>[   41.591353] Adding 2680956k swap on /dev/zram9.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.595123] zram10: detected capacity change from 0 to 5361920
+<6>[   41.600937] Adding 2680956k swap on /dev/zram10.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.604065] zram11: detected capacity change from 0 to 5361920
+<6>[   41.609038] Adding 2680956k swap on /dev/zram11.  Priority:5 extents:1 across:2680956k SS
+<6>[   41.806090] bridge: filtering via arp/ip/ip6tables is no longer available by default. Update your scripts to load br_netfilter if you need this.
+<6>[   41.806549] Aquantia AQR113C 6800000.ethernet:00: No AQR phy_mode setting in DT
+<6>[   41.809361] usb0: HOST MAC 82:52:ab:85:af:f4
+<6>[   41.809368] usb0: MAC 82:52:ab:85:af:f5
+<6>[   41.943483] loop16: detected capacity change from 0 to 8
+<6>[   41.967734] nvidia-modeset: Loading NVIDIA UNIX Open Kernel Mode Setting Driver for aarch64  540.4.0  Release Build  (orinagx@ubuntu)  mer 2 set 2026, 17:10:15, CEST
+<6>[   41.972836] [drm] [nvidia-drm] [GPU ID 0x00020000] Loading driver
+<6>[   42.160885] usb1: HOST MAC 82:52:ab:85:af:f6
+<6>[   42.160891] usb1: MAC 82:52:ab:85:af:f7
+<6>[   42.162127] tegra-xudc 3550000.usb: EP 0 (type: ctrl, dir: out) enabled
+<6>[   42.165966] l4tbr0: port 1(usb0) entered blocking state
+<6>[   42.165981] l4tbr0: port 1(usb0) entered disabled state
+<6>[   42.166136] device usb0 entered promiscuous mode
+<6>[   42.171176] l4tbr0: port 2(usb1) entered blocking state
+<6>[   42.171193] l4tbr0: port 2(usb1) entered disabled state
+<6>[   42.171362] device usb1 entered promiscuous mode
+<6>[   42.175301] loop16: detected capacity change from 0 to 32768
+<6>[   42.336863] NVRM rpcRmApiControl_dce: NVRM_RPC_DCE: Failed RM ctrl call cmd:0x731341 result 0xffff:
+<6>[   42.358985] [drm] Initialized nvidia-drm 0.0.0 20160202 for 13800000.display on minor 1
+<6>[   42.361226] nv_platform 13800000.display: [drm] Cannot find any crtc or sizes
+<6>[   43.658403] nvethernet 6800000.ethernet: [xpcs_lane_bring_up][477][type:0x4][loga-0x0] PCS block lock SUCCESS
+<6>[   43.658448] IPv6: ADDRCONF(NETDEV_CHANGE): eno1: link becomes ready
+<6>[   43.682094] nvethernet 6800000.ethernet eno1: Link is Up - 100Mbps/Full - flow control off
+<7>[   45.028328] rfkill: input handler disabled
+<6>[   46.534269] ACK 04 d4
+<6>[   46.542812] ACK 04 d4
+<6>[   46.563636] IPv6: ADDRCONF(NETDEV_CHANGE): wlP1p1s0: link becomes ready
+<5>[  124.563389] injector: module verification failed: signature and/or required key missing - tainting kernel
+<6>[  124.564841] orin_fault_injector: Initializing v22.0
+<6>[  124.597497] orin_fault_injector: Successfully hooked host1x_intr_handle_interrupt
+<6>[  124.622071] orin_fault_injector: Successfully hooked gk20a_intr_isr_stall
+<6>[  124.643193] orin_fault_injector: Successfully hooked gk20a_intr_isr_nonstall
+<6>[  124.679775] orin_fault_injector: Successfully hooked host1x_syncpt_wait_ts (kretprobe)
+<6>[  124.698525] orin_fault_injector: Successfully hooked nvgpu_insert_mapped_buf
+<6>[  124.717351] orin_fault_injector: Successfully hooked nvgpu_vm_unmap_system
+<6>[  124.736681] orin_fault_injector: Successfully hooked IOCTL [0] tegra_drm_ioctl_syncpoint_wait
+<6>[  124.755304] orin_fault_injector: Successfully hooked IOCTL [1] nvmap_ioctl
+<6>[  124.774282] orin_fault_injector: Successfully hooked IOCTL [2] gk20a_ctrl_dev_ioctl
+<6>[  124.792916] orin_fault_injector: Successfully hooked IOCTL [3] gk20a_as_dev_ioctl
+<6>[  124.811474] orin_fault_injector: Successfully hooked IOCTL [4] gk20a_channel_ioctl
+<6>[  124.829896] orin_fault_injector: Successfully hooked IOCTL [5] nvgpu_ioctl_tsg_dev_ioctl
+<6>[  124.847939] orin_fault_injector: Successfully hooked IOCTL [6] dev_file_ioctl
+<6>[  124.866187] orin_fault_injector: Successfully hooked OPEN [0] nvmap_open
+<6>[  124.884592] orin_fault_injector: Successfully hooked OPEN [1] gk20a_ctrl_dev_open
+<6>[  124.903086] orin_fault_injector: Successfully hooked OPEN [2] gk20a_power_open
+<6>[  124.921615] orin_fault_injector: Successfully hooked OPEN [3] gk20a_prof_gpu_dev_open
+<6>[  124.939842] orin_fault_injector: Successfully hooked OPEN [4] tegra_drm_open
+<6>[  124.958085] orin_fault_injector: Successfully hooked OPEN [5] dev_file_open
+<6>[  124.976637] orin_fault_injector: Successfully hooked MMAP [0] nvmap_dmabuf_mmap
+<6>[  124.995286] orin_fault_injector: Successfully hooked MMAP [1] gk20a_ctrl_dev_mmap
+<6>[  132.488921] orin_fault_injector: disabled
+<6>[  132.500508] orin_fault_injector: Mode = IRQ_DELAY (5)
+<6>[  132.513876] orin_fault_injector: target_cmd = 1
+<6>[  132.541344] orin_fault_injector: skip_first_n = 0
+<6>[  132.555704] orin_fault_injector: max_corruptions = 0
+<6>[  132.568735] orin_fault_injector: delay_ms = 65000
+<6>[  135.880837] orin_fault_injector: disabled
+<6>[  145.062930] orin_fault_injector: disabled
+<6>[  145.094292] orin_fault_injector: skip_first_n = 0
+<6>[  145.134174] orin_fault_injector: max_corruptions = 1
+<6>[  145.147933] orin_fault_injector: ENABLED
+<6>[  146.015262] orin_fault_injector: IRQ_DELAY: Injecting 65000 ms delay in gk20a_intr_isr_stall
+<4>[  151.243484] tegra-hda 3510000.hda: azx_get_response timeout, switching to polling mode: last cmd=0x004f0900
+<3>[  167.011400] rcu: INFO: rcu_preempt detected stalls on CPUs/tasks:
+<3>[  167.011408] rcu: 	0-...0: (2 ticks this GP) idle=cbf/1/0x4000000000000006 softirq=5870/5871 fqs=1823 
+<6>[  167.011416] 	(detected by 6, t=5252 jiffies, g=6721, q=3435)
+<6>[  167.011419] Task dump for CPU 0:
+<6>[  167.011421] task:swapper/0       state:R  running task     stack:    0 pid:    0 ppid:     0 flags:0x0000000a
+<6>[  167.011427] Call trace:
+<6>[  167.011428]  __switch_to+0xf8/0x150
+<6>[  167.011440]  cpuidle_enter_state+0xbc/0x3f0
+<6>[  167.011446]  cpuidle_enter+0x40/0x60
+<6>[  167.011448]  do_idle+0x224/0x2b0
+<6>[  167.011453]  cpu_startup_entry+0x2c/0x6c
+<6>[  167.011457]  rest_init+0xec/0x100
+<6>[  167.011463]  arch_call_rest_init+0x18/0x24
+<6>[  167.011468]  start_kernel+0x6d4/0x718
+<6>[  167.011471]  __primary_switched+0xbc/0xc4
+<0>[  167.011475] Kernel panic - not syncing:
+<6>[  167.011476] RCU Stall
+<6>[  167.011478] CPU: 6 PID: 0 Comm: swapper/6 Tainted: G           OE     5.15.148-tegra-kprobe #1
+<6>[  167.011482] Hardware name: NVIDIA NVIDIA Jetson AGX Orin Developer Kit/Jetson, BIOS 36.4.7-gcid-42132812 09/18/2025
+<6>[  167.011483] Call trace:
+<6>[  167.011484]  dump_backtrace+0x0/0x1c0
+<6>[  167.011487]  show_stack+0x20/0x30
+<6>[  167.011489]  dump_stack_lvl+0x68/0x84
+<6>[  167.011492]  dump_stack+0x18/0x34
+<6>[  167.011494]  panic+0xc4/0x398
+<6>[  167.011498]  __xchg_case_mb_32.constprop.0+0x0/0x2c
+<6>[  167.011501]  rcu_sched_clock_irq+0xdb4/0xef0
+<6>[  167.011504]  update_process_times+0xa4/0xf0
+<6>[  167.011508]  tick_sched_handle+0x3c/0x60
+<6>[  167.011510]  tick_sched_timer+0x54/0xac
+<6>[  167.011512]  __hrtimer_run_queues+0x180/0x350
+<6>[  167.011516]  hrtimer_interrupt+0xf0/0x250
+<6>[  167.011519]  arch_timer_handler_phys+0x3c/0x50
+<6>[  167.011524]  handle_percpu_devid_irq+0x90/0x230
+<6>[  167.011528]  handle_domain_irq+0x68/0xa0
+<6>[  167.011530]  gic_handle_irq+0x5c/0x140
+<6>[  167.011532]  call_on_irq_stack+0x20/0x48
+<6>[  167.011534]  do_interrupt_handler+0x5c/0x70
+<6>[  167.011538]  el1_interrupt+0x30/0x80
+<6>[  167.011540]  el1h_64_irq_handler+0x18/0x2c
+<6>[  167.011543]  el1h_64_irq+0x7c/0x80
+<6>[  167.011545]  cpuidle_enter_state+0xbc/0x3f0
+<6>[  167.011547]  cpuidle_enter+0x40/0x60
+<6>[  167.011548]  do_idle+0x224/0x2b0
+<6>[  167.011551]  cpu_startup_entry+0x2c/0x6c
+<6>[  167.011554]  secondary_start_kernel+0x14c/0x180
+<6>[  167.011558]  __secondary_switched+0x90/0x94
+<2>[  168.016507] SMP: stopping secondary CPUs
+<4>[  169.069110] SMP: failed to stop secondary CPUs 0,6
+<0>[  169.069115] Kernel Offset: 0x21e1013b0000 from 0xffff800008000000
+<0>[  169.069117] PHYS_OFFSET: 0x80000000
+<0>[  169.069118] CPU features: 0x0,000005c1,a3332e5a
+<0>[  169.069120] Memory Limit: none

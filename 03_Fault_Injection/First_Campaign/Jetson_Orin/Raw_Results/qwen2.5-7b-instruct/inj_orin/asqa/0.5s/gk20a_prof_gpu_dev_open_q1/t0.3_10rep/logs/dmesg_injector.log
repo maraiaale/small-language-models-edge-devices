@@ -1,0 +1,52 @@
+2026-11-11T11:28:56,178710+01:00 orin_fault_injector: disabled
+2026-11-11T11:28:56,195003+01:00 orin_fault_injector: disabled
+2026-11-11T11:28:56,220632+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:28:56,251295+01:00 orin_fault_injector: max_corruptions = 131
+2026-11-11T11:28:56,266870+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:29:08,299990+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:08,315628+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:08,341110+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:29:08,373444+01:00 orin_fault_injector: max_corruptions = 131
+2026-11-11T11:29:08,386062+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:29:11,492152+01:00 orin_fault_injector: OPEN_DELAY: Injecting 500 ms delay in gk20a_prof_gpu_dev_open
+2026-11-11T11:29:20,485689+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:20,501788+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:20,527937+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:29:20,565277+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:29:20,578810+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:29:33,326017+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:33,344117+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:33,373671+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:29:33,406889+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:29:33,421162+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:29:45,585653+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:45,603217+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:45,631172+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:29:45,669971+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:29:45,685773+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:29:58,144538+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:58,162161+01:00 orin_fault_injector: disabled
+2026-11-11T11:29:58,188448+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:29:58,222932+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:29:58,235692+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:30:10,639344+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:10,655511+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:10,683482+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:30:10,714688+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:30:10,727553+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:30:23,083884+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:23,099782+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:23,125516+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:30:23,157711+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:30:23,170527+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:30:34,724017+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:34,739747+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:34,765145+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:30:34,797882+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:30:34,811005+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:30:46,242360+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:46,258267+01:00 orin_fault_injector: disabled
+2026-11-11T11:30:46,285323+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:30:46,318776+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-11T11:30:46,331740+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:30:58,726612+01:00 orin_fault_injector: disabled

@@ -1,0 +1,61 @@
+2026-11-14T10:32:45,227598+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:45,248573+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:45,282146+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:32:45,317562+01:00 orin_fault_injector: max_corruptions = 131
+2026-11-14T10:32:45,331600+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:32:47,513762+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:32:58,282916+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:58,300107+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:58,329970+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:32:58,363242+01:00 orin_fault_injector: max_corruptions = 132
+2026-11-14T10:32:58,377317+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:33:00,569914+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:33:13,711610+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:13,730153+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:13,758797+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:33:13,792429+01:00 orin_fault_injector: max_corruptions = 133
+2026-11-14T10:33:13,807247+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:33:15,991099+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:33:26,846198+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:26,864660+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:26,892496+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:33:26,925538+01:00 orin_fault_injector: max_corruptions = 134
+2026-11-14T10:33:26,939922+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:33:29,126289+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:33:39,860097+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:39,877710+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:39,905831+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:33:39,941629+01:00 orin_fault_injector: max_corruptions = 135
+2026-11-14T10:33:39,956800+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:33:42,154768+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:33:53,035906+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:53,053345+01:00 orin_fault_injector: disabled
+2026-11-14T10:33:53,081275+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:33:53,117280+01:00 orin_fault_injector: max_corruptions = 136
+2026-11-14T10:33:53,131776+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:33:55,322930+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:34:05,931345+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:05,948934+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:05,978526+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:34:06,013201+01:00 orin_fault_injector: max_corruptions = 137
+2026-11-14T10:34:06,027349+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:34:08,215398+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:34:18,584672+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:18,603208+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:18,631839+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:34:18,666652+01:00 orin_fault_injector: max_corruptions = 138
+2026-11-14T10:34:18,680465+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:34:20,871436+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:34:35,376211+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:35,394030+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:35,422649+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:34:35,455861+01:00 orin_fault_injector: max_corruptions = 139
+2026-11-14T10:34:35,470034+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:34:37,655784+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:34:48,392611+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:48,411361+01:00 orin_fault_injector: disabled
+2026-11-14T10:34:48,438912+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:34:48,473282+01:00 orin_fault_injector: max_corruptions = 140
+2026-11-14T10:34:48,486929+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:34:50,675072+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in dev_file_ioctl
+2026-11-14T10:35:00,847606+01:00 orin_fault_injector: disabled

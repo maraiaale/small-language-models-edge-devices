@@ -1,0 +1,26 @@
+total 0
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 0 -> /dev/pts/1
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 1 -> /dev/pts/1
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:47 10 -> pipe:[39143]
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:47 11 -> pipe:[39143]
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:47 12 -> /dev/null
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:47 13 -> pipe:[39144]
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:47 14 -> pipe:[39145]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 15 -> /dev/dri/card1
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:47 17 -> /home/orangepi/baseline_npu/models/llama2-7b-chat/Llama-2-7b-chat_W8A8_RK3588_tk123_clean_20261013_223015.rkllm
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 18 -> /dmabuf:
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 19 -> /dmabuf:
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 2 -> /dev/pts/1
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 20 -> /dmabuf:
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 21 -> /dmabuf:
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 22 -> /dmabuf:
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 23 -> /dmabuf:
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 24 -> /dmabuf:
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 25 -> /dmabuf:
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:47 3 -> /home/orangepi/rkllama/src/rkllama/config/logs/rkllama_server.log
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 4 -> socket:[38417]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 5 -> socket:[40769]
+lr-x------ 1 orangepi orangepi 64 Oct 21 18:47 6 -> pipe:[39142]
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:47 7 -> pipe:[39142]
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 8 -> /dev/shm/pym-3086-re9ilom0 (deleted)
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:47 9 -> /dev/shm/pym-3086-re9ilom0 (deleted)

@@ -1,0 +1,58 @@
+{
+  "asqa": {
+    "question_id": "7204208827008494698",
+    "references": [
+      "Spain’s national soccer team won their first world cup at the 2010 FIFA World Cup on 11 July 2010. That was the 19th FIFA World Cup. Spain’s men’s national basketball team won their first FIBA world cup on September 3, 2006, at the 15th FIBA World Championship, called the 2006 FIBA World Championship.",
+      "On September 3, 2006, Spain won the the 2006 FIBA World Championship, the 15th FIBA World Championship, which is the international basketball world championship for men's teams. Spain beat Greece in the championship final, 70–47, to finish the tournament having won all nine games played. Spain also won the 2010 FIFA World Cup, the 19th FIFA World Cup, which is the world championship for men's national football teams on 11 July 2010 at Soccer City in Johannesburg, South Africa. Both the Netherlands and Spain were attempting to win their first FIFA World Cup, but Spain defeated the Netherlands 1–0. "
+    ],
+    "qa_pairs": [
+      {
+        "context": "The 2010 FIFA World Cup Final (also known as the Battle of Johannesburg) was a football match that took place on 11 July 2010 at Soccer City in Johannesburg, South Africa, to determine the winner of the 2010 FIFA World Cup. Spain defeated the Netherlands 1–0 with a goal from Andrés Iniesta four minutes from the end of extra time. English referee Howard Webb was selected to officiate the match, which was marked by an unusually high number of yellow cards.",
+        "question": "Which world cup did spain win their first men's fifa world cup?",
+        "short_answers": [
+          "19th FIFA World Cup",
+          "2010 FIFA World Cup"
+        ],
+        "wikipage": "2010 FIFA World Cup Final"
+      },
+      {
+        "context": "The final was played on 11 July 2010 at Soccer City, Johannesburg. Spain defeated the Netherlands 1–0, after an extra time goal by Andrés Iniesta. The win gave Spain its first World Cup title. It was the first time since England in 1966 that the winners of the final wore their second-choice strip.",
+        "question": "What date did spain win their first men's fifa world cup?",
+        "short_answers": [
+          "11 July 2010"
+        ],
+        "wikipage": "2010 FIFA World Cup Final"
+      },
+      {
+        "context": "No context provided",
+        "question": "What date did spain win their first men's FIBA world cup?",
+        "short_answers": [
+          "September 3, 2006"
+        ],
+        "wikipage": null
+      },
+      {
+        "context": "No context provided",
+        "question": "Which world cup did spain win their first men's FIBA world cup?",
+        "short_answers": [
+          "15th FIBA World Championship",
+          "2006 FIBA World Championship"
+        ],
+        "wikipage": null
+      }
+    ]
+  },
+  "squad": {
+    "question_id": "571ce9bddd7acb1400e4c1a2",
+    "references": [
+      "special training",
+      "special training",
+      "special training to ensure that ignition sources are minimized",
+      "special training",
+      "special training"
+    ],
+    "qa_pairs": []
+  },
+  "provenienza": "baseline_domande_fi_verificata.csv, 30 righe coerenti per dataset; pipeline originale FI q1",
+  "sha256_origine": "e1081a2e44b5e9bc9690c2db74e9d10973ccc01fc8900beb518375f7acfb2115"
+}

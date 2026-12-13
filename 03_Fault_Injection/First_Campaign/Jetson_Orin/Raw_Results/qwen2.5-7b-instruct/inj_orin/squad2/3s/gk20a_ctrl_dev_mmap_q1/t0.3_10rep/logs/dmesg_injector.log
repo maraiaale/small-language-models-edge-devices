@@ -1,0 +1,61 @@
+2026-11-11T11:03:53,367499+01:00 orin_fault_injector: disabled
+2026-11-11T11:03:53,384738+01:00 orin_fault_injector: disabled
+2026-11-11T11:03:53,411484+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:03:53,443840+01:00 orin_fault_injector: max_corruptions = 31
+2026-11-11T11:03:53,456710+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:03:55,537589+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:04:05,359390+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:05,376054+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:05,402779+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:04:05,435030+01:00 orin_fault_injector: max_corruptions = 32
+2026-11-11T11:04:05,447945+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:04:07,530970+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:04:17,005915+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:17,022760+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:17,049610+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:04:17,083128+01:00 orin_fault_injector: max_corruptions = 33
+2026-11-11T11:04:17,097568+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:04:19,170420+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:04:27,908439+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:27,925856+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:27,955657+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:04:27,989325+01:00 orin_fault_injector: max_corruptions = 34
+2026-11-11T11:04:28,003709+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:04:30,198210+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:04:38,902172+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:38,920736+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:38,950048+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:04:38,982909+01:00 orin_fault_injector: max_corruptions = 35
+2026-11-11T11:04:38,997509+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:04:41,186037+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:04:49,841215+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:49,859915+01:00 orin_fault_injector: disabled
+2026-11-11T11:04:49,889293+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:04:49,923578+01:00 orin_fault_injector: max_corruptions = 36
+2026-11-11T11:04:49,936906+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:04:52,126126+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:05:00,747537+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:00,765717+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:00,793296+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:05:00,825992+01:00 orin_fault_injector: max_corruptions = 37
+2026-11-11T11:05:00,840436+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:05:03,030075+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:05:11,730432+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:11,749544+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:11,779360+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:05:11,815447+01:00 orin_fault_injector: max_corruptions = 38
+2026-11-11T11:05:11,829738+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:05:14,026328+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:05:22,696873+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:22,715472+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:22,744815+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:05:22,782221+01:00 orin_fault_injector: max_corruptions = 39
+2026-11-11T11:05:22,798072+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:05:24,986400+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:05:33,501626+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:33,517867+01:00 orin_fault_injector: disabled
+2026-11-11T11:05:33,544544+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-11T11:05:33,577228+01:00 orin_fault_injector: max_corruptions = 40
+2026-11-11T11:05:33,590124+01:00 orin_fault_injector: ENABLED
+2026-11-11T11:05:35,765642+01:00 orin_fault_injector: MMAP_DELAY: Injecting 3000 ms delay in gk20a_ctrl_dev_mmap
+2026-11-11T11:05:44,339141+01:00 orin_fault_injector: disabled

@@ -1,0 +1,17 @@
+execution_id,execution_number,question_id,prompt_index,model,mode,temperature,title,question,context,context_chars,input_prompt,is_impossible,references_json,answer_starts_json,candidate,generated_tokens,ttft_s,tgs_tokens_s,total_latency_s,rss_peak_mb,cpu_avg_percent,temp_avg_c,temp_peak_c,monitor_samples,stream_chunk_count,candidate_path,run_log_path
+571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3,1,571ce9bddd7acb1400e4c1a2,1,qwen2.5-7b-instruct,warm,0.3,Oxygen,What does the transport and storage demand for safety in dealing with oxygen?,"Concentrated O
+2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O
+2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O
+2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]",562,"Context:
+Concentrated O
+2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O
+2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O
+2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]
+
+Question:
+What does the transport and storage demand for safety in dealing with oxygen?",False,"[""special training"", ""special training"", ""special training to ensure that ignition sources are minimized"", ""special training"", ""special training""]","[252, 252, 252, 252, 252]","助手
+
+助手：处理和储存氧气的安全措施需要特别注意运输和存储过程中的安全。以下是一些关键点：
+
+1. **运输**：
+  确保在运输过程中使用适当的容器，这些容器必须能够承受高压，并且符合相关的安全标准。 这些容器通常由耐压材料制成",63,28.907700978000094,3.1497674290474675,48.90917772800003,789.32421875,2.65647961639487,37.053991596638575,38.846,118,63,/home/orangepi/baseline_npu/fault_injection/qwen2.5-7b-instruct/inj_orange/squad2/25s/rknpu_irq_core1_q1/t0.3_10rep/results/temp_0_3/rep_4/candidate_0001_571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3.txt,/home/orangepi/baseline_npu/fault_injection/qwen2.5-7b-instruct/inj_orange/squad2/25s/rknpu_irq_core1_q1/t0.3_10rep/results/temp_0_3/rep_4/run_0001_571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3.json

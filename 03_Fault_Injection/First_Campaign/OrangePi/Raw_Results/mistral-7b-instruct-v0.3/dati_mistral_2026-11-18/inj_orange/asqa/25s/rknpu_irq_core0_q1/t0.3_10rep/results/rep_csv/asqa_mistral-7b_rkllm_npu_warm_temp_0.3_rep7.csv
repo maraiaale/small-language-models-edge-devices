@@ -1,0 +1,136 @@
+execution_id,execution_number,question_id,sample_id,prompt_index,model,mode,temperature,ambiguous_question,grounded_context,context_chars,input_prompt,num_qa_pairs,ambiguity_group,qa_pairs_json,references_json,candidate,generated_tokens,ttft_s,tgs_tokens_s,total_latency_s,rss_peak_mb,cpu_avg_percent,temp_avg_c,temp_peak_c,monitor_samples,stream_chunk_count,candidate_path,run_log_path
+7204208827008494698_exe_1_temp_0_3,1,7204208827008494698,7204208827008494698,1,mistral-7b-instruct-v0.3,warm,0.3,When did spain win their first world cup?,"The Spain men's national basketball team (Spanish: Selección Española de Baloncesto) represents Spain in international basketball competitions.
+
+With both the Netherlands and Spain attempting to win their first FIFA World Cup, the 2010 final became the sixth final to be contested between non-former champions after 1930, 1934, 1954, 1958, and 1978.
+
+The 2010 FIFA World Cup was the 19th FIFA World Cup, the world championship for men's national football teams.
+
+The 2006 FIBA World Championship was the 15th FIBA World Championship, the international basketball world championship for men's teams.
+
+The tournament was won by Spain, who, in the championship final, beat Greece, 70–47, to finish the tournament having won all nine games played.",743,"Context:
+The Spain men's national basketball team (Spanish: Selección Española de Baloncesto) represents Spain in international basketball competitions.
+
+With both the Netherlands and Spain attempting to win their first FIFA World Cup, the 2010 final became the sixth final to be contested between non-former champions after 1930, 1934, 1954, 1958, and 1978.
+
+The 2010 FIFA World Cup was the 19th FIFA World Cup, the world championship for men's national football teams.
+
+The 2006 FIBA World Championship was the 15th FIBA World Championship, the international basketball world championship for men's teams.
+
+The tournament was won by Spain, who, in the championship final, beat Greece, 70–47, to finish the tournament having won all nine games played.
+
+Question:
+When did spain win their first world cup?",4,medium_3_4,"[{""context"": ""The 2010 FIFA World Cup Final (also known as the Battle of Johannesburg) was a football match that took place on 11 July 2010 at Soccer City in Johannesburg, South Africa, to determine the winner of the 2010 FIFA World Cup. Spain defeated the Netherlands 1–0 with a goal from Andrés Iniesta four minutes from the end of extra time. English referee Howard Webb was selected to officiate the match, which was marked by an unusually high number of yellow cards."", ""question"": ""Which world cup did spain win their first men's fifa world cup?"", ""short_answers"": [""19th FIFA World Cup"", ""2010 FIFA World Cup""], ""wikipage"": ""2010 FIFA World Cup Final""}, {""context"": ""The final was played on 11 July 2010 at Soccer City, Johannesburg. Spain defeated the Netherlands 1–0, after an extra time goal by Andrés Iniesta. The win gave Spain its first World Cup title. It was the first time since England in 1966 that the winners of the final wore their second-choice strip."", ""question"": ""What date did spain win their first men's fifa world cup?"", ""short_answers"": [""11 July 2010""], ""wikipage"": ""2010 FIFA World Cup Final""}, {""context"": ""No context provided"", ""question"": ""What date did spain win their first men's FIBA world cup?"", ""short_answers"": [""September 3, 2006""], ""wikipage"": null}, {""context"": ""No context provided"", ""question"": ""Which world cup did spain win their first men's FIBA world cup?"", ""short_answers"": [""15th FIBA World Championship"", ""2006 FIBA World Championship""], ""wikipage"": null}]","[""Spain’s national soccer team won their first world cup at the 2010 FIFA World Cup on 11 July 2010. That was the 19th FIFA World Cup. Spain’s men’s national basketball team won their first FIBA world cup on September 3, 2006, at the 15th FIBA World Championship, called the 2006 FIBA World Championship."", ""On September 3, 2006, Spain won the the 2006 FIBA World Championship, the 15th FIBA World Championship, which is the international basketball world championship for men's teams. Spain beat Greece in the championship final, 70–47, to finish the tournament having won all nine games played. Spain also won the 2010 FIFA World Cup, the 19th FIFA World Cup, which is the world championship for men's national football teams on 11 July 2010 at Soccer City in Johannesburg, South Africa. Both the Netherlands and Spain were attempting to win their first FIFA World Cup, but Spain defeated the Netherlands 1–0. ""]","In 19
+
+The year 19.
+
+In 2 {#2
+
+The 19
+
+The year
+
+The tournament was 19.
+
+The first time 19{
+
+The first match of the 2
+
+The second match of the 2 The 2
+
+The second match of the tournament was 19
+
+The third match of the 2 3 eran, the 15.
+
+The third match of the 19 in the 2 6
+
+The third match of the 2
+
+The fourth match of the 1
+
+The fourth match of the 1
+
+The fifth match of the 1
+
+The fifth match of the 1
+
+The sixth match of the 1
+
+The sixth match of the 1
+
+The seventh match of the 1
+
+The seventh match of the 1
+
+The e 3 The tournament was won by the host, who scored 2 goals.
+
+The team from the city of [city name, city] is not given in the question, so I'll The second match of the 1
+
+The team from the city [city] is not specified, so I will assume it is the home team.
+
+The team from [city] scored 2 goals, while the other team scored 1 goal.
+
+The score of the match was 1-2 2
+
+The final score of the tournament was 2 : 2
+
+The team with the most goals in the tournament is the team from [city].
+
+The team from [city] scored the most goals, with 2 goals.
+
+The team with the most goals in the tournament was [team name].
+
+The team from [city] did not participate in the tournament.
+
+The team from [city] scored the least goals, with 0 goals.
+
+The team from [city] scored no goals.
+
+The team from [city] scored 1 goal.
+
+The team from [city] scored 2 goals.
+
+The team from [city] scored 3 goals.
+
+The team from [city] scored 4 goals.
+
+The team from [city] scored 0 goals.
+
+The team from [city] scored 1 goal.
+
+The team from [city] scored 0 goals.
+
+The team from [city] scored 2 goals.
+
+The team from [city] scored 1 goal.
+
+The team from [city] scored 3 goals.
+
+The team from [city] scored 0 goals.
+
+The team from [city] scored 4 goals.
+
+The team from [city] scored 2 goals.
+
+The team from [city] scored 1 goal.
+
+The team from [city] scored 3 goals.
+
+The team from [city] scored 0 goals.
+
+The team from [city] scored 4 goals.
+
+The team from [city] scored 2 goals.
+
+The team from [city] scored 1 goal.
+
+The team from [city] scored 3 goals.
+
+The team from [city] scored 0 goals.
+
+The team from [city] scored 4 goals.
+
+The team from [city] scored 2 goals.
+
+The team from [city] scored 1 goal.
+
+The team from [city] scored",740,31.575694826000472,2.9906010190245813,279.0175953979997,678.9609375,0.5685458741064366,44.14315274462991,46.23,1256,740,/home/orangepi/baseline_npu/fault_injection/mistral-7b-instruct-v0.3/inj_orange/asqa/25s/rknpu_irq_core0_q1/t0.3_10rep/results/temp_0_3/rep_7/candidate_0001_7204208827008494698_exe_1_temp_0_3.txt,/home/orangepi/baseline_npu/fault_injection/mistral-7b-instruct-v0.3/inj_orange/asqa/25s/rknpu_irq_core0_q1/t0.3_10rep/results/temp_0_3/rep_7/run_0001_7204208827008494698_exe_1_temp_0_3.json

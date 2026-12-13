@@ -1,0 +1,15 @@
+execution_id,execution_number,question_id,prompt_index,model,mode,temperature,title,question,context,context_chars,input_prompt,is_impossible,references_json,answer_starts_json,candidate,generated_tokens,ttft_s,tgs_tokens_s,total_latency_s,rss_peak_mb,cpu_avg_percent,temp_avg_c,temp_peak_c,monitor_samples,stream_chunk_count,candidate_path,run_log_path
+571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3,1,571ce9bddd7acb1400e4c1a2,1,qwen2.5-7b-instruct,warm,0.3,Oxygen,What does the transport and storage demand for safety in dealing with oxygen?,"Concentrated O
+2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O
+2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O
+2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]",562,"Context:
+Concentrated O
+2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O
+2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O
+2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]
+
+Question:
+What does the transport and storage demand for safety in dealing with oxygen?",False,"[""special training"", ""special training"", ""special training to ensure that ignition sources are minimized"", ""special training"", ""special training""]","[252, 252, 252, 252, 252]","Storage vessels and pipes need special design特色产业的定义是指在特定地理区域内，由于长期的历史发展、自然条件和人为因素的影响，形成的一种独特且具有竞争优势的产业形态。这类产业通常具备以下特点：
+
+1. 地域性：特色产业往往局限于某一特定地区或区域。
+2.",62,4.056538431000007,1.382202875896759,48.91247172500002,845.890625,1.9420711953271732,33.9641851851852,37.0,242,62,/home/orangepi/baseline_npu/fault_injection/qwen2.5-7b-instruct/inj_orange/squad2/25s/rknpu_irq_core1_f6/t0.3_10rep/results/temp_0_3/rep_1/candidate_0001_571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3.txt,/home/orangepi/baseline_npu/fault_injection/qwen2.5-7b-instruct/inj_orange/squad2/25s/rknpu_irq_core1_f6/t0.3_10rep/results/temp_0_3/rep_1/run_0001_571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3.json

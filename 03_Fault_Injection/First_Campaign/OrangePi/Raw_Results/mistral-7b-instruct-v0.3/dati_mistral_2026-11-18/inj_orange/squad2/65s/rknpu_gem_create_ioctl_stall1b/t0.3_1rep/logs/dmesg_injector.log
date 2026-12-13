@@ -1,0 +1,5 @@
+2026-11-16T22:37:58,311978+08:00 rknpu_fault_injector: disabled
+2026-11-16T22:37:58,345357+08:00 rknpu_fault_injector: disabled
+2026-11-16T22:37:58,396399+08:00 rknpu_fault_injector: skip_first_n = 0
+2026-11-16T22:37:58,461370+08:00 rknpu_fault_injector: max_corruptions = 1
+2026-11-16T22:37:58,487232+08:00 rknpu_fault_injector: ENABLED

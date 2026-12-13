@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated analysis outputs
+/Generated_Results/
+
+# Model weights and checkpoints
+*.gguf
+*.rkllm
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+
+# Compiled kernel modules
+*.ko
+*.o
+*.mod
+*.mod.c
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Local credentials
+.env
+.env.*
+*.pem
+*.key
+*.ovpn
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,705 @@
+{\rtf1\ansi\ansicpg1252\deff0\deflang1040{\fonttbl{\f0\fmodern Consolas;}{\f1\fmodern\fcharset0 Consolas;}{\f2\fnil\fcharset129 Courier New;}}
+{\colortbl ;\red20\green20\blue20;\red142\green142\blue142;\red9\green118\blue72;\red170\green85\blue85;\red18\green124\blue155;\red12\green100\blue126;\red136\green136\blue136;\red85\green85\blue85;\red16\green158\blue98;\red170\green64\blue64;\red18\green18\blue18;\red245\green245\blue245;\red134\green216\blue181;}
+\viewkind4\uc1\pard\cf1\highlight2\f0\fs20 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par \cf0\highlight0                                           done.\cf1\highlight2 
+\par \cf0\highlight0 Begin: Mounting root file system ... Begin: Running /scripts/local-top ... done.\cf1\highlight2 
+\par \cf0\highlight0 Begin: Running /scripts/local-premount ... Scanning for Btrfs filesystems\cf1\highlight2 
+\par \cf0\highlight0 done.\cf1\highlight2 
+\par \cf0\highlight0 Begin: Will now check root file system ... fsck from util-linux 2.37.2\cf1\highlight2 
+\par \cf0\highlight0 [/usr/sbin/fsck.ext4 (1) -- /dev/mmcblk0p2] fsck.ext4 -a -C0 /dev/mmcblk0p2\cf1\highlight2 
+\par \cf0\highlight0 opi_root: recovering journal\cf1\highlight2 
+\par \cf0\highlight0 [   10.786513] rk-pcie fe150000.pcie: PCIe Link Fail\cf1\highlight2 
+\par \cf0\highlight0 [   10.786578] rk-pcie fe150000.pcie: failed to initialize host\cf1\highlight2 
+\par \cf0\highlight0 [   10.859856] rk-pcie fe170000.pcie: PCIe Link Fail\cf1\highlight2 
+\par \cf0\highlight0 [   10.859900] rk-pcie fe170000.pcie: failed to initialize host\cf1\highlight2 
+\par \cf0\highlight0 opi_root: clean, 403351/1794704 files, 6061188/7291392 blocks\cf1\highlight2 
+\par \cf0\highlight0 done.\cf1\highlight2 
+\par \cf0\highlight0 [   11.132731] EXT4-fs (mmcblk0p2): mounted filesystem with writeback data mode. Opts: (null)\cf1\highlight2 
+\par \cf0\highlight0 done.\cf1\highlight2 
+\par \cf0\highlight0 Begin: Running /scripts/local-bottom ... done.\cf1\highlight2 
+\par \cf0\highlight0 Begin: Running /scripts/init-bottom ... done.\cf1\highlight2 
+\par \cf0\highlight0 [   11.633530] vendor storage:20190527 ret = -1\cf1\highlight2 
+\par \cf0\highlight0 [   11.669897] NET: Registered protocol family 10\cf1\highlight2 
+\par \cf0\highlight0 [   11.672326] Segment Routing with IPv6\cf1\highlight2 
+\par \cf0\highlight0 [   11.698041] systemd[1]: systemd 249.11-0ubuntu3.12 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK +PCRE2 -PWQUALITY -P11KIT -QRENCODE +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified)\cf1\highlight2 
+\par \cf0\highlight0 [   11.700327] systemd[1]: Detected architecture arm64.\cf1\highlight2 
+\par 
+\par \cf0\highlight0 Welcome to \b Orange Pi 1.2.0 Jammy\b0 !\cf1\highlight2 
+\par 
+\par \cf0\highlight0 [   11.705728] systemd[1]: Hostname set to <orangepi5plus>.\cf1\highlight2 
+\par \cf0\highlight0 [   12.155401] systemd[1]: Configuration file /run/systemd/system/netplan-ovs-cleanup.service is marked world-inaccessible. This has no effect as configuration data is accessible via APIs without restrictions. Proceeding anyway.\cf1\highlight2 
+\par \cf0\highlight0 -.mount\cf1\highlight2 
+\par \cf0\highlight0 [   12.410773] systemd[1]: Queued start job for default target Graphical Interface.\cf1\highlight2 
+\par \cf0\highlight0 [   12.415689] systemd[1]: Created slice Slice /system/modprobe.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Created slice \b Slice /system/modprobe\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.417532] systemd[1]: Created slice Slice /system/serial-getty.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Created slice \b Slice /system/serial-getty\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.419290] systemd[1]: Created slice Slice /system/systemd-fsck.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Created slice \b Slice /system/systemd-fsck\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.420561] systemd[1]: Created slice User and Session Slice.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Created slice \b User and Session Slice\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.420904] systemd[1]: Started Forward Password Requests to Wall Directory Watch.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b\f1 Forward Password R\'85uests to Wall Directory Watch\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.421646] systemd[1]: Set up automount Arbitrary Executable File Formats File System Automount Point.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Set up automount \b\f1 Arbitrary\'85s File System Automount Point\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.422012] systemd[1]: Reached target Slice Units.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Slice Units\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.422139] systemd[1]: Reached target Swaps.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Swaps\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.422244] systemd[1]: Reached target System Time Set.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b System Time Set\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.422426] systemd[1]: Reached target Local Verity Protected Volumes.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Local Verity Protected Volumes\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.434358] systemd[1]: Listening on RPCbind Server Activation Socket.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b RPCbind Server Activation Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.434772] systemd[1]: Listening on Syslog Socket.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b Syslog Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.435056] systemd[1]: Listening on fsck to fsckd communication Socket.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b fsck to fsckd communication Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.435234] systemd[1]: Listening on initctl Compatibility Named Pipe.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b initctl Compatibility Named Pipe\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.435735] systemd[1]: Listening on Journal Audit Socket.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b Journal Audit Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.435987] systemd[1]: Listening on Journal Socket (/dev/log).\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b Journal Socket (/dev/log)\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.436334] systemd[1]: Listening on Journal Socket.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b Journal Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.439507] systemd[1]: Listening on udev Control Socket.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b udev Control Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.439790] systemd[1]: Listening on udev Kernel Socket.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b udev Kernel Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.442037] systemd[1]: Mounting Huge Pages File System...\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b Huge Pages File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.444230] systemd[1]: Mounting POSIX Message Queue File System...\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b POSIX Message Queue File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.446504] systemd[1]: Mounting Kernel Debug File System...\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b Kernel Debug File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.448872] systemd[1]: Mounting Kernel Trace File System...\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b Kernel Trace File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.449180] systemd[1]: Condition check resulted in Kernel Module supporting RPCSEC_GSS being skipped.\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Restore / save the current clock\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.452311] systemd[1]: Starting Restore / save the current clock...\cf1\highlight2 
+\par \cf0\highlight0 [   12.454787] systemd[1]: Starting Set the console keyboard layout...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Set the console keyboard layout\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.457062] systemd[1]: Starting Create List of Static Device Nodes...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Create List of Static Device Nodes\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.459111] systemd[1]: Starting Load Kernel Module configfs...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module configfs\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.461276] systemd[1]: Starting Load Kernel Module drm...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module drm\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.463886] systemd[1]: Starting Load Kernel Module efi_pstore...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module efi_pstore\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.466230] systemd[1]: Starting Load Kernel Module fuse...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module fuse\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.468780] systemd[1]: Started Nameserver information manager.\cf1\highlight2 
+\par \cf0\highlight0 [   12.469270] systemd[1]: Reached target Preparation for Network.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Nameserver information manager\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.469602] systemd[1]: Condition check resulted in File System Check on Root Device being skipped.\cf1\highlight2 
+\par \cf0\highlight0 resolvconf.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Preparation for Network\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.474282] systemd[1]: Starting Load Kernel Modules...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Modules\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.476555] systemd[1]: Starting Remount Root and Kernel File Systems...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Remount Root and Kernel File Systems\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.478215] fuse: init (API version 7.32)\cf1\highlight2 
+\par \cf0\highlight0 [   12.478777] systemd[1]: Starting Coldplug All udev Devices...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Coldplug All udev Devices\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.481947] systemd[1]: Mounted Huge Pages File System.\cf1\highlight2 
+\par \cf0\highlight0 [   12.482274] systemd[1]: Mounted POSIX Message Queue File System.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b Huge Pages File System\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.482471] systemd[1]: Mounted Kernel Debug File System.\cf1\highlight2 
+\par \cf0\highlight0 dev-hugepages.mount\cf1\highlight2 
+\par \cf0\highlight0 [   12.482669] systemd[1]: Mounted Kernel Trace File System.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b POSIX Message Queue File System\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.483424] systemd[1]: Finished Restore / save the current clock.\cf1\highlight2 
+\par \cf0\highlight0 dev-mqueue.mount\cf1\highlight2 
+\par \cf0\highlight0 [   12.484251] systemd[1]: Finished Create List of Static Device Nodes.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b Kernel Debug File System\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.484756] systemd[1]: modprobe@configfs.service: Deactivated successfully.\cf1\highlight2 
+\par \cf0\highlight0 sys-kernel-debug.mount\cf1\highlight2 
+\par \cf0\highlight0 [   12.485178] systemd[1]: Finished Load Kernel Module configfs.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b Kernel Trace File System\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.485660] systemd[1]: modprobe@drm.service: Deactivated successfully.\cf1\highlight2 
+\par \cf0\highlight0 sys-kernel-tracing.mount\cf1\highlight2 
+\par \cf0\highlight0 [   12.486037] systemd[1]: Finished Load Kernel Module drm.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Restore / save the current clock\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.486608] systemd[1]: modprobe@efi_pstore.service: Deactivated successfully.\cf1\highlight2 
+\par \cf0\highlight0 fake-hwclock.service\cf1\highlight2 
+\par \cf0\highlight0 [   12.486971] systemd[1]: Finished Load Kernel Module efi_pstore.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Create List of Static Device Nodes\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.487443] systemd[1]: modprobe@fuse.service: Deactivated successfully.\cf1\highlight2 
+\par \cf0\highlight0 kmod-static-nodes.service\cf1\highlight2 
+\par \cf0\highlight0 [   12.487702] systemd[1]: Finished Load Kernel Module fuse.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module configfs\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.489768] EXT4-fs (mmcblk0p2): re-mounted. Opts: commit=600,errors=remount-ro\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module drm\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.490005] systemd[1]: Mounting FUSE Control File System...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module efi_pstore\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.491458] systemd[1]: Mounting Kernel Configuration File System...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module fuse\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.493241] systemd[1]: Finished Load Kernel Modules.\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b FUSE Control File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.494825] systemd[1]: Finished Remount Root and Kernel File Systems.\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b Kernel Configuration File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [   12.495121] systemd[1]: Mounted FUSE Control File System.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Modules\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.495302] systemd[1]: Mounted Kernel Configuration File System.\cf1\highlight2 
+\par \cf0\highlight0 systemd-modules-load.service\cf1\highlight2 
+\par \cf0\highlight0 [   12.495468] systemd[1]: Condition check resulted in Platform Persistent Storage Archival being skipped.\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Remount Root and Kernel File Systems\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.497134] systemd[1]: Starting Load/Save Random Seed...\cf1\highlight2 
+\par \cf0\highlight0 systemd-remount-fs.service\cf1\highlight2 
+\par \cf0\highlight0 [   12.498529] systemd[1]: Starting Apply Kernel Variables...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b FUSE Control File System\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [   12.500\cf1\highlight2 
+\par \cf0\highlight0           [\cf3   OK  \cf0 ] Finished \b Coldplug All udev Devices\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-udev-trigger.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Helper to synchronize boot up for ifupdown\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Show Plymouth Boot Screen\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Created slice \b Slice /system/systemd-backlight\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b\f1 Load/Save Screen \'85ness of backlight:backlight\b0\f0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Helper to synchronize boot up for ifupdown\b0 .\cf1\highlight2 
+\par \cf0\highlight0 ifupdown-pre.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b\f1 Load/Save Screen \'85htness of backlight:backlight\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-backlight@backlight:backlight.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Show Plymouth Boot Screen\b0 .\cf1\highlight2 
+\par \cf0\highlight0 plymouth-start.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b\f1 Forward Password R\'85s to Plymouth Directory Watch\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Local Encrypted Volumes\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module efi_pstore\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module efi_pstore\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Found device \b /dev/ttyFIQ0\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Found device \b /dev/disk/by-uuid/79F9-65BB\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b\f1 File System Check\'85/dev/disk/by-uuid/79F9-65BB\b0\f0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module efi_pstore\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b File System Check Daemon to report status\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-fsckd.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module efi_pstore\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Hardware activated USB gadget\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module efi_pstore\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module efi_pstore\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b\f1 Load/Save RF \'85itch Status /dev/rfkill Watch\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b\f1 File System Check\'85n /dev/disk/by-uuid/79F9-65BB\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-fsck@dev-disk-by\\x2duuid-79F9\\x2d65BB.service\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b /boot\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b /boot\b0 .\cf1\highlight2 
+\par \cf0\highlight0 boot.mount\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Local File Systems\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Set console font and keymap\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Raise network interfaces\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Orange Pi ZRAM config\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Tell Plymouth To Write Out Runtime Data\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Set Up Additional Binary Formats\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Manage USB device functions\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Set console font and keymap\b0 .\cf1\highlight2 
+\par \cf0\highlight0 console-setup.service\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b Arbitrary Executable File Formats File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Tell Plymouth To Write Out Runtime Data\b0 .\cf1\highlight2 
+\par \cf0\highlight0 plymouth-read-write.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b Arbitrary Executable File Formats File System\b0 .\cf1\highlight2 
+\par \cf0\highlight0 proc-sys-fs-binfmt_misc.mount\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Set Up Additional Binary Formats\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-binfmt.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Raise network interfaces\b0 .\cf1\highlight2 
+\par \cf0\highlight0 networking.service\cf1\highlight2 
+\par \cf0\highlight0 dev-zram0.swap\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Orange Pi ZRAM config\b0 .\cf1\highlight2 
+\par \cf0\highlight0 orangepi-zram-config.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Orange Pi memory supported logging\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 var-log.hdd.mount\cf1\highlight2 
+\par \cf0\highlight0 var-log.mount\cf1\highlight2 
+\par \cf0\highlight0 dev-usb\\x2dffs-adb.mount\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Load Kernel Module efi_pstore\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Load Kernel Module efi_pstore\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Manage USB device functions\b0 .\cf1\highlight2 
+\par \cf0\highlight0 usbdevice.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Orange Pi memory supported logging\b0 .\cf1\highlight2 
+\par \cf0\highlight0 orangepi-ramlog.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Journal Service\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Journal Service\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-journald.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Flush Journal to Persistent Storage\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Flush Journal to Persistent Storage\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-journal-flush.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Create Volatile Files and Directories\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Create Volatile Files and Directories\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-tmpfiles-setup.service\cf1\highlight2 
+\par \cf0\highlight0          Mounting \b RPC Pipe File System\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Entropy Daemon based on the HAVEGE algorithm\b0 .\cf1\highlight2 
+\par \cf0\highlight0 haveged.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b RPC bind portmap service\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Network Name Resolution\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Record System Boot/Shutdown in UTMP\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Mounted \b RPC Pipe File System\b0 .\cf1\highlight2 
+\par \cf0\highlight0 run-rpc_pipefs.mount\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b rpc_pipefs.target\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b NFS client services\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Record System Boot/Shutdown in UTMP\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-update-utmp.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b System Initialization\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b resolvconf-pull-resolved.path\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Daily Cleanup of Temporary Directories\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Path Units\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b D-Bus System Message Bus Socket\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Docker Socket for the API\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Orange Pi hardware monitoring\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Orange Pi hardware optimization\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b RPC bind portmap service\b0 .\cf1\highlight2 
+\par \cf0\highlight0 rpcbind.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Listening on \b Docker Socket for the API\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Preparation for Remote File Systems\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Remote File Systems\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b RPC Port Mapper\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Socket Units\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Orange Pi hardware monitoring\b0 .\cf1\highlight2 
+\par \cf0\highlight0 orangepi-hardware-monitor.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Orange Pi hardware optimization\b0 .\cf1\highlight2 
+\par \cf0\highlight0 orangepi-hardware-optimize.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Basic System\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Save/Restore Sound Card State\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Regular background program processing daemon\b0 .\cf1\highlight2 
+\par \cf0\highlight0 cron.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b D-Bus System Message Bus\b0 .\cf1\highlight2 
+\par \cf0\highlight0 dbus.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Network Manager\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Save initial kernel messages after boot\b0 .\cf1\highlight2 
+\par \cf0\highlight0 dmesg.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b\f1 Remove Stale Onli\'85t4 Metadata Check Snapshots\b0\f0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Initialize hardware monitoring sensors\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b\f1 LSB: Load kernel \'85d to enable cpufreq scaling\b0\f0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Dispatcher daemon for systemd-networkd\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b System Logging Service\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b\f1 Self Monitoring a\'85g Technology (SMART) Daemon\b0\f0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Resets System Activity Logs\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b User Login Management\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b WPA supplicant\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Initialize hardware monitoring sensors\b0 .\cf1\highlight2 
+\par \cf0\highlight0 lm-sensors.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Save/Restore Sound Card State\b0 .\cf1\highlight2 
+\par \cf0\highlight0 alsa-restore.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Sound Card\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b\f1 Remove Stale Onli\'85ext4 Metadata Check Snapshots\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Resets System Activity Logs\b0 .\cf1\highlight2 
+\par \cf0\highlight0 sysstat.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b\f1 LSB: Load kernel m\'85ded to enable cpufreq scaling\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 loadcpufreq.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b LSB: set CPUFreq kernel parameters\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b\f1 Self Monitoring an\'85ing Technology (SMART) Daemon\b0\f0 .\cf1\highlight2 
+\par \cf0\highlight0 smartmontools.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b System Logging Service\b0 .\cf1\highlight2 
+\par \cf0\highlight0 rsyslog.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b LSB: set CPUFreq kernel parameters\b0 .\cf1\highlight2 
+\par \cf0\highlight0 cpufrequtils.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b LSB: Set sysfs variables from /etc/sysfs.conf\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b LSB: Set sysfs variables from /etc/sysfs.conf\b0 .\cf1\highlight2 
+\par \cf0\highlight0 sysfsutils.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b User Login Management\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-logind.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b WPA supplicant\b0 .\cf1\highlight2 
+\par \cf0\highlight0 wpa_supplicant.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Network Name Resolution\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-resolved.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b resolvconf-pull-resolved.service\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Network Manager\b0 .\cf1\highlight2 
+\par \cf0\highlight0 NetworkManager.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Network\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Reached target \b Network is Online\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b chrony, an NTP client/server\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b containerd container runtime\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b\f1 dnsmasq - A light\'85DHCP and caching DNS server\b0\f0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b LSB: Advanced IEEE 802.11 management daemon\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Ollama Service\b0 .\cf1\highlight2 
+\par \cf0\highlight0 ollama.service\cf1\highlight2 
+\par \cf0\highlight0          Starting \b OpenVPN service\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b /etc/rc.local Compatibility\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b OpenBSD Secure Shell server\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Permit User Sessions\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b Unattended Upgrades Shutdown\b0 .\cf1\highlight2 
+\par \cf0\highlight0 unattended-upgrades.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b vnStat network traffic monitor\b0 .\cf1\highlight2 
+\par \cf0\highlight0 vnstat.service\cf1\highlight2 
+\par \cf0\highlight0 sys-kernel-debug-tracing.mount\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b LSB: Advanced IEEE 802.11 management daemon\b0 .\cf1\highlight2 
+\par \cf0\highlight0 hostapd.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b OpenVPN service\b0 .\cf1\highlight2 
+\par \cf0\highlight0 openvpn.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Started \b /etc/rc.local Compatibility\b0 .\cf1\highlight2 
+\par \cf0\highlight0 rc-local.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Permit User Sessions\b0 .\cf1\highlight2 
+\par \cf0\highlight0 systemd-user-sessions.service\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b resolvconf-pull-resolved.service\b0 .\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Hold until boot process finishes up\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Terminate Plymouth Boot Screen\b0 ...\cf1\highlight2 
+\par \cf0\highlight0          Starting \b Hostname Service\b0 ...\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Hold until boot process finishes up\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf3   OK  \cf0 ] Finished \b Terminate Plymouth Boot Screen\b0 .\cf1\highlight2 
+\par \cf0\highlight0 [\cf4 FAILED\cf0 ] Failed to start \b\f1 dnsmasq - \'85t DHCP and caching DNS server\b0\f0 .\cf1\highlight2 
+\par 
+\par \cf0\highlight0 orangepi5plus login: orangepi (automatic login)\cf1\highlight2 
+\par 
+\par \cf0\highlight0   \cf5 ___\cf0   \cf5 ____\cf0   \cf5 _\cf0    \cf6 ____\cf0     \cf6 ____\cf0   \cf6 _\cf1\highlight2 
+\par \cf0\highlight0  \cf5 /\cf0  \cf5 _\cf0  \cf5\\|\cf0   \cf6 _\cf0  \cf6\\(_)\cf0  \cf6 |\cf0  \cf6 ___|\cf0   \cf7 |\cf0   \cf7 _\cf0  \cf7\\|\cf0  \cf7 |_\cf0    \cf7 _\cf0  \cf7 _\cf8 __\cf1\highlight2 
+\par \cf6\highlight0 |\cf0  \cf6 |\cf0  \cf6 |\cf0  \cf6 |\cf0  \cf6 |_)\cf0  \cf6 |\cf0  \cf6 |\cf0  \cf7 |___\cf0  \cf7\\\cf0   \cf7 |\cf0  \cf7 |_)\cf0  \cf7 |\cf0  \cf8 |\cf0  \cf8 |\cf0  \cf8 |\cf0  \cf8 /\cf0  \cf8 __|\cf1\highlight2 
+\par \cf6\highlight0 |\cf0  \cf6 |_|\cf0  \cf6 |\cf0   \cf7 __/|\cf0  \cf7 |\cf0   \cf7 ___)\cf0  \cf7 |\cf0  \cf8 |\cf0   \cf8 __/|\cf0  \cf8 |\cf0  \cf8 |_|\cf0  \cf8\\_\cf5 _\cf0  \cf5\\\cf1\highlight2 
+\par \cf0\highlight0  \cf7\\___/|_|\cf0    \cf7 |_|\cf0  \cf8 |____/\cf0   \cf8 |_|\cf0    \cf8 |_\cf5 |\\__,_|___/\cf1\highlight2 
+\par 
+\par \cf0\highlight0 Welcome to \cf4 Orange Pi 1.2.0 Jammy\cf0  with \cf4 Linux 5.10.160-kprobes+\cf1\highlight2 
+\par 
+\par \cf0\highlight0 System load:  \cf9  15%\cf0               Up time:       \cf9 0 min\cf1\highlight2 
+\par \cf0\highlight0 Memory usage: \cf9  2%\cf0  of 15.59G     IP:            \cf9 192.0.2.11\cf1\highlight2 
+\par \cf0\highlight0 CPU temp:     \cf9\f1  34\'b0C\cf0\f0              Usage of /:   \cf9  84%\cf0  of 28G\cf1\highlight2 
+\par 
+\par \cf0\highlight0 [\cf10  172 security updates available, 198 updates total\cf0 : \b apt upgrade\b0  ]\cf1\highlight2 
+\par \cf0\highlight0 Last check: \cf9 2026-11-16 20:44\cf1\highlight2 
+\par 
+\par \cf0\highlight0 [\cf10  General system configuration (beta)\cf0 : \b orangepi-config\b0  ]                                                      lsmod | grep -q injector || sudo insmod ~/injector_v20/injector.ko; sudo sysctl -w kernel.panic_on_rcu_stall=1 kernel.panic=0; pgrep -f "dmesg -w" >/dev/null || sudo -b sh -c "dmesg -w | while IFS= read -r l; do echo \\"\\$l\\" >> /home/orangepi/kmsg_live_$(date +%H%M).log; sync; done"; lsmod | grep injector | head -1; cat /proc/sys/kernel/panic_on_rcu_stall /proc/sys/kernel/panici5plus:~$ \cf11\highlight12 lsmod | grep -q injector || sudo insmod ~/injector_v20/injector.ko; sudo sysctl -w kernel.panic_on_rcu_stall=1 kernel.panic=0; pgrep\cf0\highlight0 [sudo] password for orangepi: \cf11\highlight12 udo -b sh -c "dmesg -w | while IFS= read -r l; do echo \\"\\$l\\" >> /home/orangepi/kmsg_live_$(date +%H%M).log; sync; done"; lsmod\cf0\highlight0 kernel.panic_on_rcu_stall = 1\cf11\highlight12 at /proc/sys/kernel/panic_on_rcu_stall /proc/sys/kernel/panic\cf1\highlight2 
+\par \cf0\highlight0 kernel.panic = 0\cf1\highlight2 
+\par \cf0\highlight0 injector               73728  0\cf1\highlight2 
+\par \cf0\highlight0 1\cf1\highlight2 
+\par \cf0\highlight0 0\cf1\highlight2 
+\par \cf0\highlight0 orangepi@orangepi5plus:~$ tmux new -s mp2\cf1\highlight2 
+\par \cf0\highlight0 orangepi@orangepi5plus:~$ sudo -v && cd ~/baseline_npu/fault_injection/mistral-7b-instruct-v0.3/scripts && DATASETS=squad2 TARGETS="irq1" DELAYS=65 REPS=1 TAG=_stall1b STATUS=$HOME/catena_mistral.status LOG=$HOME/catena_mistral.log bash catena_q1.sh\cf1\highlight2 
+\par \cf0\highlight0 [sudo] password for orangepi:\cf1\highlight2 
+\par 
+\par 
+\par \cf0\highlight0 2026-11-16 21:56:36 CATENA Q1 INIZIO: dataset=[squad2] target=[irq1] ritardi=[65] rip=1 iniezioni/domanda=1 tag=_stall1b\cf1\highlight2 
+\par \cf0\highlight0 2026-11-16 21:56:36 AVVIO squad2 irq1 ritardo=65s\cf1\highlight2 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par 
+\par \highlight13 [mp2] 0:bash*                                    "orangepi5plus" 21:56 16-Nov-26\highlight2 
+\par \cf0\highlight0 [detached (from session mp2)]\cf1\highlight2 
+\par \cf0\highlight0 orangepi@orangepi5plus:~$ [  284.986190] Kernel Offset: disabled\cf1\highlight2 
+\par \cf0\highlight0 [  284.986222] CPU features: 0x000,48040026,6a00aa18\cf1\highlight2 
+\par \cf0\highlight0 [  284.986228] Memory Limit: none\cf1\highlight2 
+\par \cf0\highlight0 [  284.986273] Kernel panic - not syncing: RCU Stall\cf1\highlight2 
+\par \cf0\highlight0 [  284.987615] CPU: 2 PID: 0 Comm: swapper/2 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  284.988336] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  284.988754] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  284.988982]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  284.989314]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  284.989619]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  284.989951]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  284.990252]  panic+0x16c/0x350\cf1\highlight2 
+\par \cf0\highlight0 [  284.990531]  panic_on_rcu_stall+0x2c/0x30\cf1\highlight2 
+\par \cf0\highlight0 [  284.990895]  rcu_sched_clock_irq+0x4cc/0x630\cf1\highlight2 
+\par \cf0\highlight0 [  284.991285]  update_process_times+0x6c/0x98\cf1\highlight2 
+\par \cf0\highlight0 [  284.991662]  tick_sched_handle+0x48/0x5c\cf1\highlight2 
+\par \cf0\highlight0 [  284.992015]  tick_sched_timer+0x54/0x98\cf1\highlight2 
+\par \cf0\highlight0 [  284.992357]  __hrtimer_run_queues+0x164/0x234\cf1\highlight2 
+\par \cf0\highlight0 [  284.992743]  hrtimer_interrupt+0xb8/0x1c0\cf1\highlight2 
+\par \cf0\highlight0 [  284.993099]  tick_receive_broadcast+0x38/0x5c\cf1\highlight2 
+\par \cf0\highlight0 [  284.993486]  ipi_handler+0x1a4/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  284.993811]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  284.994275]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  284.994672]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  284.995036]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  284.995377]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  284.995668]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  284.996042]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  284.996366]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  284.996654]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  284.997006]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  284.997419] SMP: stopping secondary CPUs\cf1\highlight2 
+\par \cf0\highlight0 [  284.997777] CPU3: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  284.997821] CPU1: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  284.997887] CPU6: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  284.997895] CPU4: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  284.997902] CPU5: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  284.997912] CPU: 6 PID: 0 Comm: swapper/6 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  284.997920] CPU7: stopping\cf1\highlight2 
+\par \cf0\highlight0 [  284.997924] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  284.997929] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  284.997940]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  284.997948]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  284.997959]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  284.997968]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  284.997976]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  284.997983]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  284.997993]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  284.998004]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  284.998015]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  284.998022]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  284.998030]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  285.004362]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  285.004740]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  285.005069]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  285.005363]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  285.005726]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  285.006135] CPU: 1 PID: 0 Comm: swapper/1 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  285.006858] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  285.007275] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  285.007499]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  285.007830]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  285.008130]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  285.008460]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  285.008759]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  285.009090]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  285.009410]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  285.009872]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  285.010268]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  285.010631]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  285.010974]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  285.011263]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  285.011637]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  285.011959]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  285.012247]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  285.012602]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  285.013011] CPU: 3 PID: 0 Comm: swapper/3 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  285.013734] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  285.014151] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  285.014375]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  285.014708]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  285.015008]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  285.015340]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  285.015640]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  285.015970]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  285.016291]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  285.016752]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  285.017148]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  285.017511]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  285.017853]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  285.018142]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  285.018517]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  285.018838]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  285.019125]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  285.019478]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  285.019893] CPU: 4 PID: 0 Comm: swapper/4 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  285.020632] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  285.021051] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  285.021281]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  285.021614]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  285.021923]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  285.022254]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  285.022561]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  285.022891]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  285.023222]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  285.023689]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  285.024089]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  285.024464]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  285.024813]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  285.025111]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  285.025488]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  285.025815]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  285.026110]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  285.026471]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  285.026883] CPU: 7 PID: 0 Comm: swapper/7 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  285.027624] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  285.028042] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  285.028275]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  285.028617]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  285.028927]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  285.029269]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  285.029576]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  285.029906]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  285.030239]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  285.030707]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  285.031117]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  285.031492]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  285.031844]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  285.032132]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  285.032510]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  285.032838]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  285.033135]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  285.033488]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  285.033902] CPU: 5 PID: 0 Comm: swapper/5 Tainted: G           O      5.10.160-kprobes+ #1\cf1\highlight2 
+\par \cf0\highlight0 [  285.034642] Hardware name: RK3588 OPi 5 Plus (DT)\cf1\highlight2 
+\par \cf0\highlight0 [  285.035060] Call trace:\cf1\highlight2 
+\par \cf0\highlight0 [  285.035294]  dump_backtrace+0x0/0x1b0\cf1\highlight2 
+\par \cf0\highlight0 [  285.035635]  show_stack+0x20/0x2c\cf1\highlight2 
+\par \cf0\highlight0 [  285.035945]  dump_stack_lvl+0xc8/0xf8\cf1\highlight2 
+\par \cf0\highlight0 [  285.036277]  dump_stack+0x18/0x34\cf1\highlight2 
+\par \cf0\highlight0 [  285.036583]  local_cpu_stop+0x4c/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  285.036913]  ipi_handler+0x1a0/0x1ec\cf1\highlight2 
+\par \cf0\highlight0 [  285.037243]  handle_percpu_devid_fasteoi_ipi+0x68/0x8c\cf1\highlight2 
+\par \cf0\highlight0 [  285.037710]  generic_handle_irq_desc+0x14/0x20\cf1\highlight2 
+\par \cf0\highlight0 [  285.038111]  __handle_domain_irq+0xc0/0xc8\cf1\highlight2 
+\par \cf0\highlight0 [  285.038483]  gic_handle_irq+0x2b8/0x308\cf1\highlight2 
+\par \cf0\highlight0 [  285.038834]  el1_irq+0xcc/0x180\cf1\highlight2 
+\par \cf0\highlight0 [  285.039122]  arch_local_irq_enable+0xc/0x28\cf1\highlight2 
+\par \cf0\highlight0 [  285.039498]  cpuidle_enter+0x40/0x58\cf1\highlight2 
+\par \cf0\highlight0 [  285.039827]  do_idle+0x23c/0x260\cf1\highlight2 
+\par \cf0\highlight0 [  285.040121]  cpu_startup_entry+0x2c/0x44\cf1\highlight2 
+\par \cf0\highlight0 [  285.040472]  secondary_start_kernel+0x1dc/0x1f0\cf1\highlight2 
+\par \cf0\highlight0 [  286.164442] SMP: failed to stop secondary CPUs 0,2\cf1\highlight2 
+\par \cf0\highlight0 [  286.164872] CRU REGS:\cf1\highlight2 
+\par \cf0\highlight0 [  286.165084] LPLL         0x58040: 00000110 00002082 00000000 00000000 00000002 000007e0 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.165937] B0PLL        0x50000: 00000110 00002082 00000000 00000000 00000002 000007e0 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.166786] B1PLL        0x52020: 00000110 00002082 00000000 00000000 00000002 000007e0 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.167635] GPLL         0x001c0: 000000c6 00000042 00000000 00000000 00000000 00000000 00009400 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.168484] CPLL         0x001a0: 000000fa 00000042 00000000 00000000 00000000 00000000 00009c00 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.169332] V0PLL        0x00160: 000000c6 00002042 00000000 00000000 00000000 00000000 00004000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.170179] AUPLL        0x00180: 00000106 00000082 ffff24dd 00000000 00000000 00000000 0000a400 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.171027] PPLL         0x08200: 00000226 00000083 00000000 00000000 00000000 00000000 0000bc00 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.171880] DSUCRU_SEL   0x58300: 0000b0c0 00001083 00000843 00000063 00000665 0000403f 000020c1 0000e0c1\cf1\highlight2 
+\par \cf0\highlight0 [  286.172728] DSUCRU_GATE  0x58800: 00000000 00000000 00000063 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.173575] BIG0CRU_SEL  0x50300: 00000240 00005f82 00000005 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.174423] BIG0CRU_GATE 0x50800: 00003400 00000001 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.175272] BIG1CRU_SEL  0x52300: 00000240 00005f82 00000005 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.176120] BIG1CRU_GATE 0x52800: 00003400 00000001 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.176967] CRU_SEL      0x00300: 00000bbd 00000169 00000925 000000a1 00000881 00000881 00000820 00000020\cf1\highlight2 
+\par \cf0\highlight0 [  286.177815] CRU_SEL      0x00320: 00000881 00000881 00000820 00000020 00000421 00000000 000030ff 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.178663] CRU_SEL      0x00340: 00000421 00000000 000030ff 00000000 00000000 00000000 00000000 0000bb9d\cf1\highlight2 
+\par \cf0\highlight0 [  286.179511] CRU_SEL      0x00360: 00000000 00000000 00000000 0000bb9d 000000bb 00000200 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.180359] CRU_SEL      0x00380: 000000bb 00000200 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.181207] CRU_SEL      0x003a0: 00000000 00000000 00000000 00000000 00000210 01003057 00000085 03355460\cf1\highlight2 
+\par \cf0\highlight0 [  286.182055] CRU_SEL      0x003c0: 00000210 01003057 00000085 03355460 00000013 03355460 0000000f 03355460\cf1\highlight2 
+\par \cf0\highlight0 [  286.182903] CRU_SEL      0x003e0: 00000013 03355460 0000000f 03355460 0000000f 03355460 00000006 03355460\cf1\highlight2 
+\par \cf0\highlight0 [  286.183751] CRU_SEL      0x00400: 0000000f 03355460 00000006 03355460 00000092 00000000 00000023 000002cb\cf1\highlight2 
+\par \cf0\highlight0 [  286.184598] CRU_SEL      0x00420: 00000092 00000000 00000023 000002cb 000045cb 0000030b 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  286.185446] CRU_SEL      0x00440: 000045cb 0000030b 001403de 00000006 001403de 00000006 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  286.186295] CRU_SEL      0x00460: 001403de 00000006 001403de 00000006 001403de 00000006 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  286.187143] CRU_SEL      0x00480: 001403de 00000006 001403de 00000006 001403de 00000006 001403de 00000006\cf1\highlight2 
+\par \cf0\highlight0 [  286.187990] CRU_SEL      0x004a0: 001403de 00000006 001403de 00000006 001403de 00000006 001403de 0000a002\cf1\highlight2 
+\par \cf0\highlight0 [  286.188838] CRU_SEL      0x004c0: 001403de 00000006 001403de 0000a002 0000020a 00000041 000003ff 0000003f\cf1\highlight2 
+\par \cf0\highlight0 [  286.189685] CRU_SEL      0x004e0: 0000020a 00000041 000003ff 0000003f 00000000 0000003f 00000000 0000c021\cf1\highlight2 
+\par \cf0\highlight0 [  286.190532] CRU_SEL      0x00500: 00000000 0000003f 00000000 0000c021 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.191380] CRU_SEL      0x00520: 00000000 00000000 00000000 00000000 00000000 00007c14 00001011 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.192227] CRU_SEL      0x00540: 00000000 00007c14 00001011 00000000 00000000 0000bf90 00001385 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.193075] CRU_SEL      0x00560: 00000000 0000bf90 00001385 00000000 00000288 0000070e 00009d9d 00008b9d\cf1\highlight2 
+\par \cf0\highlight0 [  286.193922] CRU_SEL      0x00580: 00000288 0000070e 00009d9d 00008b9d 0000049d 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.194771] CRU_SEL      0x005a0: 0000049d 00000000 00000000 00000000 00000000 00000300 00001801 00000001\cf1\highlight2 
+\par \cf0\highlight0 [  286.195619] CRU_SEL      0x005c0: 00000000 00000300 00001801 00000001 00000000 00000300 000000e0 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.196466] CRU_GATE     0x00800: 00000900 00000140 00000050 00004000 00000008 00003e78 00000000 0000ff02\cf1\highlight2 
+\par \cf0\highlight0 [  286.197313] CRU_GATE     0x00820: 00000008 00003e78 00000000 0000ff02 0000c01f 000000ff 0000ffe0 00003fff\cf1\highlight2 
+\par \cf0\highlight0 [  286.198160] CRU_GATE     0x00840: 0000c01f 000000ff 0000ffe0 00003fff 0000fff4 0000fffe 0000ffff 000029f8\cf1\highlight2 
+\par \cf0\highlight0 [  286.199007] CRU_GATE     0x00860: 0000fff4 0000fffe 0000ffff 000029f8 00003fff 000001c0 00003e00 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.199855] CRU_GATE     0x00880: 00003fff 000001c0 00003e00 00000000 0000aa05 000000a0 00000263 0000aa05\cf1\highlight2 
+\par \cf0\highlight0 [  286.200702] CRU_GATE     0x008a0: 0000aa05 000000a0 00000263 0000aa05 000000a0 00000263 000001ff 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.201549] CRU_GATE     0x008c0: 000000a0 00000263 000001ff 00000000 00000000 0000ffc4 0000002a 00000e00\cf1\highlight2 
+\par \cf0\highlight0 [  286.202396] CRU_GATE     0x008e0: 00000000 0000ffc4 0000002a 00000e00 0000ec18 0000739c 00000d0e 000007e0\cf1\highlight2 
+\par \cf0\highlight0 [  286.203245] CRU_GATE     0x00900: 0000ec18 0000739c 00000d0e 000007e0 00000000 00001ff7 000043d0 00000003\cf1\highlight2 
+\par \cf0\highlight0 [  286.204092] CRU_GATE     0x00920: 00000000 00001ff7 000043d0 00000003 000003ff 000001ff 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.204939] PMUCRU_SEL   0x30300: 000000b7 00000400 00000420 00000080 001403de 00000006 03355460 00000007\cf1\highlight2 
+\par \cf0\highlight0 [  286.205787] PMUCRU_SEL   0x30320: 001403de 00000006 03355460 00000007 03355460 0000000b 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.206635] PMUCRU_SEL   0x30340: 03355460 0000000b 00000000 00000000 00000000 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.207483] PMUCRU_GATE  0x30800: 00000009 00007fc0 0000fffe 00000001 00000800 00000000 00000000 00000000\cf1\highlight2 
+\par \cf0\highlight0 [  286.208332] CPU0 online:1\cf1\highlight2 
+\par \cf0\highlight0 [  286.208573]  EL2(NS) PC: <0xffffffc00867bb40> __delay+0x98/0xa8\cf1\highlight2 
+\par \cf0\highlight0 [  286.209201]\cf1\highlight2 
+\par \cf0\highlight0 [  286.209337] CPU1 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  286.209575]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  286.210257]\cf1\highlight2 
+\par \cf0\highlight0 [  286.210394] CPU2 online:1\cf1\highlight2 
+\par \cf0\highlight0 [  286.210636]  EL2(NS) PC: <0xffffffc008775c18> rockchip_panic_notify+0x26c/0x378\cf1\highlight2 
+\par \cf0\highlight0 [  286.211384]\cf1\highlight2 
+\par \cf0\highlight0 [  286.211519] CPU3 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  286.211755]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  286.212437]\cf1\highlight2 
+\par \cf0\highlight0 [  286.212573] CPU4 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  286.212810]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  286.213504]\cf1\highlight2 
+\par \cf0\highlight0 [  286.213640] CPU5 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  286.213876]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  286.214571]\cf1\highlight2 
+\par \cf0\highlight0 [  286.214706] CPU6 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  286.214942]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  286.215637]\cf1\highlight2 
+\par \cf0\highlight0 [  286.215772] CPU7 online:0\cf1\highlight2 
+\par \cf0\highlight0 [  286.216008]  EL2(NS) PC: <0xffffffc008026690> local_cpu_stop+0x60/0x6c\cf1\highlight2 
+\par \cf0\highlight0 [  286.216703]\cf1\highlight2 
+\par \cf0\highlight0 [  286.216842]            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7\cf1\highlight2 
+\par \cf0\highlight0 [  286.217735]   9:          0          0          0          0          0          0          0          0     GICv3  25 Level     vgic\cf1\highlight2 
+\par \cf0\highlight0 [  286.218790]  11:          0          0          0          0          0          0          0          0     GICv3  30 Level     kvm guest ptimer\cf1\highlight2 
+\par \cf0\highlight0 [  286.219931]  12:          0          0          0          0          0          0          0          0     GICv3  27 Level     kvm guest vtimer\cf1\highlight2 
+\par \cf0\highlight0 [  286.221073]  13:      39114      32384      11479      23263      17405      14202      13401      29276     GICv3  26 Level     arch_timer\cf1\highlight2 
+\par \cf0\highlight0 [  286.222170]  14:       3333      11617      14303       4894       4304       2095       1868       2313     GICv3 321 Level     rk_timer\cf1\highlight2 
+\par \cf0\highlight0 [  286.223256]  15:          0          0          0          0          0          0          0          0     GICv3  23 Level     arm-pmu\cf1\highlight2 
+\par \cf0\highlight0 [  286.224331]  16:         25          0          0          0          0          0          0          0     GICv3 105 Level     dmc\cf1\highlight2 
+\par \cf0\highlight0 [  286.225374]  17:          3          0          0          0          0          0          0          0     GICv3 126 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  286.226483]  18:          1          0          0          0          0          0          0          0     GICv3 125 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  286.227591]  19:          1          0          0          0          0          0          0          0     G\cf1\highlight2 
+\par \cf0\highlight0                                                                                                                  [  287.436469]            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7\cf1\highlight2 
+\par \cf0\highlight0 [  287.437360]   9:          0          0          0          0          0          0          0          0     GICv3  25 Level     vgic\cf1\highlight2 
+\par \cf0\highlight0 [  287.438414]  11:          0          0          0          0          0          0          0          0     GICv3  30 Level     kvm guest ptimer\cf1\highlight2 
+\par \cf0\highlight0 [  287.439555]  12:          0          0          0          0          0          0          0          0     GICv3  27 Level     kvm guest vtimer\cf1\highlight2 
+\par \cf0\highlight0 [  287.440697]  13:      39114      32384      11479      23263      17405      14202      13401      29276     GICv3  26 Level     arch_timer\cf1\highlight2 
+\par \cf0\highlight0 [  287.441795]  14:       3333      11617      14303       4894       4304       2095       1868       2313     GICv3 321 Level     rk_timer\cf1\highlight2 
+\par \cf0\highlight0 [  287.442881]  15:          0          0          0          0          0          0          0          0     GICv3  23 Level     arm-pmu\cf1\highlight2 
+\par \cf0\highlight0 [  287.443956]  16:         25          0          0          0          0          0          0          0     GICv3 105 Level     dmc\cf1\highlight2 
+\par \cf0\highlight0 [  287.445000]  17:          3          0          0          0          0          0          0          0     GICv3 126 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  287.446109]  18:          1          0          0          0          0          0          0          0     GICv3 125 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  287.447218]  19:          1          0          0          0          0          0          0          0     GICv3 124 Level     fb000000.gpu\cf1\highlight2 
+\par \cf0\highlight0 [  287.448326]  20:          0          0          0          0          0          0          0          0     GICv3 247 Level     ehci_hcd:usb1\cf1\highlight2 
+\par \cf0\highlight0 [  287.449445]  21:          0          0          0          0          0          0          0          0     GICv3 248 Level     ohci_hcd:usb3\cf1\highlight2 
+\par \cf0\highlight0 [  287.450566]  22:          0          0          0          0          0          0          0          0     GICv3 250 Level     ehci_hcd:usb2\cf1\highlight2 
+\par \cf0\highlight0 [  287.451685]  23:          0          0          0          0          0          0          0          0     GICv3 251 Level     ohci_hcd:usb4\cf1\highlight2 
+\par \cf0\highlight0 [  287.452804]  24:          0          0          0          0          0          0          0          0     GICv3 425 Level     rockchip_usb2phy\cf1\highlight2 
+\par \cf0\highlight0 [  287.453945]  25:          2          0          0          0          0          0          0          0     GICv3 423 Level     rockchip_usb2phy\cf1\highlight2 
+\par \cf0\highlight0 [  287.455087]  26:          2          0          0          0          0          0          0          0     GICv3 424 Level     rockchip_usb2phy\cf1\highlight2 
+\par \cf0\highlight0 [  287.456227]  27:      28396          0          0          0          0          0          0          0     GICv3 349 Level     fd880000.i2c\cf1\highlight2 
+\par \cf0\highlight0 [  287.457337]  30:       9344          0          0          0          0          0          0          0     GICv3 142 Level     fdab9000.iommu, fdab0000.npu\cf1\highlight2 
+\par \cf0\highlight0 [  287.458567]  31:       9344          0          0          0          0          0          0          0     GICv3 143 Level     fdab9000.iommu, fdab0000.npu\cf1\highlight2 
+\par \cf0\highlight0 [  287.459797]  32:       9152          0          0          0          0          0          0          0     GICv3 144 Level     fdab9000.iommu, fdab0000.npu\cf1\highlight2 
+\par \cf0\highlight0 [  287.461026]  33:          0          0          0          0          0          0          0          0     GICv3 152 Level     fdb50000.vepu\cf1\highlight2 
+\par \cf0\highlight0 [  287.462146]  34:          0          0          0          0          0          0          0          0     GICv3 151 Level     fdb50400.vdpu\cf1\highlight2 
+\par \cf0\highlight0 [  287.463265]  35:          0          0          0          0          0          0          0          0     GICv3 150 Level     fdb50800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.464395]  36:          0          0          0          0          0          0          0          0     GICv3 146 Level     fdb60f00.iommu, rga3_core0\cf1\highlight2 
+\par \cf0\highlight0 [  287.465614]  37:          0          0          0          0          0          0          0          0     GICv3 147 Level     fdb70f00.iommu, rga3_core1\cf1\highlight2 
+\par \cf0\highlight0 [  287.466832]  38:          0          0          0          0          0          0          0          0     GICv3 148 Level     rga2\cf1\highlight2 
+\par \cf0\highlight0 [  287.467886]  39:          0          0          0          0          0          0          0          0     GICv3 161 Level     fdb90000.jpegd\cf1\highlight2 
+\par \cf0\highlight0 [  287.469018]  40:          0          0          0          0          0          0          0          0     GICv3 162 Level     fdb90480.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.470148]  41:          0          0          0          0          0          0          0          0     GICv3 154 Level     fdba0000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.471312]  42:          0          0          0          0          0          0          0          0     GICv3 153 Level     fdba0800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.472443]  43:          0          0          0          0          0          0          0          0     GICv3 156 Level     fdba4000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.473606]  44:          0          0          0          0          0          0          0          0     GICv3 155 Level     fdba4800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.474736]  45:          0          0          0          0          0          0          0          0     GICv3 158 Level     fdba8000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.475899]  46:          0          0          0          0          0          0          0          0     GICv3 157 Level     fdba8800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.477031]  47:          0          0          0          0          0          0          0          0     GICv3 160 Level     fdbac000.jpege-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.478193]  48:          0          0          0          0          0          0          0          0     GICv3 159 Level     fdbac800.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.479325]  49:          0          0          0          0          0          0          0          0     GICv3 149 Level     fdbb0800.iommu, fdbb0000.iep\cf1\highlight2 
+\par \cf0\highlight0 [  287.480553]  50:          0          0          0          0          0          0          0          0     GICv3 133 Level     fdbd0000.rkvenc-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.481727]  51:          0          0          0          0          0          0          0          0     GICv3 131 Level     fdbdf000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.482858]  52:          0          0          0          0          0          0          0          0     GICv3 132 Level     fdbdf000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.483988]  53:          0          0          0          0          0          0          0          0     GICv3 136 Level     fdbe0000.rkvenc-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.485162]  54:          0          0          0          0          0          0          0          0     GICv3 134 Level     fdbef000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.486293]  55:          0          0          0          0          0          0          0          0     GICv3 135 Level     fdbef000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.487423]  56:          0          0          0          0          0          0          0          0     GICv3 127 Level     fdc38100.rkvdec-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.488597]  57:          0          0          0          0          0          0          0          0     GICv3 128 Level     fdc38700.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.489726]  58:          0          0          0          0          0          0          0          0     GICv3 129 Level     fdc48100.rkvdec-core\cf1\highlight2 
+\par \cf0\highlight0 [  287.490901]  59:          0          0          0          0          0          0          0          0     GICv3 130 Level     fdc48700.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.492030]  60:          0          0          0          0          0          0          0          0     GICv3 140 Level     av1d-master\cf1\highlight2 
+\par \cf0\highlight0 [  287.493139]  63:          0          0          0          0          0          0          0          0     GICv3 141 Level     fdca0000.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.494269]  64:          0          0          0          0          0          0          0          0     GICv3 163 Level     rkisp_hw\cf1\highlight2 
+\par \cf0\highlight0 [  287.495355]  65:          0          0          0          0          0          0          0          0     GICv3 165 Level     rkisp_hw\cf1\highlight2 
+\par \cf0\highlight0 [  287.496442]  66:          0          0          0          0          0          0          0          0     GICv3 166 Level     rkisp_hw\cf1\highlight2 
+\par \cf0\highlight0 [  287.497528]  67:          0          0          0          0          0          0          0          0     GICv3 164 Level     fdcb7f00.iommu\cf1\highlight2 
+\par \cf0\highlight0 [  287.498658]  68:          0\cf1\highlight2 
+\par \pard\cf0\highlight0\f2\fs16 
+\par }
+ 

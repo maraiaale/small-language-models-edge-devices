@@ -1,0 +1,1 @@
+execution_id,execution_number,question_id,pair_id,prompt_index,model,mode,temperature,title,question,context,context_chars,input_prompt,is_impossible,references_json,answer_starts_json,candidate,generated_tokens,ttft_s,tgs_tokens_s,total_latency_s,rss_peak_mb,cpu_avg_percent,temp_avg_c,temp_peak_c,monitor_samples,stream_chunk_count,candidate_path,run_log_path

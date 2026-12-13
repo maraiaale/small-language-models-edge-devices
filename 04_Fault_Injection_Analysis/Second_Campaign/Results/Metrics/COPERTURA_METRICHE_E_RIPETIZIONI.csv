@@ -1,0 +1,100 @@
+﻿dataset,model,target,configurazione,n_ripetizioni,rouge1,rouge2,rougeL,bertscore_precision,bertscore_recall,bertscore_f1,ttft_s,total_latency_s,tgs_tokens_s,generated_tokens,rougeLsum,disambig_f1,disambig_em,exact_match,token_f1
+asqa,Mistral 7B,rknpu_irq_core0,f14,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core0,f20,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core0,f3p6,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core0,f7,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core0,f9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core0,q1,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core1,f14,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core1,f20,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core1,f3p6,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core1,f7,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core1,f9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core1,q1,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core2,f14,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core2,f20,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core2,f3p6,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core2,f7,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core2,f9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Mistral 7B,rknpu_irq_core2,q1,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core0,f14,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core0,f20,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core0,f3p6,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core0,f7,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core0,f9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core0,q1,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core1,f14,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core1,f20,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core1,f3p6,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core1,f7,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core1,f9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core1,q1,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core2,f14,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core2,f20,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core2,f3p6,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core2,f7,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core2,f9,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+asqa,Qwen 2.5 7B,rknpu_irq_core2,q1,10,10,10,10,10,10,10,10,10,10,10,10,10,10,0,0
+squad,Mistral 7B,rknpu_irq_core0,f11,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,f2p2,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,f4,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,f5p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,f8,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,g0p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,g1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,g1p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,p9,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core0,q1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,f11,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,f2p2,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,f4,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,f5p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,f8,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,g0p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,g1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,g1p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,p9,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core1,q1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,f11,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,f2p2,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,f4,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,f5p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,f8,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,g0p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,g1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,g1p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,p9,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Mistral 7B,rknpu_irq_core2,q1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,f11,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,f2p2,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,f4,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,f5p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,f6,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,f8,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,g0p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,g1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,g1p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,p9,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core0,q1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,f11,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,f2p2,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,f4,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,f5p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,f6,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,f8,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,g0p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,g1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,g1p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,p9,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core1,q1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,f11,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,f2p2,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,f4,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,f5p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,f6,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,f8,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,g0p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,g1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,g1p5,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,p9,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10
+squad,Qwen 2.5 7B,rknpu_irq_core2,q1,10,10,10,10,10,10,10,10,10,10,10,0,0,0,10,10

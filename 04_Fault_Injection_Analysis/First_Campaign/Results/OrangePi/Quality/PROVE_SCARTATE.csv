@@ -1,0 +1,4 @@
+﻿dataset,model,target,delay,rep,reason,n_injections,source
+asqa,Qwen 2.5 7B,rknpu_submit_ioctl,0.5,10,INIEZIONI_NON_UNA,2,C:\Users\researcher\Desktop\TESI_ASQA\datitesifiorange\baseline_npu\fault_injection\qwen2.5-7b-instruct\inj_orange\asqa\0.5s\rknpu_submit_ioctl_q1\t0.3_10rep
+squad,Qwen 2.5 7B,rknpu_gem_sync_ioctl,0.5,5,INIEZIONI_NON_UNA,2,C:\Users\researcher\Desktop\TESI_ASQA\datitesifiorange\baseline_npu\fault_injection\qwen2.5-7b-instruct\inj_orange\squad2\0.5s\rknpu_gem_sync_ioctl_q1\t0.3_10rep
+squad,Qwen 2.5 7B,rknpu_submit_ioctl,25.0,3,INIEZIONI_NON_UNA,2,C:\Users\researcher\Desktop\TESI_ASQA\datitesifiorange\baseline_npu\fault_injection\qwen2.5-7b-instruct\inj_orange\squad2\25s\rknpu_submit_ioctl_q1\t0.3_10rep

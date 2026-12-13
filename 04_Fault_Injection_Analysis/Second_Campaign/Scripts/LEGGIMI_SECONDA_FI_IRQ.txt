@@ -1,0 +1,41 @@
+SECONDA CAMPAGNA IRQ ORANGE PI 5 PLUS - SCORING
+===================================================
+
+1. Estrarre tutto questo ZIP sotto:
+C:\Users\researcher\Desktop\TESI_ASQA\seconda_fi_irq_orange\SCORING_IRQ2
+
+2. Usare l'interprete Python gia' utilizzato per le metriche della tesi:
+C:\Users\researcher\Desktop\TESI_ASQA\02_windows_metrics_snapshot_2026-08-11\asqa_metrics\.venv\Scripts\python.exe
+
+3. Inventario, SENZA caricare modelli NLP:
+& $python "$root\SCORING_IRQ2\calcola_metriche_seconda_irq.py" --root "$root" --scan-only
+
+4. Calcolo COMPLETO (riusa la cache di risultati intermedi se interrotto):
+& $python "$root\SCORING_IRQ2\calcola_metriche_seconda_irq.py" --root "$root" --score
+
+5. Risultati salvati SOLO IN:
+$root\METRICHE_SECONDA_CAMPAGNA\
+
+File principali:
+- INVENTARIO_SECONDA_CAMPAGNA.csv (stato e numerosita' per campagna)
+- INPUT_SCORING_SECONDA_CAMPAGNA.csv (righe estratte e relativi gold)
+- METRICHE_DETTAGLIO_SECONDA_CAMPAGNA.csv (una riga per ripetizione)
+- RIEPILOGO_METRICHE_SECONDA_CAMPAGNA.csv (statistiche descrittive)
+- LEGGIMI_RISULTATI.txt (note metodologiche)
+
+La seconda campagna non deve essere aggiunta automaticamente ai CSV della prima.
+I nomi dei punti f/g/p/q1 sono conservati letteralmente: i loro numeri NON
+sono interpretati come ritardi finche' non sono stati verificati i log.
+Per Qwen il percorso indica 25s; per Mistral il percorso non contiene 25s.
+t0.3_10rep indica temperatura 0.3 e 10 ripetizioni.
+
+La lettura di risposte non prova l'avvenuta iniezione. Le eventuali
+campagne mancanti o incomplete non sono automaticamente marcate KP.
+Le metriche NLP usano gold ASQA/SQuAD e algoritmo usati nella prima campagna.
+BERTScore = roberta-large, senza rescaling, inglese.
+Per ASQA il checkpoint locale ASQA roberta-squad e' richiesto per Disambig.
+Se e' assente, lo script interrompe lo scoring completo; --skip-qa permette
+uno scoring PARZIALE diagnostico, da non usare per l'analisi definitiva.
+
+Per diagnostica NLTK: & $python -m nltk.downloader punkt punkt_tab
+Per diagnostica ambiente: & $python -m pip show pandas numpy rouge-score nltk torch bert-score transformers

@@ -1,0 +1,51 @@
+=== DATE ===
+ven 16 ott 2026, 22:55:07, CEST
+
+=== UNAME ===
+Linux ubuntu 5.15.148-tegra-kprobe #1 SMP PREEMPT Wed Sep 2 16:53:41 CEST 2026 aarch64 aarch64 aarch64 GNU/Linux
+
+=== JETSON RELEASE ===
+# R36 (release), REVISION: 4.7, GCID: 42132812, BOARD: generic, EABI: aarch64, DATE: Thu Sep 18 22:54:44 UTC 2025
+# KERNEL_VARIANT: oot
+TARGET_USERSPACE_LIB_DIR=nvidia
+TARGET_USERSPACE_LIB_DIR_PATH=usr/lib/aarch64-linux-gnu/nvidia
+
+=== NVIDIA-SMI ===
+Fri Oct 16 22:55:07 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 540.4.0                Driver Version: 540.4.0      CUDA Version: 12.6     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  Orin (nvgpu)                  N/A  | N/A              N/A |                  N/A |
+| N/A   N/A  N/A               N/A /  N/A | Not Supported        |     N/A          N/A |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|  No running processes found                                                           |
++---------------------------------------------------------------------------------------+
+
+=== GPU DEVICES ===
+crw-rw---- 1 root video 486,   0 ott 15 17:22 /dev/nvhost-as-gpu
+crw-rw---- 1 root video 486,   2 ott 15 17:22 /dev/nvhost-ctrl-gpu
+crw-rw---- 1 root debug 486,   3 ott 15 17:22 /dev/nvhost-ctxsw-gpu
+crw-rw---- 1 root debug 486,   4 ott 15 17:22 /dev/nvhost-dbg-gpu
+crw-rw---- 1 root video 486,   1 ott 15 17:22 /dev/nvhost-gpu
+crw-rw---- 1 root video 486,  10 ott 15 17:22 /dev/nvhost-nvsched_ctrl_fifo-gpu
+crw-rw---- 1 root video 486,   9 ott 15 17:22 /dev/nvhost-nvsched-gpu
+crw-rw---- 1 root video 506,   0 lug 29 15:41 /dev/nvhost-power-gpu
+crw-rw---- 1 root debug 486,   6 ott 15 17:22 /dev/nvhost-prof-ctx-gpu
+crw-rw---- 1 root debug 486,   7 ott 15 17:22 /dev/nvhost-prof-dev-gpu
+crw-rw---- 1 root debug 486,   5 ott 15 17:22 /dev/nvhost-prof-gpu
+crw-rw---- 1 root root  486,   8 ott 15 17:22 /dev/nvhost-sched-gpu
+crw-rw---- 1 root video 486,  11 ott 15 17:22 /dev/nvhost-tsg-gpu
+crw-rw-rw- 1 root root  195,   0 lug 29 15:41 /dev/nvidia0
+crw-rw-rw- 1 root root  195, 255 lug 29 15:41 /dev/nvidiactl
+crw-rw-rw- 1 root root  195, 254 ott 15 17:22 /dev/nvidia-modeset

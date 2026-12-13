@@ -1,0 +1,1 @@
+25 s e 65 s: un marker KP per target se il log/pstore lo conferma per entrambi i modelli. I conteggi dei KP restano per modello nel file di inventario. gk20a_intr_isr_nonstall: risposte presenti, iniezione non dimostrata dai log analizzati. Gli outlier sono esclusi solo dalla resa grafica, non dai dati/calcoli.

@@ -1,0 +1,9 @@
+Seconda campagna IRQ Orange Pi. Input: C:\Users\researcher\Desktop\TESI_ASQA\seconda_fi_irq_orange\METRICHE_SECONDA_CAMPAGNA\METRICHE_DETTAGLIO_SECONDA_CAMPAGNA.csv
+Assi X: configurazioni sperimentali originali f/g/p/q1, NON ritardi.
+Colori come prima campagna: IRQ core0/core1/core2. Qwen pieno, Mistral a trama.
+Outlier nascosti solo nella grafica (showfliers=False); i valori originali sono conservati.
+L asse Y usa estremi dei baffi di Tukey per evitare che i soli outlier comprimano i boxplot.
+Non viene rappresentato KP: servono prove esplicite dai log per ciascuna condizione.
+Qwen: la cartella di provenienza indica 25s. Mistral: durata da verificare nei log.
+Dataset/modelli/configurazioni non presenti NON vengono inventati.
+Figure create: 212

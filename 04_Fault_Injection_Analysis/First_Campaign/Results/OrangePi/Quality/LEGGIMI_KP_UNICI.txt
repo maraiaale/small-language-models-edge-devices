@@ -1,0 +1,1 @@
+65 s: KP confermati tramite seriale per Qwen e Mistral. Un solo simbolo KP per target/dataset. Le 9 repliche successive non sono state eseguite. Qwen/ASQA GEM sync: cattura associata a _rep10, non _stall1b. I valori anomali non sono cancellati dai dati e dai calcoli: non sono solo disegnati come punti separati.

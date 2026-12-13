@@ -1,0 +1,81 @@
+2026-11-10T12:29:28,396918+01:00 orin_fault_injector: disabled
+2026-11-10T12:29:35,531186+01:00 orin_fault_injector: disabled
+2026-11-10T12:29:35,561418+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:29:35,599820+01:00 orin_fault_injector: max_corruptions = 33
+2026-11-10T12:29:35,613795+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:29:35,636619+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:29:42,863951+01:00 orin_fault_injector: disabled
+2026-11-10T12:29:42,944774+01:00 orin_fault_injector: disabled
+2026-11-10T12:29:58,460600+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:05,591202+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:05,617882+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:30:05,654153+01:00 orin_fault_injector: max_corruptions = 34
+2026-11-10T12:30:05,666804+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:30:05,693020+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:30:12,987613+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:13,073950+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:28,612608+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:35,788675+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:35,816961+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:30:35,852985+01:00 orin_fault_injector: max_corruptions = 35
+2026-11-10T12:30:35,866512+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:30:35,893464+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:30:42,348113+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:42,427274+01:00 orin_fault_injector: disabled
+2026-11-10T12:30:57,953144+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:05,149677+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:05,180369+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:31:05,216972+01:00 orin_fault_injector: max_corruptions = 36
+2026-11-10T12:31:05,230432+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:31:05,245881+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:31:12,081457+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:12,162040+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:27,698548+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:34,849610+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:34,881503+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:31:34,920144+01:00 orin_fault_injector: max_corruptions = 37
+2026-11-10T12:31:34,934631+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:31:34,938326+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:31:41,836589+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:41,917715+01:00 orin_fault_injector: disabled
+2026-11-10T12:31:57,454830+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:04,618598+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:04,645829+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:32:04,683931+01:00 orin_fault_injector: max_corruptions = 38
+2026-11-10T12:32:04,697404+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:32:04,718806+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:32:12,166523+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:12,250268+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:27,814024+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:34,977443+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:35,003753+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:32:35,038176+01:00 orin_fault_injector: max_corruptions = 39
+2026-11-10T12:32:35,052036+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:32:35,075243+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:32:42,404972+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:42,486546+01:00 orin_fault_injector: disabled
+2026-11-10T12:32:58,031503+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:05,184455+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:05,213031+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:33:05,249768+01:00 orin_fault_injector: max_corruptions = 40
+2026-11-10T12:33:05,263496+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:33:05,263681+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:33:11,959038+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:12,038633+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:27,575731+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:35,439696+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:35,473483+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:33:35,519526+01:00 orin_fault_injector: max_corruptions = 41
+2026-11-10T12:33:35,534315+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:33:35,615329+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:33:42,949003+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:43,031915+01:00 orin_fault_injector: disabled
+2026-11-10T12:33:58,567817+01:00 orin_fault_injector: disabled
+2026-11-10T12:34:05,681789+01:00 orin_fault_injector: disabled
+2026-11-10T12:34:05,717318+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-10T12:34:05,756596+01:00 orin_fault_injector: max_corruptions = 42
+2026-11-10T12:34:05,773185+01:00 orin_fault_injector: ENABLED
+2026-11-10T12:34:05,776608+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in tegra_drm_ioctl_syncpoint_wait
+2026-11-10T12:34:13,119308+01:00 orin_fault_injector: disabled
+2026-11-10T12:34:13,201483+01:00 orin_fault_injector: disabled
+2026-11-10T12:34:28,694925+01:00 orin_fault_injector: disabled

@@ -1,0 +1,61 @@
+2026-11-14T10:30:20,692746+01:00 orin_fault_injector: disabled
+2026-11-14T10:30:20,714798+01:00 orin_fault_injector: disabled
+2026-11-14T10:30:20,745097+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:30:20,782941+01:00 orin_fault_injector: max_corruptions = 121
+2026-11-14T10:30:20,799786+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:30:23,011947+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:30:34,222220+01:00 orin_fault_injector: disabled
+2026-11-14T10:30:34,243835+01:00 orin_fault_injector: disabled
+2026-11-14T10:30:34,272980+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:30:34,306264+01:00 orin_fault_injector: max_corruptions = 122
+2026-11-14T10:30:34,320827+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:30:36,527460+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:30:47,227546+01:00 orin_fault_injector: disabled
+2026-11-14T10:30:47,245609+01:00 orin_fault_injector: disabled
+2026-11-14T10:30:47,273215+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:30:47,306870+01:00 orin_fault_injector: max_corruptions = 123
+2026-11-14T10:30:47,322539+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:30:49,531909+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:31:00,551711+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:00,570036+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:00,598421+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:31:00,631790+01:00 orin_fault_injector: max_corruptions = 124
+2026-11-14T10:31:00,646457+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:31:02,856680+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:31:16,045962+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:16,064444+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:16,092638+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:31:16,128810+01:00 orin_fault_injector: max_corruptions = 125
+2026-11-14T10:31:16,143072+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:31:18,356029+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:31:31,265810+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:31,283102+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:31,310992+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:31:31,344025+01:00 orin_fault_injector: max_corruptions = 126
+2026-11-14T10:31:31,359055+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:31:33,568662+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:31:44,122419+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:44,141704+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:44,171208+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:31:44,205516+01:00 orin_fault_injector: max_corruptions = 127
+2026-11-14T10:31:44,219464+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:31:46,428436+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:31:57,717041+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:57,735483+01:00 orin_fault_injector: disabled
+2026-11-14T10:31:57,763140+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:31:57,799050+01:00 orin_fault_injector: max_corruptions = 128
+2026-11-14T10:31:57,813540+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:32:00,020877+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:32:10,552392+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:10,573630+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:10,602342+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:32:10,637192+01:00 orin_fault_injector: max_corruptions = 129
+2026-11-14T10:32:10,650957+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:32:12,855772+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:32:23,401840+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:23,419373+01:00 orin_fault_injector: disabled
+2026-11-14T10:32:23,447702+01:00 orin_fault_injector: skip_first_n = 0
+2026-11-14T10:32:23,483692+01:00 orin_fault_injector: max_corruptions = 130
+2026-11-14T10:32:23,498809+01:00 orin_fault_injector: ENABLED
+2026-11-14T10:32:25,706387+01:00 orin_fault_injector: IOCTL_DELAY: Injecting 3000 ms delay in nvgpu_ioctl_tsg_dev_ioctl
+2026-11-14T10:32:36,410901+01:00 orin_fault_injector: disabled

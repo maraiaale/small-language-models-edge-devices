@@ -1,0 +1,5 @@
+modello,dataset,ttft,fine,fine_max
+mistral,asqa,7.29,20.74,38.27
+mistral,squad2,4.59,14.52,24.29
+qwen,asqa,6.2,25.11,31.05
+qwen,squad2,4.02,8.75,9.52

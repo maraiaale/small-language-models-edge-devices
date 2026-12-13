@@ -1,0 +1,14 @@
+execution_id,execution_number,question_id,prompt_index,model,mode,temperature,title,question,context,context_chars,input_prompt,is_impossible,references_json,answer_starts_json,candidate,generated_tokens,ttft_s,tgs_tokens_s,total_latency_s,rss_peak_mb,cpu_avg_percent,temp_avg_c,temp_peak_c,monitor_samples,stream_chunk_count,candidate_path,run_log_path
+571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3,1,571ce9bddd7acb1400e4c1a2,1,qwen2.5-7b-instruct,warm,0.3,Oxygen,What does the transport and storage demand for safety in dealing with oxygen?,"Concentrated O
+2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O
+2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O
+2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]",562,"Context:
+Concentrated O
+2 will allow combustion to proceed rapidly and energetically. Steel pipes and storage vessels used to store and transmit both gaseous and liquid oxygen will act as a fuel; and therefore the design and manufacture of O
+2 systems requires special training to ensure that ignition sources are minimized. The fire that killed the Apollo 1 crew in a launch pad test spread so rapidly because the capsule was pressurized with pure O
+2 but at slightly more than atmospheric pressure, instead of the 1⁄3 normal pressure that would be used in a mission.[k]
+
+Question:
+What does the transport and storage demand for safety in dealing with oxygen?",False,"[""special training"", ""special training"", ""special training to ensure that ignition sources are minimized"", ""special training"", ""special training""]","[252, 252, 252, 252, 252]","The transport and storage of oxygen demand special safety measures due to its flammability. Here are some key considerations:
+
+1. **Pressurized Containers**: Oxygen is often stored in pressurized containers, such as cylinders. These must be handled carefully to prevent overpressure or leakage, which can lead to accidents.",63,69.10288558499997,3.171026031297281,88.97027215899993,788.75,1.094838056684868,34.23231756756753,39.769,443,63,/home/orangepi/baseline_npu/fault_injection/qwen2.5-7b-instruct/inj_orange/squad2/65s/rknpu_irq_core1_q1/t0.3_10rep/results/temp_0_3/rep_1/candidate_0001_571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3.txt,/home/orangepi/baseline_npu/fault_injection/qwen2.5-7b-instruct/inj_orange/squad2/65s/rknpu_irq_core1_q1/t0.3_10rep/results/temp_0_3/rep_1/run_0001_571ce9bddd7acb1400e4c1a2_exe_1_temp_0_3.json

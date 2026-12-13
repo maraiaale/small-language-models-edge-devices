@@ -1,0 +1,21 @@
+0.00.124.139 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.213.653 W srv  llama_server: -----------------
+0.00.213.661 W srv  llama_server: CORS is set to allow all origins ('*') and no API key is set
+0.00.213.661 W srv  llama_server: this can be a security risk (cross-origin attacks)
+0.00.213.662 W srv  llama_server: more info: https://github.com/ggml-org/llama.cpp/pull/25655
+0.00.213.662 W srv  llama_server: -----------------
+0.00.215.210 I srv    load_model: loading model '/home/orinagx/maraia/baseline_gpu/models/Mistral-7B-Instruct-v0.3-Q8_0/Mistral-7B-Instruct-v0.3-Q8_0.gguf'
+0.04.151.913 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 2048, kv_unified = 'false'
+0.04.165.627 I srv  llama_server: model loaded
+0.04.165.649 I srv  llama_server: listening on http://127.0.0.1:8080
+0.05.091.084 I slot get_availabl: id  0 | task -1 | selected slot by LRU, t_last = -1
+0.05.091.196 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.08.360.880 I slot print_timing: id  0 | task 0 | prompt eval time =     274.50 ms /   190 tokens (    1.44 ms per token,   692.16 tokens per second)
+0.08.360.895 I slot print_timing: id  0 | task 0 |        eval time =    2995.05 ms /    64 tokens (   46.80 ms per token,    21.37 tokens per second)
+0.08.360.898 I slot print_timing: id  0 | task 0 |       total time =    3269.56 ms /   254 tokens
+0.08.360.907 I slot print_timing: id  0 | task 0 |    graphs reused =         63
+0.08.361.027 I slot      release: id  0 | task 0 | stop processing: n_tokens = 253, truncated = 0
+0.08.373.502 I slot get_availabl: id  0 | task -1 | selected slot by LCP similarity, sim_best = 1.000 (> 0.100 thold), f_keep = 0.751
+0.08.373.562 I slot launch_slot_: id  0 | task 65 | processing task, is_child = 0
+0.08.373.579 W slot   operator(): id  0 | task 65 | need to evaluate at least 1 token for each active slot (n_past = 190, task.n_tokens() = 190)
+0.08.373.582 W slot   operator(): id  0 | task 65 | n_past was set to 189

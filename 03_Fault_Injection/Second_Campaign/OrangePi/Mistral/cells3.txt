@@ -1,0 +1,12 @@
+squad2 8 1 6 _f8 10 irq0
+squad2 9 1 6 _p9 10 irq0
+squad2 9 1 6 _p9 10 irq2
+asqa 14 1 6 _f14 10 irq0
+squad2 2.2 1 6 _f2p2 10 irq0
+asqa 3.6 1 6 _f3p6 10 irq0
+squad2 1.5 1 6 _g1p5 10 irq1
+squad2 1.5 1 6 _g1p5 10 irq2
+squad2 1 1 6 _g1 10 irq1
+squad2 1 1 6 _g1 10 irq2
+squad2 0.5 1 6 _g0p5 10 irq1
+squad2 0.5 1 6 _g0p5 10 irq2

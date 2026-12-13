@@ -1,0 +1,8 @@
+-r requirements.txt
+
+rouge-score==0.1.2
+bert-score==0.3.13
+transformers==4.40.2
+torch==2.3.0
+nltk==3.8.1
+tqdm==4.70.1

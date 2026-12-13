@@ -1,0 +1,36 @@
+=== Universal Fault Injector v20.2 ===
+Target Handlers (3):
+  - rknpu_core0_irq_handler [HOOKED]
+  - rknpu_core1_irq_handler [HOOKED]
+  - rknpu_core2_irq_handler [HOOKED]
+RKNPU IOCTL Handlers (5):
+  [0] rknpu_submit_ioctl [HOOKED]
+  [1] rknpu_gem_create_ioctl [HOOKED]
+  [2] rknpu_gem_map_ioctl [HOOKED]
+  [3] rknpu_gem_destroy_ioctl [HOOKED]
+  [4] rknpu_gem_sync_ioctl [HOOKED]
+Enabled: no
+Mode: IRQ_DELAY (5)
+Target: CORE 0
+Delay: 25000 ms
+
+=== Probe Stats ===
+IRQ delays injected:          17
+IOCTL delays injected:        0
+gasket_perform_mapping calls: 0
+get_user_pages_fast calls:    0
+
+=== OPEN_DELAY Stats (target: drm_open [HOOKED]) ===
+Open calls seen:              60
+Open delays injected:         0
+
+=== MMAP_DELAY Stats (target: rknpu_gem_mmap [HOOKED]) ===
+Mmap calls seen:              160
+Mmap delays injected:         0
+
+=== TENSOR Stats (__rknpu_submit_ioctl [HOOKED], __rknpu_gem_sync_ioctl [HOOKED], rknpu_gem_free_object [HOOKED]) ===
+Target: none  region off 0 size 0  skip: 0  armed: no  learn: no  capture: off  sites: 0
+Submits seen:                 407115
+Target regions hit:           0
+Fault sites applied:          0
+Split (v20): submit entry [HOOKED], gem create [HOOKED], split_task 0, internal size 0, split jobs 0

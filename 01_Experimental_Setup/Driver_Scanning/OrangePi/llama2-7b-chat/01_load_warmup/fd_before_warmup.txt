@@ -1,0 +1,6 @@
+total 0
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:13 0 -> /dev/pts/1
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:13 1 -> /dev/pts/1
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:13 2 -> /dev/pts/1
+l-wx------ 1 orangepi orangepi 64 Oct 21 18:13 3 -> /home/orangepi/rkllama/src/rkllama/config/logs/rkllama_server.log
+lrwx------ 1 orangepi orangepi 64 Oct 21 18:14 4 -> socket:[38321]
