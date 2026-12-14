@@ -1,0 +1,501 @@
+﻿metric,dataset,delay_s,model,target,n_valori
+rouge1,asqa,25.0,Qwen 2.5 7B,drm_open,10
+rouge1,asqa,25.0,Mistral 7B,drm_open,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+rouge1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+rouge1,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+rouge1,squad,25.0,Qwen 2.5 7B,drm_open,10
+rouge1,squad,25.0,Mistral 7B,drm_open,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+rouge1,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+rouge1,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+rouge1,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+rouge1,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+rouge1,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+rouge1,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+rouge1,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+rouge1,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+rouge1,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+rouge1,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+rouge2,asqa,25.0,Qwen 2.5 7B,drm_open,10
+rouge2,asqa,25.0,Mistral 7B,drm_open,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+rouge2,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+rouge2,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+rouge2,squad,25.0,Qwen 2.5 7B,drm_open,10
+rouge2,squad,25.0,Mistral 7B,drm_open,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+rouge2,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+rouge2,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+rouge2,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+rouge2,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+rouge2,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+rouge2,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+rouge2,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+rouge2,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+rouge2,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+rouge2,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+rougeL,asqa,25.0,Qwen 2.5 7B,drm_open,10
+rougeL,asqa,25.0,Mistral 7B,drm_open,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+rougeL,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+rougeL,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+rougeL,squad,25.0,Qwen 2.5 7B,drm_open,10
+rougeL,squad,25.0,Mistral 7B,drm_open,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+rougeL,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+rougeL,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+rougeL,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+rougeL,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+rougeL,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+rougeL,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+rougeL,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+rougeL,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+rougeL,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+rougeL,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,drm_open,10
+bertscore_precision,asqa,25.0,Mistral 7B,drm_open,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+bertscore_precision,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+bertscore_precision,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,drm_open,10
+bertscore_precision,squad,25.0,Mistral 7B,drm_open,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+bertscore_precision,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+bertscore_precision,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,drm_open,10
+bertscore_recall,asqa,25.0,Mistral 7B,drm_open,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+bertscore_recall,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+bertscore_recall,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,drm_open,10
+bertscore_recall,squad,25.0,Mistral 7B,drm_open,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+bertscore_recall,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+bertscore_recall,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,drm_open,10
+bertscore_f1,asqa,25.0,Mistral 7B,drm_open,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+bertscore_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+bertscore_f1,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,drm_open,10
+bertscore_f1,squad,25.0,Mistral 7B,drm_open,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+bertscore_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+bertscore_f1,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,drm_open,10
+ttft_s,asqa,25.0,Mistral 7B,drm_open,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+ttft_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+ttft_s,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+ttft_s,squad,25.0,Qwen 2.5 7B,drm_open,10
+ttft_s,squad,25.0,Mistral 7B,drm_open,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+ttft_s,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+ttft_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+ttft_s,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,drm_open,10
+total_latency_s,asqa,25.0,Mistral 7B,drm_open,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+total_latency_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+total_latency_s,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,drm_open,10
+total_latency_s,squad,25.0,Mistral 7B,drm_open,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+total_latency_s,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+total_latency_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+total_latency_s,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,drm_open,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,drm_open,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+tgs_tokens_s,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+tgs_tokens_s,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,drm_open,10
+tgs_tokens_s,squad,25.0,Mistral 7B,drm_open,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+tgs_tokens_s,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+tgs_tokens_s,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,drm_open,10
+generated_tokens,asqa,25.0,Mistral 7B,drm_open,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+generated_tokens,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+generated_tokens,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,drm_open,10
+generated_tokens,squad,25.0,Mistral 7B,drm_open,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+generated_tokens,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+generated_tokens,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+generated_tokens,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,drm_open,10
+rougeLsum,asqa,25.0,Mistral 7B,drm_open,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+rougeLsum,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+rougeLsum,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,drm_open,10
+disambig_f1,asqa,25.0,Mistral 7B,drm_open,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+disambig_f1,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+disambig_f1,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,drm_open,10
+disambig_em,asqa,25.0,Mistral 7B,drm_open,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_gem_mmap,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_irq_core0,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_irq_core1,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_irq_core2,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_submit_ioctl,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+disambig_em,asqa,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+disambig_em,asqa,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+exact_match,squad,25.0,Qwen 2.5 7B,drm_open,10
+exact_match,squad,25.0,Mistral 7B,drm_open,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+exact_match,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+exact_match,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+exact_match,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+exact_match,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+exact_match,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+exact_match,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+exact_match,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+exact_match,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+exact_match,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+exact_match,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
+token_f1,squad,25.0,Qwen 2.5 7B,drm_open,10
+token_f1,squad,25.0,Mistral 7B,drm_open,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_mmap,10
+token_f1,squad,25.0,Mistral 7B,rknpu_gem_mmap,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_create_ioctl,10
+token_f1,squad,25.0,Mistral 7B,rknpu_gem_create_ioctl,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_map_ioctl,10
+token_f1,squad,25.0,Mistral 7B,rknpu_gem_map_ioctl,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core0,10
+token_f1,squad,25.0,Mistral 7B,rknpu_irq_core0,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core1,10
+token_f1,squad,25.0,Mistral 7B,rknpu_irq_core1,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_irq_core2,10
+token_f1,squad,25.0,Mistral 7B,rknpu_irq_core2,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_submit_ioctl,9
+token_f1,squad,25.0,Mistral 7B,rknpu_submit_ioctl,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_sync_ioctl,10
+token_f1,squad,25.0,Mistral 7B,rknpu_gem_sync_ioctl,10
+token_f1,squad,25.0,Qwen 2.5 7B,rknpu_gem_destroy_ioctl,10
+token_f1,squad,25.0,Mistral 7B,rknpu_gem_destroy_ioctl,10
